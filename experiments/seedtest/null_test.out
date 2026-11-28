@@ -1,0 +1,21 @@
+EQUALWEIGHT (no cost) excess sharpe -0.70 ann -0.0418 abs sharpe 0.38
+RANDOM 0 exc_net -1.207 exc_gross -0.540 ann_exc_net -0.0840 turnover 0.185
+RANDOM 1 exc_net -0.632 exc_gross 0.058 ann_exc_net -0.0439 turnover 0.191
+RANDOM 2 exc_net -1.393 exc_gross -0.740 ann_exc_net -0.1031 turnover 0.192
+RANDOM 3 exc_net -1.223 exc_gross -0.523 ann_exc_net -0.0817 turnover 0.186
+RANDOM 4 exc_net -1.091 exc_gross -0.563 ann_exc_net -0.0764 turnover 0.147
+RANDOM 5 exc_net -2.206 exc_gross -1.551 ann_exc_net -0.1529 turnover 0.180
+RANDOM 6 exc_net -1.358 exc_gross -0.690 ann_exc_net -0.0959 turnover 0.187
+RANDOM 7 exc_net -1.478 exc_gross -0.984 ann_exc_net -0.1047 turnover 0.139
+RANDOM 8 exc_net -0.721 exc_gross -0.018 ann_exc_net -0.0485 turnover 0.188
+RANDOM 9 exc_net -0.767 exc_gross -0.090 ann_exc_net -0.0533 turnover 0.187
+RANDOM 10 exc_net -1.285 exc_gross -0.619 ann_exc_net -0.0893 turnover 0.184
+RANDOM 11 exc_net -2.002 exc_gross -1.305 ann_exc_net -0.1341 turnover 0.186
+RANDOM 12 exc_net -1.528 exc_gross -0.843 ann_exc_net -0.1077 turnover 0.192
+RANDOM 13 exc_net -1.474 exc_gross -0.932 ann_exc_net -0.1033 turnover 0.151
+RANDOM 14 exc_net -1.003 exc_gross -0.492 ann_exc_net -0.0722 turnover 0.146
+RANDOM 15 exc_net -1.076 exc_gross -0.465 ann_exc_net -0.0768 turnover 0.174
+RANDOM 16 exc_net -1.788 exc_gross -1.090 ann_exc_net -0.1191 turnover 0.185
+RANDOM 17 exc_net -1.172 exc_gross -0.597 ann_exc_net -0.0775 turnover 0.151
+RANDOM 18 exc_net -1.643 exc_gross -1.096 ann_exc_net -0.1147 turnover 0.152
+RANDOM 19 exc_net -0.651 exc_gross 0.007 ann_exc_net -0.0473 turnover 0.190

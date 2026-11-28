@@ -1,0 +1,48 @@
+ALL 15
+         abs    exc  bench    ann  exann  bann    mdd  exmdd   days
+mean  0.799  0.691  0.616  0.181  0.061  0.12 -0.302 -0.140  871.0
+50%   0.797  0.681  0.616  0.182  0.062  0.12 -0.299 -0.132  871.0
+std   0.137  0.350  0.000  0.028  0.028  0.00  0.028  0.034    0.0
+min   0.579  0.140  0.616  0.133  0.013  0.12 -0.378 -0.213  871.0
+max   1.061  1.403  0.616  0.234  0.114  0.12 -0.264 -0.089  871.0
+original {'abs': np.float64(1.145), 'exc': np.float64(1.565), 'bench': np.float64(0.616), 'ann': np.float64(0.238), 'exann': np.float64(0.117), 'bann': np.float64(0.12), 'mdd': np.float64(-0.257), 'exmdd': np.float64(-0.11), 'days': 871}
+abs seeds >= original: 0  seeds beating bench abs sharpe: 14
+exc seeds >= original: 0  
+ann seeds >= original: 0  
+seeds with excess>0: 15
+ENS15 {'abs': np.float64(0.898), 'exc': np.float64(0.936), 'bench': np.float64(0.616), 'ann': np.float64(0.206), 'exann': np.float64(0.086), 'bann': np.float64(0.12), 'mdd': np.float64(-0.31), 'exmdd': np.float64(-0.158), 'days': 871}
+ENS15 excess CI [-0.1   1.92] P(<=0) 0.0374
+
+BY YEAR, 15 original-window seeds (excess sharpe)
+2017 abs 1.89±0.38 exc 0.56±0.61 [-0.14,2.10] pos 12/15 bench 2.06 exann 0.043 bann 0.209 | ens abs 2.29 exc 1.23
+2018 abs -1.03±0.20 exc 0.25±0.51 [-1.03,0.93] pos 12/15 bench -1.30 exann 0.024 bann -0.280 | ens abs -1.07 exc 0.14
+2019 abs 1.73±0.17 exc 0.70±0.42 [0.08,1.51] pos 15/15 bench 1.70 exann 0.059 bann 0.338 | ens abs 1.86 exc 1.04
+2020 abs 1.46±0.20 exc 1.70±0.65 [0.75,2.89] pos 15/15 bench 1.06 exann 0.161 bann 0.281 | ens abs 1.49 exc 1.69
+
+ROLLING (retrained)
+W2
+     abs    exc  bench    ann  exann  bann    mdd  exmdd   days
+1 -0.980  0.244 -1.305 -0.255  0.025 -0.28 -0.289 -0.140  243.0
+2 -0.636  1.172 -1.305 -0.163  0.117 -0.28 -0.249 -0.096  243.0
+3 -1.082  0.016 -1.305 -0.278  0.002 -0.28 -0.297 -0.130  243.0
+mean {'abs': -0.899, 'exc': 0.477, 'bench': -1.305, 'ann': -0.232, 'exann': 0.048, 'bann': -0.28, 'mdd': -0.278, 'exmdd': -0.122, 'days': 243.0}
+ens {'abs': np.float64(-0.893), 'exc': np.float64(0.476), 'bench': np.float64(-1.305), 'ann': np.float64(-0.232), 'exann': np.float64(0.048), 'bann': np.float64(-0.28), 'mdd': np.float64(-0.288), 'exmdd': np.float64(-0.128), 'days': 243}
+W3
+     abs    exc  bench    ann  exann   bann    mdd  exmdd   days
+1  2.063  1.473  1.702  0.453  0.115  0.338 -0.167 -0.062  244.0
+2  1.832  0.716  1.702  0.395  0.057  0.338 -0.154 -0.055  244.0
+3  2.057  1.545  1.702  0.461  0.123  0.338 -0.166 -0.067  244.0
+mean {'abs': 1.984, 'exc': 1.245, 'bench': 1.702, 'ann': 0.436, 'exann': 0.098, 'bann': 0.338, 'mdd': -0.162, 'exmdd': -0.061, 'days': 244.0}
+ens {'abs': np.float64(2.221), 'exc': np.float64(1.844), 'bench': np.float64(1.702), 'ann': np.float64(0.485), 'exann': np.float64(0.147), 'bann': np.float64(0.338), 'mdd': np.float64(-0.139), 'exmdd': np.float64(-0.051), 'days': 244}
+W4
+     abs    exc  bench    ann  exann   bann    mdd  exmdd   days
+1  1.716  2.491  1.061  0.500  0.219  0.281 -0.157 -0.031  140.0
+2  1.232  0.831  1.061  0.348  0.067  0.281 -0.172 -0.034  140.0
+3  1.554  1.774  1.061  0.465  0.184  0.281 -0.180 -0.035  140.0
+mean {'abs': 1.5, 'exc': 1.699, 'bench': 1.061, 'ann': 0.437, 'exann': 0.157, 'bann': 0.281, 'mdd': -0.17, 'exmdd': -0.033, 'days': 140.0}
+ens {'abs': np.float64(1.485), 'exc': np.float64(1.716), 'bench': np.float64(1.061), 'ann': np.float64(0.438), 'exann': np.float64(0.157), 'bann': np.float64(0.281), 'mdd': np.float64(-0.169), 'exmdd': np.float64(-0.028), 'days': 140}
+stitched s1 {'abs': np.float64(0.917), 'exc': np.float64(0.969), 'bench': np.float64(0.616), 'ann': np.float64(0.207), 'exann': np.float64(0.087), 'bann': np.float64(0.12), 'mdd': np.float64(-0.289), 'exmdd': np.float64(-0.14), 'days': 871}
+stitched s2 {'abs': np.float64(1.004), 'exc': np.float64(1.211), 'bench': np.float64(0.616), 'ann': np.float64(0.222), 'exann': np.float64(0.102), 'bann': np.float64(0.12), 'mdd': np.float64(-0.249), 'exmdd': np.float64(-0.096), 'days': 871}
+stitched s3 {'abs': np.float64(0.865), 'exc': np.float64(0.837), 'bench': np.float64(0.616), 'ann': np.float64(0.199), 'exann': np.float64(0.079), 'bann': np.float64(0.12), 'mdd': np.float64(-0.297), 'exmdd': np.float64(-0.158), 'days': 871}
+static s1-3 mean {'abs': 0.837, 'exc': 0.793, 'bench': 0.616, 'ann': 0.19, 'exann': 0.07, 'bann': 0.12, 'mdd': -0.315, 'exmdd': -0.156, 'days': 871.0}
+stitched ens (2017=15seed) {'abs': np.float64(1.006), 'exc': np.float64(1.224), 'bench': np.float64(0.616), 'ann': np.float64(0.228), 'exann': np.float64(0.108), 'bann': np.float64(0.12), 'mdd': np.float64(-0.288), 'exmdd': np.float64(-0.128), 'days': 871}

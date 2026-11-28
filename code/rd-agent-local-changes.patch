@@ -1,0 +1,114 @@
+diff --git a/rdagent/components/coder/model_coder/conf.py b/rdagent/components/coder/model_coder/conf.py
+index 1cb8d2d3..a1a1958a 100644
+--- a/rdagent/components/coder/model_coder/conf.py
++++ b/rdagent/components/coder/model_coder/conf.py
+@@ -16,7 +16,7 @@ class ModelCoSTEERSettings(CoSTEERSettings):
+ def get_model_env(
+     conf_type: Optional[str] = None,
+     extra_volumes: dict = {},
+-    running_timeout_period: int = 600,
++    running_timeout_period: Optional[int] = None,
+     enable_cache: Optional[bool] = None,
+ ) -> Env:
+     conf = ModelCoSTEERSettings()
+@@ -27,8 +27,10 @@ def get_model_env(
+     else:
+         raise ValueError(f"Unknown env type: {conf.env_type}")
+ 
+-    env.conf.extra_volumes = extra_volumes.copy()
+-    env.conf.running_timeout_period = running_timeout_period
++    if extra_volumes:  # don't wipe the configured volumes (e.g. QLIB_DOCKER_EXTRA_VOLUMES) with an empty default
++        env.conf.extra_volumes = extra_volumes.copy()
++    if running_timeout_period is not None:  # avoid mutating the shared default conf with a 600s cap
++        env.conf.running_timeout_period = running_timeout_period
+     if enable_cache is not None:
+         env.conf.enable_cache = enable_cache
+     env.prepare()
+diff --git a/rdagent/scenarios/qlib/docker/Dockerfile b/rdagent/scenarios/qlib/docker/Dockerfile
+index 3b5b206b..c650059b 100644
+--- a/rdagent/scenarios/qlib/docker/Dockerfile
++++ b/rdagent/scenarios/qlib/docker/Dockerfile
+@@ -22,3 +22,6 @@ RUN python -m pip install -e .
+ RUN pip install catboost
+ RUN pip install xgboost
+ RUN pip install tables
++
++# mlflow>=3 rejects the local ./mlruns file store that qlib uses
++RUN pip install "mlflow<3"
+diff --git a/rdagent/scenarios/qlib/experiment/factor_data_template/generate.py b/rdagent/scenarios/qlib/experiment/factor_data_template/generate.py
+index f05aee5b..e6fb7ccf 100755
+--- a/rdagent/scenarios/qlib/experiment/factor_data_template/generate.py
++++ b/rdagent/scenarios/qlib/experiment/factor_data_template/generate.py
+@@ -12,16 +12,10 @@ data.to_hdf("./daily_pv_all.h5", key="data")
+ 
+ 
+ fields = ["$open", "$close", "$high", "$low", "$volume", "$factor"]
+-data = (
+-    (
+-        D.features(instruments, fields, start_time="2018-01-01", end_time="2019-12-31", freq="day")
+-        .swaplevel()
+-        .sort_index()
+-    )
+-    .swaplevel()
+-    .loc[data.reset_index()["instrument"].unique()[:100]]
+-    .swaplevel()
+-    .sort_index()
+-)
++# Debug sample: first 100 instruments that actually have data in the debug window
++# (the dataset includes delisted stocks, which have no rows in 2018-2019).
++debug = D.features(instruments, fields, start_time="2018-01-01", end_time="2019-12-31", freq="day").swaplevel().sort_index()
++debug_instruments = debug.reset_index()["instrument"].unique()[:100]
++data = debug.swaplevel().loc[debug_instruments].swaplevel().sort_index()
+ 
+ data.to_hdf("./daily_pv_debug.h5", key="data")
+diff --git a/rdagent/scenarios/qlib/experiment/factor_template/conf_combined_factors_sota_model.yaml b/rdagent/scenarios/qlib/experiment/factor_template/conf_combined_factors_sota_model.yaml
+index f47941e0..a78a4b85 100644
+--- a/rdagent/scenarios/qlib/experiment/factor_template/conf_combined_factors_sota_model.yaml
++++ b/rdagent/scenarios/qlib/experiment/factor_template/conf_combined_factors_sota_model.yaml
+@@ -74,7 +74,7 @@ task:
+             weight_decay: {{ weight_decay }}
+             metric: loss
+             loss: mse
+-            n_jobs: 20
++            n_jobs: 4
+             GPU: 0
+             pt_model_uri: "model.model_cls"
+             pt_model_kwargs: {
+diff --git a/rdagent/scenarios/qlib/experiment/model_template/conf_baseline_factors_model.yaml b/rdagent/scenarios/qlib/experiment/model_template/conf_baseline_factors_model.yaml
+index ef6cb0a9..b11461b6 100644
+--- a/rdagent/scenarios/qlib/experiment/model_template/conf_baseline_factors_model.yaml
++++ b/rdagent/scenarios/qlib/experiment/model_template/conf_baseline_factors_model.yaml
+@@ -69,7 +69,7 @@ task:
+             weight_decay: {{ weight_decay }}
+             metric: loss
+             loss: mse
+-            n_jobs: 20
++            n_jobs: 4
+             GPU: 0
+             pt_model_uri: "model.model_cls"
+             pt_model_kwargs: {
+diff --git a/rdagent/scenarios/qlib/experiment/model_template/conf_sota_factors_model.yaml b/rdagent/scenarios/qlib/experiment/model_template/conf_sota_factors_model.yaml
+index f47941e0..a78a4b85 100644
+--- a/rdagent/scenarios/qlib/experiment/model_template/conf_sota_factors_model.yaml
++++ b/rdagent/scenarios/qlib/experiment/model_template/conf_sota_factors_model.yaml
+@@ -74,7 +74,7 @@ task:
+             weight_decay: {{ weight_decay }}
+             metric: loss
+             loss: mse
+-            n_jobs: 20
++            n_jobs: 4
+             GPU: 0
+             pt_model_uri: "model.model_cls"
+             pt_model_kwargs: {
+diff --git a/rdagent/scenarios/qlib/prompts.yaml b/rdagent/scenarios/qlib/prompts.yaml
+index b1a147af..d16d545e 100644
+--- a/rdagent/scenarios/qlib/prompts.yaml
++++ b/rdagent/scenarios/qlib/prompts.yaml
+@@ -103,6 +103,7 @@ factor_hypothesis_specification: |-
+     - Avoid complex or combined factors initially.
+   3. **Gradual Complexity Increase:**
+     - Introduce more complex factors (e.g. machine learning based factors, factors use mult-dimentional factor raw data, etc.) as more experimental results are gathered.
++    - Compute-budget constraint: every factor is computed over ~5000 instruments and ~15 years of daily data on a 4-CPU machine within 30 minutes. Factors must be fully vectorized pandas/numpy (rolling/groupby-transform/shift), must never train or fit a model (sklearn, lightgbm, torch, etc.) inside the factor code, and must not loop row-by-row or fit one model per instrument. Many instruments have fewer than 20 rows of history, so handle short or NaN-heavy series without raising.
+     - Combine factors only after simpler ones are tested and validated.
+   4. **New Directions and Optimizations:**
+     - If multiple consecutive iterations fail to produce factors surpassing SOTA, consider switching to a new direction and can starting with simple factors again.

@@ -1,0 +1,16 @@
+================================================================================
+Docker Execution Log
+Timestamp: 2026-11-25 04:12:05
+Image: local_qlib:latest
+Command: /bin/sh -c 'timeout --kill-after=10 600 python read_exp_res.py; entry_exit_code=$?; find /workspace/qlib_workspace/ -mindepth 1 -maxdepth 1 -exec chmod -R 777 {} +; exit $entry_exit_code'
+================================================================================
+
+[8:MainThread](2026-11-25 04:12:07,703) INFO - qlib.Initialization - [config.py:452] - default_conf: client.
+[8:MainThread](2026-11-25 04:12:07,735) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+[8:MainThread](2026-11-25 04:12:07,736) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}
+Warning: Recorder 9bfac1cdccf2432cb38b55e7949802cc has no valid end time
+No recorders found
+[8:MainThread](2026-11-25 04:12:07,749) ERROR - qlib.workflow - [utils.py:41] - An exception has been raised[NameError: name 'ret_data_frame' is not defined].
+File "/workspace/qlib_workspace/read_exp_res.py", line 55, in <module>
+NameError: name 'ret_data_frame' is not defined
+ret_data_frame.to_parquet("ret.parquet")

@@ -1,0 +1,21 @@
+ROW early random0 exc -0.108 ic -0.0012
+ROW early random1 exc 0.091 ic -0.0020
+ROW early random2 exc -0.441 ic -0.0018
+ROW early random3 exc -0.086 ic -0.0005
+ROW early random4 exc -0.012 ic -0.0014
+ROW early random5 exc -0.265 ic -0.0005
+ROW early random6 exc -0.086 ic -0.0028
+ROW early random7 exc -0.036 ic -0.0027
+ROW early random8 exc -0.117 ic 0.0009
+ROW early random9 exc 0.373 ic -0.0021
+ROW early random10 exc -0.069 ic -0.0002
+ROW early random11 exc 0.383 ic 0.0026
+ROW early random12 exc -0.358 ic -0.0000
+ROW early random13 exc 0.197 ic 0.0008
+ROW early random14 exc 0.012 ic -0.0013
+ROW early random15 exc -0.280 ic -0.0023
+ROW early random16 exc -0.178 ic 0.0013
+ROW early random17 exc 0.100 ic 0.0013
+ROW early random18 exc -0.028 ic 0.0038
+ROW early random19 exc -0.482 ic 0.0004
+EVAL_DONE early

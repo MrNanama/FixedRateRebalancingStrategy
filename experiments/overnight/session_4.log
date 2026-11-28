@@ -1,0 +1,5 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+2026-11-26 03:49:36.744 +00:00 | INFO     | rdagent.components.coder.CoSTEER.knowledge_management:__init__:860 - CoSTEER Knowledge Graph loaded, size=0
+2026-11-26 03:49:36.746 +00:00 | INFO     | rdagent.components.coder.CoSTEER.knowledge_management:__init__:860 - CoSTEER Knowledge Graph loaded, size=0
+2026-11-26 03:49:36.754 +00:00 | INFO     | rdagent.components.workflow.rd_loop:_init_base_features:110 - No base features path provided. Using default features.
+2026-11-26 03:49:36.755 +00:00 | INFO     | rdagent.utils.workflow.loop:_run_step:216 - Start Loop 0, Step 0: direct_exp_gen

@@ -1,0 +1,12 @@
+================================================================================
+Docker Execution Log
+Timestamp: 2026-11-25 08:07:31
+Image: local_qlib:latest
+Command: /bin/sh -c 'timeout --kill-after=10 2700 python read_exp_res.py; entry_exit_code=$?; find /workspace/qlib_workspace/ -mindepth 1 -maxdepth 1 -exec chmod -R 777 {} +; exit $entry_exit_code'
+================================================================================
+
+[8:MainThread](2026-11-25 08:07:33,060) INFO - qlib.Initialization - [config.py:452] - default_conf: client.
+[8:MainThread](2026-11-25 08:07:33,092) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+[8:MainThread](2026-11-25 08:07:33,093) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}
+Latest recorder: {'class': 'Recorder', 'id': 'c70d205c853347869752fffaa9d242d4', 'name': 'mlflow_recorder', 'experiment_id': '635267190459322645', 'start_time': '2026-11-25 07:57:13', 'end_time': '2026-11-25 08:07:29', 'status': 'FINISHED'}
+Output has been saved to /workspace/qlib_workspace/qlib_res.csv

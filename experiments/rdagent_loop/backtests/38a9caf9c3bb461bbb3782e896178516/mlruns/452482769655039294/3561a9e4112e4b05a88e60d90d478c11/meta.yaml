@@ -1,0 +1,15 @@
+artifact_uri: file:///workspace/qlib_workspace/mlruns/452482769655039294/3561a9e4112e4b05a88e60d90d478c11/artifacts
+end_time: 1795663483039
+entry_point_name: ''
+experiment_id: '452482769655039294'
+lifecycle_stage: active
+run_id: 3561a9e4112e4b05a88e60d90d478c11
+run_name: mlflow_recorder
+run_uuid: 3561a9e4112e4b05a88e60d90d478c11
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795663423883
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,19 @@
+roll_W2_s1 start 16:27:44
+roll_W2_s1 done exit=0 16:45:12
+roll_W3_s1 start 16:45:12
+roll_W3_s1 done exit=0 17:07:38
+roll_W4_s1 start 17:07:38
+roll_W4_s1 done exit=0 17:21:30
+roll_W2_s2 start 17:21:30
+roll_W2_s2 done exit=0 17:39:01
+roll_W3_s2 start 17:39:01
+roll_W3_s2 done exit=0 17:54:13
+roll_W4_s2 start 17:54:13
+roll_W4_s2 done exit=0 18:13:27
+roll_W2_s3 start 18:13:27
+roll_W2_s3 done exit=0 18:38:27
+roll_W3_s3 start 18:38:27
+roll_W3_s3 done exit=0 18:55:28
+roll_W4_s3 start 18:55:28
+roll_W4_s3 done exit=0 19:18:00
+ALLDONE3

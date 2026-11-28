@@ -1,0 +1,4 @@
+- [Quant holdout status](quant-holdout-status.md) — 2021–2023 used, 2024+ sealed; LSTM failed the pre-set rule
+- [Quant overnight run](quant-overnight-run.md) — loop stopped; seed test done, new GRU averages 1.07 on 2017–2020
+- [Quant further tests](quant-further-tests.md) — NASDAQ/CSI500/other-period runs, where results are and how to stop
+- [Quant shared access](quant-shared-access.md) — austin can edit via `quant` group; docker not granted

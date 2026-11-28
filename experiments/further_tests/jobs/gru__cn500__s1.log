@@ -1,0 +1,481 @@
+[8:MainThread](2026-11-27 01:54:23,212) INFO - qlib.qrun - [run.py:78] - Render the template with the context: {'train_start': '2008-01-01', 'valid_start': '2015-01-01', 'weight_decay': '0.0001', 'batch_size': '256', 'feature_expressions': "['Resi($close, 5)/$close', 'Std(Abs($close/Ref($close, 1)-1)*$volume, 5)/(Mean(Abs($close/Ref($close, 1)-1)*$volume, 5)+1e-12)', 'Rsquare($close, 5)', '($high-$low)/$open', 'Rsquare($close, 10)', 'Corr($close, Log($volume+1), 5)', 'Corr($close/Ref($close,1), Log($volume/Ref($volume, 1)+1), 5)', 'Corr($close, Log($volume+1), 10)', 'Ref($close, 60)/$close', 'Resi($close, 10)/$close', 'Std($volume, 5)/($volume+1e-12)', 'Rsquare($close, 60)', 'Corr($close, Log($volume+1), 60)', 'Std(Abs($close/Ref($close, 1)-1)*$volume, 60)/(Mean(Abs($close/Ref($close, 1)-1)*$volume, 60)+1e-12)', 'Std($close, 5)/$close', 'Rsquare($close, 20)', 'Corr($close/Ref($close,1), Log($volume/Ref($volume, 1)+1), 60)', 'Corr($close/Ref($close,1), Log($volume/Ref($volume, 1)+1), 10)', 'Corr($close, Log($volume+1), 20)', '(Less($open, $close)-$low)/$open']", 'test_start': '2017-01-01', 'early_stop': '10', 'lr': '1e-3', 'test_end': '2020-08-01', 'step_len': '20', 'num_timesteps': '20', 'valid_end': '2016-12-31', 'train_end': '2014-12-31', 'n_epochs': '100', 'dataset_cls': 'TSDatasetH', 'feature_names': "['RESI5', 'WVMA5', 'RSQR5', 'KLEN', 'RSQR10', 'CORR5', 'CORD5', 'CORR10', 'ROC60', 'RESI10', 'VSTD5', 'RSQR60', 'CORR60', 'WVMA60', 'STD5', 'RSQR20', 'CORD60', 'CORD10', 'CORR20', 'KLOW']"}
+[8:MainThread](2026-11-27 01:54:23,229) INFO - qlib.Initialization - [config.py:452] - default_conf: client.
+[8:MainThread](2026-11-27 01:54:23,231) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+[8:MainThread](2026-11-27 01:54:23,232) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}
+[8:MainThread](2026-11-27 01:54:23,237) WARNING - qlib.workflow - [expm.py:231] - No valid experiment found. Create a new experiment with name workflow.
+[8:MainThread](2026-11-27 01:54:23,240) INFO - qlib.workflow - [exp.py:258] - Experiment 494335663496732725 starts running ...
+[8:MainThread](2026-11-27 01:54:23,492) INFO - qlib.workflow - [recorder.py:345] - Recorder 3e8d9de03a07473fbda851c49588132b starts running under Experiment 494335663496732725 ...
+warning: Not a git repository. Use --no-index to compare two paths outside a working tree
+usage: git diff --no-index [<options>] <path> <path>
+
+Diff output format options
+    -p, --patch           generate patch
+    -s, --no-patch        suppress diff output
+    -u                    generate patch
+    -U, --unified[=<n>]   generate diffs with <n> lines context
+    -W, --function-context
+                          generate diffs with <n> lines context
+    --raw                 generate the diff in raw format
+    --patch-with-raw      synonym for '-p --raw'
+    --patch-with-stat     synonym for '-p --stat'
+    --numstat             machine friendly --stat
+    --shortstat           output only the last line of --stat
+    -X, --dirstat[=<param1,param2>...]
+                          output the distribution of relative amount of changes for each sub-directory
+    --cumulative          synonym for --dirstat=cumulative
+    --dirstat-by-file[=<param1,param2>...]
+                          synonym for --dirstat=files,param1,param2...
+    --check               warn if changes introduce conflict markers or whitespace errors
+    --summary             condensed summary such as creations, renames and mode changes
+    --name-only           show only names of changed files
+    --name-status         show only names and status of changed files
+    --stat[=<width>[,<name-width>[,<count>]]]
+                          generate diffstat
+    --stat-width <width>  generate diffstat with a given width
+    --stat-name-width <width>
+                          generate diffstat with a given name width
+    --stat-graph-width <width>
+                          generate diffstat with a given graph width
+    --stat-count <count>  generate diffstat with limited lines
+    --compact-summary     generate compact summary in diffstat
+    --binary              output a binary diff that can be applied
+    --full-index          show full pre- and post-image object names on the "index" lines
+    --color[=<when>]      show colored diff
+    --ws-error-highlight <kind>
+                          highlight whitespace errors in the 'context', 'old' or 'new' lines in the diff
+    -z                    do not munge pathnames and use NULs as output field terminators in --raw or --numstat
+    --abbrev[=<n>]        use <n> digits to display object names
+    --src-prefix <prefix>
+                          show the given source prefix instead of "a/"
+    --dst-prefix <prefix>
+                          show the given destination prefix instead of "b/"
+    --line-prefix <prefix>
+                          prepend an additional prefix to every line of output
+    --no-prefix           do not show any source or destination prefix
+    --inter-hunk-context <n>
+                          show context between diff hunks up to the specified number of lines
+    --output-indicator-new <char>
+                          specify the character to indicate a new line instead of '+'
+    --output-indicator-old <char>
+                          specify the character to indicate an old line instead of '-'
+    --output-indicator-context <char>
+                          specify the character to indicate a context instead of ' '
+
+Diff rename options
+    -B, --break-rewrites[=<n>[/<m>]]
+                          break complete rewrite changes into pairs of delete and create
+    -M, --find-renames[=<n>]
+                          detect renames
+    -D, --irreversible-delete
+                          omit the preimage for deletes
+    -C, --find-copies[=<n>]
+                          detect copies
+    --find-copies-harder  use unmodified files as source to find copies
+    --no-renames          disable rename detection
+    --rename-empty        use empty blobs as rename source
+    --follow              continue listing the history of a file beyond renames
+    -l <n>                prevent rename/copy detection if the number of rename/copy targets exceeds given limit
+
+Diff algorithm options
+    --minimal             produce the smallest possible diff
+    -w, --ignore-all-space
+                          ignore whitespace when comparing lines
+    -b, --ignore-space-change
+                          ignore changes in amount of whitespace
+    --ignore-space-at-eol
+                          ignore changes in whitespace at EOL
+    --ignore-cr-at-eol    ignore carrier-return at the end of line
+    --ignore-blank-lines  ignore changes whose lines are all blank
+    -I, --ignore-matching-lines <regex>
+                          ignore changes whose all lines match <regex>
+    --indent-heuristic    heuristic to shift diff hunk boundaries for easy reading
+    --patience            generate diff using the "patience diff" algorithm
+    --histogram           generate diff using the "histogram diff" algorithm
+    --diff-algorithm <algorithm>
+                          choose a diff algorithm
+    --anchored <text>     generate diff using the "anchored diff" algorithm
+    --word-diff[=<mode>]  show word diff, using <mode> to delimit changed words
+    --word-diff-regex <regex>
+                          use <regex> to decide what a word is
+    --color-words[=<regex>]
+                          equivalent to --word-diff=color --word-diff-regex=<regex>
+    --color-moved[=<mode>]
+                          moved lines of code are colored differently
+    --color-moved-ws <mode>
+                          how white spaces are ignored in --color-moved
+
+Other diff options
+    --relative[=<prefix>]
+                          when run from subdir, exclude changes outside and show relative paths
+    -a, --text            treat all files as text
+    -R                    swap two inputs, reverse the diff
+    --exit-code           exit with 1 if there were differences, 0 otherwise
+    --quiet               disable all output of the program
+    --ext-diff            allow an external diff helper to be executed
+    --textconv            run external text conversion filters when comparing binary files
+    --ignore-submodules[=<when>]
+                          ignore changes to submodules in the diff generation
+    --submodule[=<format>]
+                          specify how differences in submodules are shown
+    --ita-invisible-in-index
+                          hide 'git add -N' entries from the index
+    --ita-visible-in-index
+                          treat 'git add -N' entries as real in the index
+    -S <string>           look for differences that change the number of occurrences of the specified string
+    -G <regex>            look for differences that change the number of occurrences of the specified regex
+    --pickaxe-all         show all changes in the changeset with -S or -G
+    --pickaxe-regex       treat <string> in -S as extended POSIX regular expression
+    -O <file>             control the order in which files appear in the output
+    --rotate-to <path>    show the change in the specified path first
+    --skip-to <path>      skip the output to the specified path
+    --find-object <object-id>
+                          look for differences that change the number of occurrences of the specified object
+    --diff-filter [(A|C|D|M|R|T|U|X|B)...[*]]
+                          select files by diff type
+    --output <file>       Output to a specific file
+
+[8:MainThread](2026-11-27 01:54:23,495) INFO - qlib.workflow - [recorder.py:378] - Fail to log the uncommitted code of $CWD(/workspace/qlib_workspace) when run git diff.
+fatal: not a git repository (or any parent up to mount point /workspace)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+[8:MainThread](2026-11-27 01:54:23,497) INFO - qlib.workflow - [recorder.py:378] - Fail to log the uncommitted code of $CWD(/workspace/qlib_workspace) when run git status.
+error: unknown option `cached'
+usage: git diff --no-index [<options>] <path> <path>
+
+Diff output format options
+    -p, --patch           generate patch
+    -s, --no-patch        suppress diff output
+    -u                    generate patch
+    -U, --unified[=<n>]   generate diffs with <n> lines context
+    -W, --function-context
+                          generate diffs with <n> lines context
+    --raw                 generate the diff in raw format
+    --patch-with-raw      synonym for '-p --raw'
+    --patch-with-stat     synonym for '-p --stat'
+    --numstat             machine friendly --stat
+    --shortstat           output only the last line of --stat
+    -X, --dirstat[=<param1,param2>...]
+                          output the distribution of relative amount of changes for each sub-directory
+    --cumulative          synonym for --dirstat=cumulative
+    --dirstat-by-file[=<param1,param2>...]
+                          synonym for --dirstat=files,param1,param2...
+    --check               warn if changes introduce conflict markers or whitespace errors
+    --summary             condensed summary such as creations, renames and mode changes
+    --name-only           show only names of changed files
+    --name-status         show only names and status of changed files
+    --stat[=<width>[,<name-width>[,<count>]]]
+                          generate diffstat
+    --stat-width <width>  generate diffstat with a given width
+    --stat-name-width <width>
+                          generate diffstat with a given name width
+    --stat-graph-width <width>
+                          generate diffstat with a given graph width
+    --stat-count <count>  generate diffstat with limited lines
+    --compact-summary     generate compact summary in diffstat
+    --binary              output a binary diff that can be applied
+    --full-index          show full pre- and post-image object names on the "index" lines
+    --color[=<when>]      show colored diff
+    --ws-error-highlight <kind>
+                          highlight whitespace errors in the 'context', 'old' or 'new' lines in the diff
+    -z                    do not munge pathnames and use NULs as output field terminators in --raw or --numstat
+    --abbrev[=<n>]        use <n> digits to display object names
+    --src-prefix <prefix>
+                          show the given source prefix instead of "a/"
+    --dst-prefix <prefix>
+                          show the given destination prefix instead of "b/"
+    --line-prefix <prefix>
+                          prepend an additional prefix to every line of output
+    --no-prefix           do not show any source or destination prefix
+    --inter-hunk-context <n>
+                          show context between diff hunks up to the specified number of lines
+    --output-indicator-new <char>
+                          specify the character to indicate a new line instead of '+'
+    --output-indicator-old <char>
+                          specify the character to indicate an old line instead of '-'
+    --output-indicator-context <char>
+                          specify the character to indicate a context instead of ' '
+
+Diff rename options
+    -B, --break-rewrites[=<n>[/<m>]]
+                          break complete rewrite changes into pairs of delete and create
+    -M, --find-renames[=<n>]
+                          detect renames
+    -D, --irreversible-delete
+                          omit the preimage for deletes
+    -C, --find-copies[=<n>]
+                          detect copies
+    --find-copies-harder  use unmodified files as source to find copies
+    --no-renames          disable rename detection
+    --rename-empty        use empty blobs as rename source
+    --follow              continue listing the history of a file beyond renames
+    -l <n>                prevent rename/copy detection if the number of rename/copy targets exceeds given limit
+
+Diff algorithm options
+    --minimal             produce the smallest possible diff
+    -w, --ignore-all-space
+                          ignore whitespace when comparing lines
+    -b, --ignore-space-change
+                          ignore changes in amount of whitespace
+    --ignore-space-at-eol
+                          ignore changes in whitespace at EOL
+    --ignore-cr-at-eol    ignore carrier-return at the end of line
+    --ignore-blank-lines  ignore changes whose lines are all blank
+    -I, --ignore-matching-lines <regex>
+                          ignore changes whose all lines match <regex>
+    --indent-heuristic    heuristic to shift diff hunk boundaries for easy reading
+    --patience            generate diff using the "patience diff" algorithm
+    --histogram           generate diff using the "histogram diff" algorithm
+    --diff-algorithm <algorithm>
+                          choose a diff algorithm
+    --anchored <text>     generate diff using the "anchored diff" algorithm
+    --word-diff[=<mode>]  show word diff, using <mode> to delimit changed words
+    --word-diff-regex <regex>
+                          use <regex> to decide what a word is
+    --color-words[=<regex>]
+                          equivalent to --word-diff=color --word-diff-regex=<regex>
+    --color-moved[=<mode>]
+                          moved lines of code are colored differently
+    --color-moved-ws <mode>
+                          how white spaces are ignored in --color-moved
+
+Other diff options
+    --relative[=<prefix>]
+                          when run from subdir, exclude changes outside and show relative paths
+    -a, --text            treat all files as text
+    -R                    swap two inputs, reverse the diff
+    --exit-code           exit with 1 if there were differences, 0 otherwise
+    --quiet               disable all output of the program
+    --ext-diff            allow an external diff helper to be executed
+    --textconv            run external text conversion filters when comparing binary files
+    --ignore-submodules[=<when>]
+                          ignore changes to submodules in the diff generation
+    --submodule[=<format>]
+                          specify how differences in submodules are shown
+    --ita-invisible-in-index
+                          hide 'git add -N' entries from the index
+    --ita-visible-in-index
+                          treat 'git add -N' entries as real in the index
+    -S <string>           look for differences that change the number of occurrences of the specified string
+    -G <regex>            look for differences that change the number of occurrences of the specified regex
+    --pickaxe-all         show all changes in the changeset with -S or -G
+    --pickaxe-regex       treat <string> in -S as extended POSIX regular expression
+    -O <file>             control the order in which files appear in the output
+    --rotate-to <path>    show the change in the specified path first
+    --skip-to <path>      skip the output to the specified path
+    --find-object <object-id>
+                          look for differences that change the number of occurrences of the specified object
+    --diff-filter [(A|C|D|M|R|T|U|X|B)...[*]]
+                          select files by diff type
+    --output <file>       Output to a specific file
+
+[8:MainThread](2026-11-27 01:54:23,499) INFO - qlib.workflow - [recorder.py:378] - Fail to log the uncommitted code of $CWD(/workspace/qlib_workspace) when run git diff --cached.
+2026/11/27 01:54:23 WARNING mlflow.utils.validation: Param value '[{'class': 'qlib.contrib.data.loader.Alpha158DL', 'kwargs': {'config': {'label': [['Ref($close, -2)/...' (1176 characters) is truncated to 1000 characters to meet the length limit.
+[8:MainThread](2026-11-27 01:54:24,643) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:75] - GeneralPTNN pytorch version...
+[8:MainThread](2026-11-27 01:54:24,646) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:93] - GeneralPTNN parameters setting:
+n_epochs : 100
+lr : 0.001
+metric : loss
+batch_size : 256
+early_stop : 10
+optimizer : adam
+loss_type : mse
+device : cpu
+n_jobs : 4
+use_GPU : False
+weight_decay : 0.0001
+seed : None
+pt_model_uri: model.model_cls
+pt_model_kwargs: {'num_features': 20, 'num_timesteps': 20}
+[8:MainThread](2026-11-27 01:54:24,646) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:130] - model:
+GRU_TimeSeries_Model(
+  (gru): GRU(20, 64, num_layers=2, batch_first=True, dropout=0.2)
+  (fc): Linear(in_features=64, out_features=1, bias=True)
+)
+[8:MainThread](2026-11-27 01:54:24,647) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:131] - model size: 0.0396 MB
+[8:MainThread](2026-11-27 01:54:56,030) INFO - qlib.timer - [log.py:127] - Time cost: 30.901s | Loading data Done
+[8:MainThread](2026-11-27 01:54:56,876) INFO - qlib.timer - [log.py:127] - Time cost: 0.765s | RobustZScoreNorm Done
+[8:MainThread](2026-11-27 01:54:57,051) INFO - qlib.timer - [log.py:127] - Time cost: 0.175s | Fillna Done
+[8:MainThread](2026-11-27 01:54:57,201) INFO - qlib.timer - [log.py:127] - Time cost: 0.058s | DropnaLabel Done
+[8:MainThread](2026-11-27 01:54:59,438) INFO - qlib.timer - [log.py:127] - Time cost: 2.236s | CSZScoreNorm Done
+[8:MainThread](2026-11-27 01:54:59,439) INFO - qlib.timer - [log.py:127] - Time cost: 3.408s | fit & process data Done
+[8:MainThread](2026-11-27 01:54:59,440) INFO - qlib.timer - [log.py:127] - Time cost: 34.311s | Init data Done
+[8:MainThread](2026-11-27 01:55:02,066) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:246] - Train samples: 817365
+[8:MainThread](2026-11-27 01:55:02,067) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:247] - Valid samples: 221470
+[8:MainThread](2026-11-27 01:55:02,069) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:295] - training...
+[8:MainThread](2026-11-27 01:55:02,069) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch0:
+[8:MainThread](2026-11-27 01:55:02,070) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 01:56:20,024) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 01:56:56,608) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch0: train 0.994503, valid 0.995483
+[8:MainThread](2026-11-27 01:56:56,610) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch1:
+[8:MainThread](2026-11-27 01:56:56,610) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 01:58:15,178) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 01:58:51,477) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch1: train 0.993341, valid 0.994992
+[8:MainThread](2026-11-27 01:58:51,479) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch2:
+[8:MainThread](2026-11-27 01:58:51,479) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:00:07,386) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:00:44,110) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch2: train 0.992702, valid 0.995478
+[8:MainThread](2026-11-27 02:00:44,111) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch3:
+[8:MainThread](2026-11-27 02:00:44,111) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:02:03,836) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:02:39,592) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch3: train 0.991682, valid 0.994421
+[8:MainThread](2026-11-27 02:02:39,594) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch4:
+[8:MainThread](2026-11-27 02:02:39,594) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:03:57,541) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:04:33,052) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch4: train 0.991742, valid 0.996826
+[8:MainThread](2026-11-27 02:04:33,053) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch5:
+[8:MainThread](2026-11-27 02:04:33,053) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:05:47,259) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:06:22,632) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch5: train 0.990088, valid 0.993457
+[8:MainThread](2026-11-27 02:06:22,634) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch6:
+[8:MainThread](2026-11-27 02:06:22,634) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:07:38,017) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:08:12,927) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch6: train 0.989818, valid 0.993370
+[8:MainThread](2026-11-27 02:08:12,928) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch7:
+[8:MainThread](2026-11-27 02:08:12,928) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:09:29,119) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:10:04,116) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch7: train 0.989693, valid 0.993522
+[8:MainThread](2026-11-27 02:10:04,117) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch8:
+[8:MainThread](2026-11-27 02:10:04,117) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:11:16,320) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:11:51,610) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch8: train 0.989498, valid 0.994267
+[8:MainThread](2026-11-27 02:11:51,611) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch9:
+[8:MainThread](2026-11-27 02:11:51,611) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:13:06,643) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:13:41,862) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch9: train 0.989288, valid 0.993503
+[8:MainThread](2026-11-27 02:13:41,863) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch10:
+[8:MainThread](2026-11-27 02:13:41,863) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:14:57,418) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:15:33,425) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch10: train 0.989065, valid 0.993873
+[8:MainThread](2026-11-27 02:15:33,426) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch11:
+[8:MainThread](2026-11-27 02:15:33,427) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:16:49,689) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:17:25,098) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch11: train 0.988981, valid 0.994590
+[8:MainThread](2026-11-27 02:17:25,098) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch12:
+[8:MainThread](2026-11-27 02:17:25,099) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:18:42,652) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:19:18,373) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch12: train 0.988316, valid 0.993481
+[8:MainThread](2026-11-27 02:19:18,374) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch13:
+[8:MainThread](2026-11-27 02:19:18,374) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:20:29,563) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:21:05,385) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch13: train 0.987960, valid 0.993226
+[8:MainThread](2026-11-27 02:21:05,386) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch14:
+[8:MainThread](2026-11-27 02:21:05,386) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:22:23,155) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:22:58,856) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch14: train 0.987366, valid 0.992682
+[8:MainThread](2026-11-27 02:22:58,857) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch15:
+[8:MainThread](2026-11-27 02:22:58,858) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:24:14,419) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:24:49,948) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch15: train 0.987585, valid 0.993246
+[8:MainThread](2026-11-27 02:24:49,949) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch16:
+[8:MainThread](2026-11-27 02:24:49,949) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:26:06,908) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:26:42,052) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch16: train 0.987476, valid 0.992887
+[8:MainThread](2026-11-27 02:26:42,053) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch17:
+[8:MainThread](2026-11-27 02:26:42,053) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:27:59,612) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:28:35,798) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch17: train 0.987311, valid 0.992657
+[8:MainThread](2026-11-27 02:28:35,799) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch18:
+[8:MainThread](2026-11-27 02:28:35,800) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:29:52,517) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:30:28,324) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch18: train 0.986859, valid 0.992484
+[8:MainThread](2026-11-27 02:30:28,325) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch19:
+[8:MainThread](2026-11-27 02:30:28,326) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:31:43,857) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:32:20,801) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch19: train 0.987305, valid 0.994085
+[8:MainThread](2026-11-27 02:32:20,802) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch20:
+[8:MainThread](2026-11-27 02:32:20,802) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:33:40,835) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:34:16,817) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch20: train 0.986762, valid 0.992565
+[8:MainThread](2026-11-27 02:34:16,818) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch21:
+[8:MainThread](2026-11-27 02:34:16,818) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:35:33,303) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:36:09,108) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch21: train 0.986542, valid 0.993119
+[8:MainThread](2026-11-27 02:36:09,109) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch22:
+[8:MainThread](2026-11-27 02:36:09,109) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:37:25,536) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:38:01,271) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch22: train 0.986282, valid 0.993501
+[8:MainThread](2026-11-27 02:38:01,271) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch23:
+[8:MainThread](2026-11-27 02:38:01,272) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:39:20,413) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:39:56,455) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch23: train 0.986807, valid 0.993337
+[8:MainThread](2026-11-27 02:39:56,456) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch24:
+[8:MainThread](2026-11-27 02:39:56,456) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:41:13,780) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:41:49,687) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch24: train 0.987364, valid 0.994227
+[8:MainThread](2026-11-27 02:41:49,688) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch25:
+[8:MainThread](2026-11-27 02:41:49,688) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:43:07,405) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:43:43,223) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch25: train 0.986195, valid 0.992801
+[8:MainThread](2026-11-27 02:43:43,223) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch26:
+[8:MainThread](2026-11-27 02:43:43,223) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:45:00,233) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:45:36,093) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch26: train 0.986004, valid 0.993060
+[8:MainThread](2026-11-27 02:45:36,094) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch27:
+[8:MainThread](2026-11-27 02:45:36,094) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:46:51,644) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:47:27,418) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch27: train 0.985709, valid 0.993195
+[8:MainThread](2026-11-27 02:47:27,419) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:299] - Epoch28:
+[8:MainThread](2026-11-27 02:47:27,419) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:300] - training...
+[8:MainThread](2026-11-27 02:48:42,802) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:302] - evaluating...
+[8:MainThread](2026-11-27 02:49:18,175) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:305] - Epoch28: train 0.985841, valid 0.993154
+[8:MainThread](2026-11-27 02:49:18,176) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:324] - early stop
+[8:MainThread](2026-11-27 02:49:18,176) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:327] - best score: 0.992484 @ 18 epoch
+[8:MainThread](2026-11-27 02:49:18,203) INFO - qlib.fill_placeholder - [__init__.py:798] - <PRED> lookes like a placeholder, but it can't match to any given values
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[8:MainThread](2026-11-27 02:49:19,281) INFO - qlib.GeneralPTNN - [pytorch_general_nn.py:344] - Test samples: 435448
+[8:MainThread](2026-11-27 02:49:32,916) INFO - qlib.workflow - [record_temp.py:198] - Signal record 'pred.pkl' has been saved as the artifact of the Experiment 494335663496732725
+[8:MainThread](2026-11-27 02:49:33,565) INFO - qlib.backtest caller - [__init__.py:93] - Create new exchange
+'The following are prediction results of the GeneralPTNN model.'
+                          score
+datetime   instrument          
+2017-12-29 SH600004   -0.047349
+2018-01-02 SH600004   -0.050143
+2018-01-03 SH600004   -0.055010
+2018-01-04 SH600004   -0.042897
+2018-01-05 SH600004   -0.031538
+{'IC': 0.04002364144322637,
+ 'ICIR': 0.4201062531589805,
+ 'Rank IC': 0.04473207063685208,
+ 'Rank ICIR': 0.4748128189555647}
+[8:MainThread](2026-11-27 02:49:43,102) WARNING - qlib.online operator - [exchange.py:219] - $close field data contains nan.
+[8:MainThread](2026-11-27 02:49:43,103) WARNING - qlib.online operator - [exchange.py:219] - $close field data contains nan.
+[8:MainThread](2026-11-27 02:49:55,585) WARNING - qlib.BaseExecutor - [executor.py:121] - `common_infra` is not set for <qlib.backtest.executor.SimulatorExecutor object at 0x7ed8cdb64760>
+backtest loop:   0%|          | 0/871 [00:00<?, ?it/s]/workspace/qlib/qlib/utils/index_data.py:492: RuntimeWarning: Mean of empty slice
+  return np.nanmean(self.data)
+backtest loop:   1%|          | 5/871 [00:00<00:17, 48.35it/s]backtest loop:   1%|          | 10/871 [00:00<00:17, 49.12it/s]backtest loop:   2%|▏         | 16/871 [00:00<00:16, 50.39it/s]backtest loop:   3%|▎         | 22/871 [00:00<00:17, 48.94it/s]backtest loop:   3%|▎         | 27/871 [00:00<00:17, 49.13it/s]backtest loop:   4%|▎         | 32/871 [00:00<00:17, 49.23it/s]backtest loop:   4%|▍         | 38/871 [00:00<00:16, 50.08it/s]backtest loop:   5%|▌         | 44/871 [00:00<00:16, 48.92it/s]backtest loop:   6%|▌         | 50/871 [00:01<00:16, 50.00it/s]backtest loop:   6%|▋         | 56/871 [00:01<00:16, 50.50it/s]backtest loop:   7%|▋         | 62/871 [00:01<00:16, 49.14it/s]backtest loop:   8%|▊         | 68/871 [00:01<00:16, 49.80it/s]backtest loop:   8%|▊         | 73/871 [00:01<00:16, 49.83it/s]backtest loop:   9%|▉         | 78/871 [00:01<00:15, 49.68it/s]backtest loop:  10%|▉         | 84/871 [00:01<00:15, 50.22it/s]backtest loop:  10%|█         | 90/871 [00:01<00:15, 50.69it/s]backtest loop:  11%|█         | 96/871 [00:01<00:15, 49.01it/s]backtest loop:  12%|█▏        | 101/871 [00:02<00:15, 49.03it/s]backtest loop:  12%|█▏        | 107/871 [00:02<00:15, 49.69it/s]backtest loop:  13%|█▎        | 112/871 [00:02<00:15, 49.42it/s]backtest loop:  13%|█▎        | 117/871 [00:02<00:15, 49.54it/s]backtest loop:  14%|█▍        | 123/871 [00:02<00:14, 50.23it/s]backtest loop:  15%|█▍        | 129/871 [00:02<00:15, 49.39it/s]backtest loop:  15%|█▌        | 135/871 [00:02<00:14, 50.55it/s]backtest loop:  16%|█▌        | 141/871 [00:02<00:14, 51.45it/s]backtest loop:  17%|█▋        | 147/871 [00:02<00:13, 51.94it/s]backtest loop:  18%|█▊        | 153/871 [00:03<00:13, 52.33it/s]backtest loop:  18%|█▊        | 159/871 [00:03<00:14, 50.45it/s]backtest loop:  19%|█▉        | 165/871 [00:03<00:13, 50.97it/s]backtest loop:  20%|█▉        | 171/871 [00:03<00:13, 51.24it/s]backtest loop:  20%|██        | 177/871 [00:03<00:13, 51.41it/s]backtest loop:  21%|██        | 183/871 [00:03<00:13, 51.85it/s]backtest loop:  22%|██▏       | 189/871 [00:03<00:13, 50.30it/s]backtest loop:  22%|██▏       | 195/871 [00:03<00:13, 50.56it/s]backtest loop:  23%|██▎       | 201/871 [00:04<00:13, 50.53it/s]backtest loop:  24%|██▍       | 207/871 [00:04<00:13, 50.86it/s]backtest loop:  24%|██▍       | 213/871 [00:04<00:12, 51.17it/s]backtest loop:  25%|██▌       | 219/871 [00:04<00:13, 49.98it/s]backtest loop:  26%|██▌       | 225/871 [00:04<00:12, 50.42it/s]backtest loop:  27%|██▋       | 231/871 [00:04<00:12, 50.63it/s]backtest loop:  27%|██▋       | 237/871 [00:04<00:12, 51.08it/s]backtest loop:  28%|██▊       | 243/871 [00:04<00:12, 51.48it/s]backtest loop:  29%|██▊       | 249/871 [00:04<00:12, 50.33it/s]backtest loop:  29%|██▉       | 255/871 [00:05<00:11, 51.34it/s]backtest loop:  30%|██▉       | 261/871 [00:05<00:11, 51.83it/s]backtest loop:  31%|███       | 267/871 [00:05<00:11, 52.54it/s]backtest loop:  31%|███▏      | 273/871 [00:05<00:11, 51.39it/s]backtest loop:  32%|███▏      | 279/871 [00:05<00:11, 50.02it/s]backtest loop:  33%|███▎      | 285/871 [00:05<00:11, 50.50it/s]backtest loop:  33%|███▎      | 291/871 [00:05<00:11, 50.82it/s]backtest loop:  34%|███▍      | 297/871 [00:05<00:11, 51.25it/s]backtest loop:  35%|███▍      | 303/871 [00:06<00:11, 49.96it/s]backtest loop:  35%|███▌      | 309/871 [00:06<00:11, 50.12it/s]backtest loop:  36%|███▌      | 315/871 [00:06<00:11, 50.41it/s]backtest loop:  37%|███▋      | 321/871 [00:06<00:11, 48.84it/s]backtest loop:  37%|███▋      | 326/871 [00:06<00:11, 48.96it/s]backtest loop:  38%|███▊      | 332/871 [00:06<00:10, 49.70it/s]backtest loop:  39%|███▉      | 338/871 [00:06<00:10, 50.07it/s]backtest loop:  39%|███▉      | 344/871 [00:06<00:10, 48.53it/s]backtest loop:  40%|████      | 349/871 [00:06<00:10, 48.59it/s]backtest loop:  41%|████      | 354/871 [00:07<00:10, 48.84it/s]backtest loop:  41%|████      | 359/871 [00:07<00:10, 49.01it/s]backtest loop:  42%|████▏     | 364/871 [00:07<00:10, 49.09it/s]backtest loop:  42%|████▏     | 369/871 [00:07<00:10, 49.17it/s]backtest loop:  43%|████▎     | 374/871 [00:07<00:10, 49.09it/s]backtest loop:  44%|████▎     | 379/871 [00:07<00:09, 49.25it/s]backtest loop:  44%|████▍     | 385/871 [00:07<00:09, 49.98it/s]backtest loop:  45%|████▍     | 390/871 [00:07<00:09, 49.77it/s]backtest loop:  45%|████▌     | 396/871 [00:07<00:09, 50.23it/s]backtest loop:  46%|████▌     | 402/871 [00:08<00:09, 50.29it/s]backtest loop:  47%|████▋     | 408/871 [00:08<00:09, 48.62it/s]backtest loop:  47%|████▋     | 413/871 [00:08<00:09, 48.80it/s]backtest loop:  48%|████▊     | 419/871 [00:08<00:09, 49.73it/s]backtest loop:  49%|████▊     | 424/871 [00:08<00:08, 49.79it/s]backtest loop:  49%|████▉     | 429/871 [00:08<00:08, 49.73it/s]backtest loop:  50%|████▉     | 434/871 [00:08<00:08, 49.78it/s]backtest loop:  50%|█████     | 439/871 [00:08<00:08, 49.81it/s]backtest loop:  51%|█████     | 445/871 [00:08<00:08, 50.28it/s]backtest loop:  52%|█████▏    | 451/871 [00:08<00:08, 50.22it/s]backtest loop:  52%|█████▏    | 457/871 [00:09<00:08, 48.64it/s]backtest loop:  53%|█████▎    | 462/871 [00:09<00:08, 48.96it/s]backtest loop:  54%|█████▎    | 468/871 [00:09<00:08, 49.76it/s]backtest loop:  54%|█████▍    | 474/871 [00:09<00:07, 50.23it/s]backtest loop:  55%|█████▌    | 480/871 [00:09<00:07, 50.64it/s]backtest loop:  56%|█████▌    | 486/871 [00:09<00:07, 50.61it/s]backtest loop:  56%|█████▋    | 492/871 [00:09<00:07, 49.69it/s]backtest loop:  57%|█████▋    | 498/871 [00:09<00:07, 50.46it/s]backtest loop:  58%|█████▊    | 504/871 [00:10<00:07, 51.25it/s]backtest loop:  59%|█████▊    | 510/871 [00:10<00:07, 50.35it/s]backtest loop:  59%|█████▉    | 516/871 [00:10<00:06, 51.31it/s]backtest loop:  60%|█████▉    | 522/871 [00:10<00:06, 52.03it/s]backtest loop:  61%|██████    | 528/871 [00:10<00:06, 52.33it/s]backtest loop:  61%|██████▏   | 534/871 [00:10<00:06, 52.32it/s]backtest loop:  62%|██████▏   | 540/871 [00:10<00:06, 51.10it/s]backtest loop:  63%|██████▎   | 546/871 [00:10<00:06, 51.72it/s]backtest loop:  63%|██████▎   | 552/871 [00:10<00:06, 52.03it/s]backtest loop:  64%|██████▍   | 558/871 [00:11<00:05, 52.35it/s]backtest loop:  65%|██████▍   | 564/871 [00:11<00:06, 51.09it/s]backtest loop:  65%|██████▌   | 570/871 [00:11<00:05, 51.74it/s]backtest loop:  66%|██████▌   | 576/871 [00:11<00:05, 50.82it/s]backtest loop:  67%|██████▋   | 582/871 [00:11<00:05, 51.41it/s]backtest loop:  68%|██████▊   | 588/871 [00:11<00:05, 52.04it/s]backtest loop:  68%|██████▊   | 594/871 [00:11<00:05, 52.41it/s]backtest loop:  69%|██████▉   | 600/871 [00:11<00:05, 51.03it/s]backtest loop:  70%|██████▉   | 606/871 [00:12<00:05, 51.48it/s]backtest loop:  70%|███████   | 612/871 [00:12<00:05, 51.75it/s]backtest loop:  71%|███████   | 618/871 [00:12<00:04, 52.05it/s]backtest loop:  72%|███████▏  | 624/871 [00:12<00:04, 52.67it/s]backtest loop:  72%|███████▏  | 630/871 [00:12<00:04, 51.30it/s]backtest loop:  73%|███████▎  | 636/871 [00:12<00:04, 52.11it/s]backtest loop:  74%|███████▎  | 642/871 [00:12<00:04, 52.35it/s]backtest loop:  74%|███████▍  | 648/871 [00:12<00:04, 52.60it/s]backtest loop:  75%|███████▌  | 654/871 [00:12<00:04, 52.67it/s]backtest loop:  76%|███████▌  | 660/871 [00:13<00:04, 51.23it/s]backtest loop:  76%|███████▋  | 666/871 [00:13<00:03, 51.80it/s]backtest loop:  77%|███████▋  | 672/871 [00:13<00:03, 50.55it/s]backtest loop:  78%|███████▊  | 678/871 [00:13<00:03, 50.59it/s]backtest loop:  79%|███████▊  | 684/871 [00:13<00:03, 49.46it/s]backtest loop:  79%|███████▉  | 690/871 [00:13<00:03, 50.55it/s]backtest loop:  80%|███████▉  | 696/871 [00:13<00:03, 51.10it/s]backtest loop:  81%|████████  | 702/871 [00:13<00:03, 51.64it/s]backtest loop:  81%|████████▏ | 708/871 [00:14<00:03, 51.76it/s]backtest loop:  82%|████████▏ | 714/871 [00:14<00:03, 50.45it/s]backtest loop:  83%|████████▎ | 720/871 [00:14<00:02, 50.88it/s]backtest loop:  83%|████████▎ | 726/871 [00:14<00:02, 51.62it/s]backtest loop:  84%|████████▍ | 732/871 [00:14<00:02, 50.30it/s]backtest loop:  85%|████████▍ | 738/871 [00:14<00:02, 49.66it/s]backtest loop:  85%|████████▌ | 744/871 [00:14<00:02, 50.29it/s]backtest loop:  86%|████████▌ | 750/871 [00:14<00:02, 50.95it/s]backtest loop:  87%|████████▋ | 756/871 [00:14<00:02, 51.49it/s]backtest loop:  87%|████████▋ | 762/871 [00:15<00:02, 50.34it/s]backtest loop:  88%|████████▊ | 768/871 [00:15<00:02, 51.17it/s]backtest loop:  89%|████████▉ | 774/871 [00:15<00:01, 51.58it/s]backtest loop:  90%|████████▉ | 780/871 [00:15<00:01, 51.96it/s]backtest loop:  90%|█████████ | 786/871 [00:15<00:01, 52.27it/s]backtest loop:  91%|█████████ | 792/871 [00:15<00:01, 50.68it/s]backtest loop:  92%|█████████▏| 798/871 [00:15<00:01, 51.16it/s]backtest loop:  92%|█████████▏| 804/871 [00:15<00:01, 51.72it/s]backtest loop:  93%|█████████▎| 810/871 [00:16<00:01, 50.32it/s]backtest loop:  94%|█████████▎| 816/871 [00:16<00:01, 50.90it/s]backtest loop:  94%|█████████▍| 822/871 [00:16<00:00, 51.30it/s]backtest loop:  95%|█████████▌| 828/871 [00:16<00:00, 50.37it/s]backtest loop:  96%|█████████▌| 834/871 [00:16<00:00, 51.14it/s]backtest loop:  96%|█████████▋| 840/871 [00:16<00:00, 51.82it/s]backtest loop:  97%|█████████▋| 846/871 [00:16<00:00, 50.44it/s]backtest loop:  98%|█████████▊| 852/871 [00:16<00:00, 50.78it/s]backtest loop:  99%|█████████▊| 858/871 [00:16<00:00, 50.96it/s]backtest loop:  99%|█████████▉| 864/871 [00:17<00:00, 51.57it/s]backtest loop: 100%|█████████▉| 870/871 [00:17<00:00, 51.92it/s]backtest loop: 100%|██████████| 871/871 [00:17<00:00, 50.61it/s]
+[8:MainThread](2026-11-27 02:50:12,827) INFO - qlib.workflow - [record_temp.py:521] - Portfolio analysis record 'port_analysis_1day.pkl' has been saved as the artifact of the Experiment 494335663496732725
+[8:MainThread](2026-11-27 02:50:12,835) INFO - qlib.workflow - [record_temp.py:546] - Indicator analysis record 'indicator_analysis_1day.pkl' has been saved as the artifact of the Experiment 494335663496732725
+[8:MainThread](2026-11-27 02:50:13,341) INFO - qlib.timer - [log.py:127] - Time cost: 0.000s | waiting `async_log` Done
+'The following are analysis results of benchmark return(1day).'
+                       risk
+mean               0.000161
+std                0.014384
+annualized_return  0.038237
+information_ratio  0.172314
+max_drawdown      -0.487617
+'The following are analysis results of the excess return without cost(1day).'
+                       risk
+mean               0.000597
+std                0.004364
+annualized_return  0.142131
+information_ratio  2.110996
+max_drawdown      -0.108088
+'The following are analysis results of the excess return with cost(1day).'
+                       risk
+mean               0.000450
+std                0.004365
+annualized_return  0.107197
+information_ratio  1.591863
+max_drawdown      -0.135418
+'The following are analysis results of indicators(1day).'
+     value
+ffr    1.0
+pa     0.0
+pos    0.0
+[2508:MainThread](2026-11-27 02:50:16,056) INFO - qlib.Initialization - [config.py:452] - default_conf: client.
+[2508:MainThread](2026-11-27 02:50:16,080) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+[2508:MainThread](2026-11-27 02:50:16,080) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}
+Latest recorder: {'class': 'Recorder', 'id': '3e8d9de03a07473fbda851c49588132b', 'name': 'mlflow_recorder', 'experiment_id': '494335663496732725', 'start_time': '2026-11-27 01:54:23', 'end_time': '2026-11-27 02:50:13', 'status': 'FINISHED'}
+Output has been saved to /workspace/qlib_workspace/qlib_res.csv

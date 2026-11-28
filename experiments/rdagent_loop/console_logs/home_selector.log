@@ -1,0 +1,4 @@
+2026-11-24 22:01:02.558 +00:00 | WARNING  | rdagent.app.utils.health_check:env_check:96 - We did not find BACKEND in your configuration, please add it to your .env file. You can run a command like this: `dotenv set BACKEND rdagent.oai.backend.LiteLLMAPIBackend`
+2026-11-24 22:01:02.559 +00:00 | ERROR    | rdagent.app.utils.health_check:env_check:121 - No valid configuration was found, please check your .env file.
+2026-11-24 22:01:02.559 +00:00 | INFO     | rdagent.app.utils.health_check:env_check:123 - 🚀 Starting test...
+

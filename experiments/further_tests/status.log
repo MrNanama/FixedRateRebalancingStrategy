@@ -1,0 +1,112 @@
+2026-11-26 23:37:52 eval us start
+2026-11-27 00:07:44 eval us done
+2026-11-27 00:07:44 eval cn start
+2026-11-27 01:17:29 eval cn done
+2026-11-27 01:17:29 lgb20__cn500__s0 start
+2026-11-27 01:18:48 lgb20__cn500__s0 done: IC/RankIC/IR/ann/mdd = 0.0251	0.0332	0.727	0.0479	-0.0883
+2026-11-27 01:18:48 lgb158__cn500__s0 start
+2026-11-27 01:22:01 lgb158__cn500__s0 done: IC/RankIC/IR/ann/mdd = 0.0369	0.0458	1.402	0.1095	-0.1120
+2026-11-27 01:22:01 lgb158__cn300__s0 start
+2026-11-27 01:23:58 lgb158__cn300__s0 done: IC/RankIC/IR/ann/mdd = 0.0484	0.0503	1.387	0.1249	-0.1082
+2026-11-27 01:23:58 lgb20__early__s0 start
+2026-11-27 01:24:54 lgb20__early__s0 done: IC/RankIC/IR/ann/mdd = 0.0451	0.0478	1.806	0.1834	-0.0717
+2026-11-27 01:24:54 lgb20__wf2021__s0 start
+2026-11-27 01:25:36 lgb20__wf2021__s0 done: IC/RankIC/IR/ann/mdd = 0.0195	0.0122	1.545	0.1502	-0.0459
+2026-11-27 01:25:36 lgb20__wf2022__s0 start
+2026-11-27 01:26:20 lgb20__wf2022__s0 done: IC/RankIC/IR/ann/mdd = 0.0101	0.0057	-0.245	-0.0244	-0.1451
+2026-11-27 01:26:20 lgb20__wf2023__s0 start
+2026-11-27 01:27:03 lgb20__wf2023__s0 done: IC/RankIC/IR/ann/mdd = -0.0049	-0.0084	-1.430	-0.1045	-0.1341
+2026-11-27 01:27:03 gru__ndx__s1 start
+2026-11-27 01:34:21 gru__ndx__s1 done: IC/RankIC/IR/ann/mdd = 0.0150	0.0144	-0.277	-0.0276	-0.2758
+2026-11-27 01:34:21 stockgru__ndx__s1 start
+2026-11-27 01:40:05 stockgru__ndx__s1 done: IC/RankIC/IR/ann/mdd = 0.0054	0.0115	-0.524	-0.0449	-0.2391
+2026-11-27 01:40:05 stockgru__cn300__s1 start
+2026-11-27 01:54:20 stockgru__cn300__s1 done: IC/RankIC/IR/ann/mdd = 0.0283	0.0372	0.521	0.0387	-0.1315
+2026-11-27 01:54:20 gru__cn500__s1 start
+2026-11-27 02:50:16 gru__cn500__s1 done: IC/RankIC/IR/ann/mdd = 0.0400	0.0447	1.592	0.1072	-0.1354
+2026-11-27 02:50:16 gru__early__s1 start
+2026-11-27 03:08:45 gru__early__s1 done: IC/RankIC/IR/ann/mdd = 0.0668	0.0655	1.753	0.1929	-0.0915
+2026-11-27 03:08:45 gru__wf2021__s1 start
+2026-11-27 03:26:26 gru__wf2021__s1 done: IC/RankIC/IR/ann/mdd = 0.0227	0.0144	1.676	0.1620	-0.0494
+2026-11-27 03:26:26 gru__wf2022__s1 start
+2026-11-27 03:42:52 gru__wf2022__s1 done: IC/RankIC/IR/ann/mdd = 0.0203	0.0175	1.097	0.0925	-0.0598
+2026-11-27 03:42:52 gru__wf2023__s1 start
+2026-11-27 04:03:17 gru__wf2023__s1 done: IC/RankIC/IR/ann/mdd = -0.0011	0.0013	-0.363	-0.0200	-0.0589
+2026-11-27 04:03:17 stockgru__cn500__s1 start
+2026-11-27 04:33:27 stockgru__cn500__s1 done: IC/RankIC/IR/ann/mdd = 0.0389	0.0523	1.061	0.0638	-0.1072
+2026-11-27 04:33:27 gru__ndx__s2 start
+2026-11-27 04:38:37 gru__ndx__s2 done: IC/RankIC/IR/ann/mdd = 0.0021	0.0059	-1.219	-0.1253	-0.5186
+2026-11-27 04:38:37 stockgru__ndx__s2 start
+2026-11-27 04:43:05 stockgru__ndx__s2 done: IC/RankIC/IR/ann/mdd = 0.0076	0.0066	-0.896	-0.0921	-0.5207
+2026-11-27 04:43:05 stockgru__cn300__s2 start
+2026-11-27 04:58:05 stockgru__cn300__s2 done: IC/RankIC/IR/ann/mdd = 0.0298	0.0419	0.439	0.0296	-0.0951
+2026-11-27 04:58:05 gru__cn500__s2 start
+2026-11-27 05:33:08 gru__cn500__s2 done: IC/RankIC/IR/ann/mdd = 0.0379	0.0484	0.919	0.0527	-0.0969
+2026-11-27 05:33:08 gru__early__s2 start
+2026-11-27 05:55:25 gru__early__s2 done: IC/RankIC/IR/ann/mdd = 0.0671	0.0652	1.493	0.1608	-0.1249
+2026-11-27 05:55:25 gru__wf2021__s2 start
+2026-11-27 06:13:09 gru__wf2021__s2 done: IC/RankIC/IR/ann/mdd = 0.0268	0.0129	1.453	0.1685	-0.0836
+2026-11-27 06:13:09 gru__wf2022__s2 start
+2026-11-27 06:27:27 gru__wf2022__s2 done: IC/RankIC/IR/ann/mdd = 0.0229	0.0246	0.822	0.0732	-0.0703
+2026-11-27 06:27:27 gru__wf2023__s2 start
+2026-11-27 06:44:10 gru__wf2023__s2 done: IC/RankIC/IR/ann/mdd = -0.0095	-0.0090	-1.679	-0.1013	-0.1178
+2026-11-27 06:44:10 stockgru__cn500__s2 start
+2026-11-27 07:19:44 stockgru__cn500__s2 done: IC/RankIC/IR/ann/mdd = 0.0424	0.0563	1.076	0.0638	-0.0809
+2026-11-27 07:19:44 gru__ndx__s3 start
+2026-11-27 07:28:00 gru__ndx__s3 done: IC/RankIC/IR/ann/mdd = 0.0139	0.0123	-0.459	-0.0414	-0.2083
+2026-11-27 07:28:00 stockgru__ndx__s3 start
+2026-11-27 07:32:41 stockgru__ndx__s3 done: IC/RankIC/IR/ann/mdd = 0.0033	0.0083	-0.773	-0.0673	-0.2903
+2026-11-27 07:32:41 stockgru__cn300__s3 start
+2026-11-27 07:46:21 stockgru__cn300__s3 done: IC/RankIC/IR/ann/mdd = 0.0264	0.0429	0.295	0.0189	-0.1038
+2026-11-27 07:46:21 gru__cn500__s3 start
+2026-11-27 08:32:25 gru__cn500__s3 done: IC/RankIC/IR/ann/mdd = 0.0369	0.0469	0.973	0.0561	-0.1115
+2026-11-27 08:32:25 gru__early__s3 start
+2026-11-27 08:54:26 gru__early__s3 done: IC/RankIC/IR/ann/mdd = 0.0666	0.0664	2.209	0.2287	-0.1631
+2026-11-27 08:54:26 gru__wf2021__s3 start
+2026-11-27 09:13:14 gru__wf2021__s3 done: IC/RankIC/IR/ann/mdd = 0.0225	0.0145	1.055	0.1116	-0.0755
+2026-11-27 09:13:14 gru__wf2022__s3 start
+2026-11-27 09:35:05 gru__wf2022__s3 done: IC/RankIC/IR/ann/mdd = 0.0196	0.0290	0.972	0.0633	-0.0505
+2026-11-27 09:35:05 gru__wf2023__s3 start
+2026-11-27 09:48:58 gru__wf2023__s3 done: IC/RankIC/IR/ann/mdd = -0.0162	-0.0113	-1.752	-0.1319	-0.1724
+2026-11-27 09:48:58 stockgru__cn500__s3 start
+2026-11-27 10:20:27 stockgru__cn500__s3 done: IC/RankIC/IR/ann/mdd = 0.0394	0.0546	0.720	0.0430	-0.1243
+2026-11-27 10:20:27 gru__ndx__s4 start
+2026-11-27 10:29:07 gru__ndx__s4 done: IC/RankIC/IR/ann/mdd = 0.0126	0.0123	-0.519	-0.0473	-0.2956
+2026-11-27 10:29:07 stockgru__ndx__s4 start
+2026-11-27 10:33:12 stockgru__ndx__s4 done: IC/RankIC/IR/ann/mdd = 0.0079	0.0108	-0.811	-0.0702	-0.3581
+2026-11-27 10:33:12 stockgru__cn300__s4 start
+2026-11-27 10:48:06 stockgru__cn300__s4 done: IC/RankIC/IR/ann/mdd = 0.0267	0.0388	0.591	0.0407	-0.0924
+2026-11-27 10:48:06 gru__cn500__s4 start
+2026-11-27 11:44:40 gru__cn500__s4 done: IC/RankIC/IR/ann/mdd = 0.0416	0.0473	1.218	0.0733	-0.1353
+2026-11-27 11:44:40 gru__early__s4 start
+2026-11-27 12:02:20 gru__early__s4 done: IC/RankIC/IR/ann/mdd = 0.0633	0.0639	1.807	0.1952	-0.0887
+2026-11-27 12:02:20 gru__wf2021__s4 start
+2026-11-27 12:16:48 gru__wf2021__s4 done: IC/RankIC/IR/ann/mdd = 0.0186	0.0130	1.406	0.1374	-0.0621
+2026-11-27 12:16:48 gru__wf2022__s4 start
+2026-11-27 12:36:06 gru__wf2022__s4 done: IC/RankIC/IR/ann/mdd = 0.0135	0.0108	0.491	0.0435	-0.0769
+2026-11-27 12:36:06 gru__wf2023__s4 start
+2026-11-27 12:50:49 gru__wf2023__s4 done: IC/RankIC/IR/ann/mdd = -0.0141	-0.0112	-1.828	-0.1290	-0.1639
+2026-11-27 12:50:49 stockgru__cn500__s4 start
+2026-11-27 13:27:16 stockgru__cn500__s4 done: IC/RankIC/IR/ann/mdd = 0.0414	0.0549	1.155	0.0680	-0.1233
+2026-11-27 13:27:16 gru__ndx__s5 start
+2026-11-27 13:37:15 gru__ndx__s5 done: IC/RankIC/IR/ann/mdd = 0.0114	0.0109	-0.754	-0.0713	-0.3516
+2026-11-27 13:37:15 stockgru__ndx__s5 start
+2026-11-27 13:42:05 stockgru__ndx__s5 done: IC/RankIC/IR/ann/mdd = 0.0098	0.0144	-0.540	-0.0473	-0.3477
+2026-11-27 13:42:05 stockgru__cn300__s5 start
+2026-11-27 13:58:19 stockgru__cn300__s5 done: IC/RankIC/IR/ann/mdd = 0.0283	0.0420	0.292	0.0209	-0.1281
+2026-11-27 13:58:19 gru__cn500__s5 start
+2026-11-27 14:36:07 gru__cn500__s5 done: IC/RankIC/IR/ann/mdd = 0.0373	0.0458	0.636	0.0384	-0.1646
+2026-11-27 14:36:07 gru__early__s5 start
+2026-11-27 15:00:46 gru__early__s5 done: IC/RankIC/IR/ann/mdd = 0.0650	0.0622	1.821	0.2017	-0.1171
+2026-11-27 15:00:46 gru__wf2021__s5 start
+2026-11-27 15:15:46 gru__wf2021__s5 done: IC/RankIC/IR/ann/mdd = 0.0103	0.0066	-0.226	-0.0176	-0.1066
+2026-11-27 15:15:46 gru__wf2022__s5 start
+2026-11-27 15:38:02 gru__wf2022__s5 done: IC/RankIC/IR/ann/mdd = 0.0193	0.0239	0.604	0.0386	-0.0409
+2026-11-27 15:38:02 gru__wf2023__s5 start
+2026-11-27 15:51:50 gru__wf2023__s5 done: IC/RankIC/IR/ann/mdd = -0.0154	-0.0132	-2.626	-0.1475	-0.1551
+2026-11-27 15:51:50 stockgru__cn500__s5 start
+2026-11-27 16:20:41 stockgru__cn500__s5 done: IC/RankIC/IR/ann/mdd = 0.0330	0.0518	0.194	0.0115	-0.2053
+2026-11-27 16:20:41 TRAIN_DONE
+2026-11-27 16:20:41 eval early start
+2026-11-27 16:31:10 eval early done
+2026-11-27 16:31:10 ALLDONE

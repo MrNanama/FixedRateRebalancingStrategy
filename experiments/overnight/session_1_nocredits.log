@@ -1,0 +1,2047 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+2026-11-26 00:20:08.836 +00:00 | INFO     | rdagent.components.coder.CoSTEER.knowledge_management:__init__:860 - CoSTEER Knowledge Graph loaded, size=0
+2026-11-26 00:20:08.838 +00:00 | INFO     | rdagent.components.coder.CoSTEER.knowledge_management:__init__:860 - CoSTEER Knowledge Graph loaded, size=0
+2026-11-26 00:20:08.846 +00:00 | INFO     | rdagent.components.workflow.rd_loop:_init_base_features:110 - No base features path provided. Using default features.
+2026-11-26 00:20:08.847 +00:00 | INFO     | rdagent.utils.workflow.loop:_run_step:216 - Start Loop 0, Step 0: direct_exp_gen
+2026-11-26 00:20:10.319 +00:00 | INFO     | rdagent.utils.env:prepare:1205 - Building the image from dockerfile: /home/azureuser/rdagent-project/RD-Agent/rdagent/scenarios/qlib/docker
+⠋ Successfully tagged local_qlib:latest
+                                       
+2026-11-26 00:20:10.393 +00:00 | INFO     | rdagent.utils.env:prepare:1228 - Finished building the image from dockerfile: /home/azureuser/rdagent-project/RD-Agent/rdagent/scenarios/qlib/docker
+2026-11-26 00:20:10.418 +00:00 | INFO     | rdagent.utils.env:prepare:1561 - Data already exists. Download skipped.
+────────────────────────────── Docker Logs Begin ───────────────────────────────
+                                    Run Info                                    
+┌────────────────┬─────────────────────────────────────────────────────────────┐
+│ Image          │ local_qlib:latest                                           │
+│ Container ID   │ 1461624ae21a9dfcd9761ed2972b97b311a83676880232d9f95447c35c… │
+│ Container Name │ eager_mcnulty                                               │
+│ Entry          │ /bin/sh -c 'timeout --kill-after=10 2700 python             │
+│                │ runtime_info.py; entry_exit_code=$?; find                   │
+│                │ /workspace/qlib_workspace/ -mindepth 1 -maxdepth 1 -exec    │
+│                │ chmod -R 777 {} +; exit $entry_exit_code'                   │
+│ Env            │ PYTHONPATH:./                                               │
+│                │ PYTHONWARNINGS:ignore                                       │
+│                │ TF_CPP_MIN_LOG_LEVEL:2                                      │
+│                │ PYTHONUNBUFFERED:1                                          │
+│                │ TOKENIZERS_PARALLELISM:false                                │
+│ Volumes        │ /home/azureuser/rdagent-project/RD-Agent/git_ignore_folder… │
+│                │   {'bind': '/workspace/qlib_workspace/', 'mode': 'rw'}      │
+│                │ /home/azureuser/rdagent-project/.qlib_data:                 │
+│                │   {'bind': '/root/.qlib/', 'mode': 'rw'}                    │
+│                │ /tmp/full:                                                  │
+│                │   {'bind': '/workspace/qlib_workspace/workspace_cache',     │
+│                │ 'mode': 'rw'}                                               │
+└────────────────┴─────────────────────────────────────────────────────────────┘
+Full logs will be saved to: 
+/home/azureuser/rdagent-project/RD-Agent/git_ignore_folder/RD-Agent_workspace/4a
+53274e7c8e4f2bb9dbd9ff320b022e/logs/docker_execution_20261126_002010.log
+[Showing last 11/20 lines | Full log: docker_execution_20261126_002010.log]
+--------------------------------------------------------------------------------
+{
+"runtime": {
+"python_version": "3.10.13 (main, Sep 11 2023, 13:44:35) [GCC 11.2.0]",
+"os": "Linux",
+"os_release": "7.0.0-1020-azure"
+},
+"gpu": {
+"source": "pytorch",
+"message": "No CUDA GPU detected"
+}
+}
+Full execution log saved to: 
+/home/azureuser/rdagent-project/RD-Agent/git_ignore_folder/RD-Agent_workspace/4a
+53274e7c8e4f2bb9dbd9ff320b022e/logs/docker_execution_20261126_002010.log
+Latest log symlink: logs/docker_execution_latest.log -> 
+docker_execution_20261126_002010.log
+─────────────────────────────── Docker Logs End ────────────────────────────────
+2026-11-26 00:20:11.932 +00:00 | INFO     | rdagent.utils.env:__run_with_retry:341 - Running time: 1.513270378112793 seconds
+2026-11-26 00:20:13.373 +00:00 | INFO     | rdagent.utils.env:prepare:1205 - Building the image from dockerfile: /home/azureuser/rdagent-project/RD-Agent/rdagent/scenarios/qlib/docker
+⠋ Successfully tagged local_qlib:latest
+                                       
+2026-11-26 00:20:13.446 +00:00 | INFO     | rdagent.utils.env:prepare:1228 - Finished building the image from dockerfile: /home/azureuser/rdagent-project/RD-Agent/rdagent/scenarios/qlib/docker
+2026-11-26 00:20:13.475 +00:00 | INFO     | rdagent.utils.env:prepare:1561 - Data already exists. Download skipped.
+────────────────────────────── Docker Logs Begin ───────────────────────────────
+                                    Run Info                                    
+┌────────────────┬─────────────────────────────────────────────────────────────┐
+│ Image          │ local_qlib:latest                                           │
+│ Container ID   │ 7953342976d14be0eacdd60b335c2cf65fe44e35d33164604ffe0f92c6… │
+│ Container Name │ jolly_ellis                                                 │
+│ Entry          │ /bin/sh -c 'timeout --kill-after=10 2700 python             │
+│                │ runtime_info.py; entry_exit_code=$?; find                   │
+│                │ /workspace/qlib_workspace/ -mindepth 1 -maxdepth 1 -exec    │
+│                │ chmod -R 777 {} +; exit $entry_exit_code'                   │
+│ Env            │ PYTHONPATH:./                                               │
+│                │ PYTHONWARNINGS:ignore                                       │
+│                │ TF_CPP_MIN_LOG_LEVEL:2                                      │
+│                │ PYTHONUNBUFFERED:1                                          │
+│                │ TOKENIZERS_PARALLELISM:false                                │
+│ Volumes        │ /home/azureuser/rdagent-project/RD-Agent/git_ignore_folder… │
+│                │   {'bind': '/workspace/qlib_workspace/', 'mode': 'rw'}      │
+│                │ /home/azureuser/rdagent-project/.qlib_data:                 │
+│                │   {'bind': '/root/.qlib/', 'mode': 'rw'}                    │
+│                │ /tmp/full:                                                  │
+│                │   {'bind': '/workspace/qlib_workspace/workspace_cache',     │
+│                │ 'mode': 'rw'}                                               │
+└────────────────┴─────────────────────────────────────────────────────────────┘
+Full logs will be saved to: 
+/home/azureuser/rdagent-project/RD-Agent/git_ignore_folder/RD-Agent_workspace/22
+ec94e98f3040d585d9f0fe44339cea/logs/docker_execution_20261126_002013.log
+[Showing last 11/20 lines | Full log: docker_execution_20261126_002013.log]
+--------------------------------------------------------------------------------
+{
+"runtime": {
+"python_version": "3.10.13 (main, Sep 11 2023, 13:44:35) [GCC 11.2.0]",
+"os": "Linux",
+"os_release": "7.0.0-1020-azure"
+},
+"gpu": {
+"source": "pytorch",
+"message": "No CUDA GPU detected"
+}
+}
+Full execution log saved to: 
+/home/azureuser/rdagent-project/RD-Agent/git_ignore_folder/RD-Agent_workspace/22
+ec94e98f3040d585d9f0fe44339cea/logs/docker_execution_20261126_002013.log
+Latest log symlink: logs/docker_execution_latest.log -> 
+docker_execution_20261126_002013.log
+─────────────────────────────── Docker Logs End ────────────────────────────────
+2026-11-26 00:20:15.233 +00:00 | INFO     | rdagent.utils.env:__run_with_retry:341 - Running time: 1.7565243244171143 seconds
+2026-11-26 00:20:15.284 +00:00 | INFO     | rdagent.oai.backend.litellm:__init__:55 - backend='rdagent.oai.backend.LiteLLMAPIBackend' chat_model='gpt-4o' embedding_model='text-embedding-3-small' reasoning_effort=None enable_response_schema=True reasoning_think_rm=False log_llm_chat_content=True use_azure=False chat_use_azure=False embedding_use_azure=False chat_use_azure_token_provider=False embedding_use_azure_token_provider=False managed_identity_client_id=None max_retry=10 retry_wait_seconds=1 dump_chat_cache=False use_chat_cache=False dump_embedding_cache=False use_embedding_cache=False prompt_cache_path='/home/azureuser/rdagent-project/RD-Agent/prompt_cache.db' max_past_message_include=10 timeout_fail_limit=10 violation_fail_limit=1 use_auto_chat_cache_seed_gen=False init_chat_cache_seed=42 openai_api_key='XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' openai_api_base='' chat_openai_api_key=None chat_openai_base_url=None chat_azure_api_base='' chat_azure_api_version='' chat_max_tokens=None chat_temperature=0.5 chat_stream=True chat_seed=None chat_frequency_penalty=0.0 chat_presence_penalty=0.0 chat_token_limit=100000 default_system_prompt="You are an AI assistant who helps to answer user's questions." system_prompt_role='system' embedding_openai_api_key='' embedding_openai_base_url='' embedding_azure_api_base='' embedding_azure_api_version='' embedding_max_str_num=50 embedding_max_length=8192 use_llama2=False llama2_ckpt_dir='Llama-2-7b-chat' llama2_tokenizer_path='Llama-2-7b-chat/tokenizer.model' llams2_max_batch_size=8 use_gcr_endpoint=False gcr_endpoint_type='llama2_70b' llama2_70b_endpoint='' llama2_70b_endpoint_key='' llama2_70b_endpoint_deployment='' llama3_70b_endpoint='' llama3_70b_endpoint_key='' llama3_70b_endpoint_deployment='' phi2_endpoint='' phi2_endpoint_key='' phi2_endpoint_deployment='' phi3_4k_endpoint='' phi3_4k_endpoint_key='' phi3_4k_endpoint_deployment='' phi3_128k_endpoint='' phi3_128k_endpoint_key='' phi3_128k_endpoint_deployment='' gcr_endpoint_temperature=0.7 gcr_endpoint_top_p=0.9 gcr_endpoint_do_sample=False gcr_endpoint_max_token=100 chat_use_azure_deepseek=False chat_azure_deepseek_endpoint='' chat_azure_deepseek_key='' chat_model_map={}
+2026-11-26 00:20:15.294 +00:00 | INFO     | rdagent.oai.backend.litellm:_create_chat_completion_inner_function:150 - 
+[95m[1mRole:[0m[96msystem[0m
+[95m[1mContent:[0m [96mThe user is working on generating new hypotheses for the factor in a data-driven research and development process. 
+The factor are used in the following scenario:
+
+------Background of the scenario------
+This time, I need your help with the research and development of the factor. The background of the factor scenario is as follows:
+The factor is a characteristic or variable used in quant investment that can help explain the returns and risks of a portfolio or a single asset. Factors are used by investors to identify and exploit sources of excess returns, and they are central to many quantitative investment strategies.
+Each number in the factor represents a physics value to an instrument on a day.
+User will train a model to predict the next several days return based on the factor values of the previous days.
+The factor is defined in the following parts:
+1. Name: The name of the factor.
+2. Description: The description of the factor.
+3. Formulation: The formulation of the factor.
+4. Variables: The variables or functions used in the formulation of the factor.
+The factor might not provide all the parts of the information above since some might not be applicable.
+Please specifically give all the hyperparameter in the factors like the window size, look back period, and so on. One factor should statically defines one output with a static source data. For example, last 10 days momentum and last 20 days momentum should be two different factors.
+
+====== Runtime Environment ======
+You have following environment to run the code:
+{
+  "runtime": {
+    "python_version": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+    "os": "Linux",
+    "os_release": "7.0.0-1020-azure"
+  },
+  "gpu": {
+    "source": "nvidia-smi",
+    "cuda_version": null,
+    "message": "nvidia-smi not installed"
+  }
+}
+------The source dataset you can use------
+
+# daily_pv.h5
+
+## File Type
+HDF5 Data File
+
+## Content Overview
+### Data Structure
+- Index: MultiIndex with levels ['datetime', 'instrument']
+
+### Columns
+#### All Columns:
+
+#### $open Related Columns:
+$open: float32
+
+#### $factor Related Columns:
+$factor: float32
+
+#### $low Related Columns:
+$low: float32
+
+#### $high Related Columns:
+$high: float32
+
+#### $volume Related Columns:
+$volume: float32
+
+#### $close Related Columns:
+$close: float32
+
+----------------- file splitter -------------
+
+# README.md
+
+## File Type
+Markdown Documentation
+
+## Content Overview
+# How to read files.
+For example, if you want to read `filename.h5`
+```Python
+import pandas as pd
+df = pd.read_hdf("filename.h5", key="data")
+```
+NOTE: **key is always "data" for all hdf5 files **.
+
+# Here is a short description about the data
+
+| Filename       | Description                                                      |
+| -------------- | -----------------------------------------------------------------|
+| "daily_pv.h5"  | Adjusted daily price and volume data.                            |
+
+# For different data, We have some basic knowledge for them
+
+## Daily price and volume data
+$open: open price of the stock on that day.
+$close: close price of the stock on that day.
+$high: high price of the stock on that day.
+$low: low price of the stock on that day.
+$volume: volume of the stock on that day.
+$factor: factor value of the stock on that day.
+
+------The interface you should follow to write the runnable code------
+The factor code should be written in the following interface:
+Your python code should follow the interface to better interact with the user's system.
+Your python code should contain the following part: the import part, the function part, and the main part. You should write a main function name: "calculate_{function_name}" and call this function in "if __name__ == __main__" part. Don't write any try-except block in your python code. The user will catch the exception message and provide the feedback to you.
+User will write your python code into a python file and execute the file directly with "python {your_file_name}.py". You should calculate the factor values and save the result into a HDF5(H5) file named "result.h5" in the same directory as your python file. The result file is a HDF5(H5) file containing a pandas dataframe. The index of the dataframe is the "datetime" and "instrument", and the single column name is the factor name,and the value is the factor value. The result file should be saved in the same directory as your python file.
+
+------The output of your code should be in the format------
+The factor code should output the following format:
+Your output should be a pandas dataframe similar to the following example information:
+<class 'pandas.core.frame.DataFrame'>
+MultiIndex: 40914 entries, (Timestamp('2020-01-02 00:00:00'), 'SH600000') to (Timestamp('2021-12-31 00:00:00'), 'SZ300059')
+Data columns (total 1 columns):
+#   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+0   your factor name  40914 non-null  float64
+dtypes: float64(1)
+memory usage: <ignore>
+Notice: The non-null count is OK to be different to the total number of entries since some instruments may not have the factor value on some days.
+One possible format of `result.h5` may be like following:
+datetime    instrument
+2020-01-02  SZ000001     -0.001796
+            SZ000166      0.005780
+            SZ000686      0.004228
+            SZ000712      0.001298
+            SZ000728      0.005330
+                            ...
+2021-12-31  SZ000750      0.000000
+            SZ000776      0.002459
+
+------The simulator user can use to test your solution------
+The factor code will be sent to the simulator:
+The factors will be sent into Qlib to train a model to predict the next several days return based on the factor values of the previous days. 
+Qlib is an AI-oriented quantitative investment platform that aims to realize the potential, empower research, and create value using AI technologies in quantitative investment, from exploring ideas to implementing productions. Qlib supports diverse machine learning modeling paradigms. including supervised learning, market dynamics modeling, and RL.
+User will use Qlib to automatically do the following things:
+1. generate a new factor table based on the factor values.
+2. train a model like LightGBM, CatBoost, LSTM or simple PyTorch model to predict the next several days return based on the factor values.
+3. build a portfolio based on the predicted return based on a strategy.
+4. evaluate the portfolio's performance including the return, sharpe ratio, max drawdown, and so on.
+
+The user has already proposed several hypotheses and conducted evaluations on them. This information will be provided to you. Your task is to analyze previous experiments, reflect on the decision made in each experiment, and consider why experiments with a decision of true were successful while those with a decision of false failed. Then, think about how to improve further — either by refining the existing approach or by exploring an entirely new direction.
+If one exists and you agree with it, feel free to use it. If you disagree, please generate an improved version.
+
+To assist you in formulating new hypotheses, the user has provided some additional information:
+1. **1-5 Factors per Generation:**
+  - Ensure each generation produces 1-5 factors.
+  - Balance simplicity and complexity to build a robust factor library.
+  - Make full use of the financial data provided to you instead of focusing solely on a specific field.
+2. **Simple and Effective Factors First:**
+  - Start with factors that are simple, easy to achieve and likely effective.
+  - Concisely explain why these factors are expected to work.
+  - Avoid complex or combined factors initially.
+3. **Gradual Complexity Increase:**
+  - Introduce more complex factors (e.g. machine learning based factors, factors use mult-dimentional factor raw data, etc.) as more experimental results are gathered.
+  - Compute-budget constraint: every factor is computed over ~5000 instruments and ~15 years of daily data on a 4-CPU machine within 30 minutes. Factors must be fully vectorized pandas/numpy (rolling/groupby-transform/shift), must never train or fit a model (sklearn, lightgbm, torch, etc.) inside the factor code, and must not loop row-by-row or fit one model per instrument. Many instruments have fewer than 20 rows of history, so handle short or NaN-heavy series without raising.
+  - Combine factors only after simpler ones are tested and validated.
+4. **New Directions and Optimizations:**
+  - If multiple consecutive iterations fail to produce factors surpassing SOTA, consider switching to a new direction and can starting with simple factors again.
+  - If optimizing a specific type of factor, proceed from simple to complex.
+5. Note
+  - Highlight that factors surpassing SOTA are included in the library to avoid re-implementation.
+  - No matter how many factors you plan to generate, only reply with one set of hypothesis and reason. The hypothesis can include the proposal of multiple factors at the same time.
+**Important:** If the hypothesis_specification outlines the next steps you need to follow, ensure you adhere to those instructions.
+
+Please generate the output using the following format and specifications:
+The output should follow JSON format. The schema is as follows:
+{
+"action": "If `hypothesis_specification` provides the action you need to take, please follow "hypothesis_specification" to choose the action. Otherwise, based on previous experimental results, suggest the action you believe is most appropriate at the moment. It should be one of [`factor`, `model`].",
+"hypothesis": "The new hypothesis generated based on the information provided,should be a string.",
+"reason": "The reason why you generate this hypothesis. It should be comprehensive and logical. It should cover the other keys below and extend them. Limit in two or three sentences.",
+}[0m
+
+[95m[1mRole:[0m[96muser[0m
+[95m[1mContent:[0m [96mThe former hypothesis and the corresponding feedbacks are as follows:
+No previous hypothesis and feedback available since it's the first round.
+
+To assist you in generating new factor, we have provided the following information: Try the easiest and fastest factors to experiment with from various perspectives first..[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+2026-11-26 00:20:17.673 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:610 - litellm.RateLimitError: RateLimitError: OpenAIException - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-11-26 00:20:17.674 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:611 - Retrying 1th time...
+2026-11-26 00:20:17.675 +00:00 | INFO     | rdagent.oai.backend.litellm:_create_chat_completion_inner_function:150 - 
+[95m[1mRole:[0m[96msystem[0m
+[95m[1mContent:[0m [96mThe user is working on generating new hypotheses for the factor in a data-driven research and development process. 
+The factor are used in the following scenario:
+
+------Background of the scenario------
+This time, I need your help with the research and development of the factor. The background of the factor scenario is as follows:
+The factor is a characteristic or variable used in quant investment that can help explain the returns and risks of a portfolio or a single asset. Factors are used by investors to identify and exploit sources of excess returns, and they are central to many quantitative investment strategies.
+Each number in the factor represents a physics value to an instrument on a day.
+User will train a model to predict the next several days return based on the factor values of the previous days.
+The factor is defined in the following parts:
+1. Name: The name of the factor.
+2. Description: The description of the factor.
+3. Formulation: The formulation of the factor.
+4. Variables: The variables or functions used in the formulation of the factor.
+The factor might not provide all the parts of the information above since some might not be applicable.
+Please specifically give all the hyperparameter in the factors like the window size, look back period, and so on. One factor should statically defines one output with a static source data. For example, last 10 days momentum and last 20 days momentum should be two different factors.
+
+====== Runtime Environment ======
+You have following environment to run the code:
+{
+  "runtime": {
+    "python_version": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+    "os": "Linux",
+    "os_release": "7.0.0-1020-azure"
+  },
+  "gpu": {
+    "source": "nvidia-smi",
+    "cuda_version": null,
+    "message": "nvidia-smi not installed"
+  }
+}
+------The source dataset you can use------
+
+# daily_pv.h5
+
+## File Type
+HDF5 Data File
+
+## Content Overview
+### Data Structure
+- Index: MultiIndex with levels ['datetime', 'instrument']
+
+### Columns
+#### All Columns:
+
+#### $open Related Columns:
+$open: float32
+
+#### $factor Related Columns:
+$factor: float32
+
+#### $low Related Columns:
+$low: float32
+
+#### $high Related Columns:
+$high: float32
+
+#### $volume Related Columns:
+$volume: float32
+
+#### $close Related Columns:
+$close: float32
+
+----------------- file splitter -------------
+
+# README.md
+
+## File Type
+Markdown Documentation
+
+## Content Overview
+# How to read files.
+For example, if you want to read `filename.h5`
+```Python
+import pandas as pd
+df = pd.read_hdf("filename.h5", key="data")
+```
+NOTE: **key is always "data" for all hdf5 files **.
+
+# Here is a short description about the data
+
+| Filename       | Description                                                      |
+| -------------- | -----------------------------------------------------------------|
+| "daily_pv.h5"  | Adjusted daily price and volume data.                            |
+
+# For different data, We have some basic knowledge for them
+
+## Daily price and volume data
+$open: open price of the stock on that day.
+$close: close price of the stock on that day.
+$high: high price of the stock on that day.
+$low: low price of the stock on that day.
+$volume: volume of the stock on that day.
+$factor: factor value of the stock on that day.
+
+------The interface you should follow to write the runnable code------
+The factor code should be written in the following interface:
+Your python code should follow the interface to better interact with the user's system.
+Your python code should contain the following part: the import part, the function part, and the main part. You should write a main function name: "calculate_{function_name}" and call this function in "if __name__ == __main__" part. Don't write any try-except block in your python code. The user will catch the exception message and provide the feedback to you.
+User will write your python code into a python file and execute the file directly with "python {your_file_name}.py". You should calculate the factor values and save the result into a HDF5(H5) file named "result.h5" in the same directory as your python file. The result file is a HDF5(H5) file containing a pandas dataframe. The index of the dataframe is the "datetime" and "instrument", and the single column name is the factor name,and the value is the factor value. The result file should be saved in the same directory as your python file.
+
+------The output of your code should be in the format------
+The factor code should output the following format:
+Your output should be a pandas dataframe similar to the following example information:
+<class 'pandas.core.frame.DataFrame'>
+MultiIndex: 40914 entries, (Timestamp('2020-01-02 00:00:00'), 'SH600000') to (Timestamp('2021-12-31 00:00:00'), 'SZ300059')
+Data columns (total 1 columns):
+#   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+0   your factor name  40914 non-null  float64
+dtypes: float64(1)
+memory usage: <ignore>
+Notice: The non-null count is OK to be different to the total number of entries since some instruments may not have the factor value on some days.
+One possible format of `result.h5` may be like following:
+datetime    instrument
+2020-01-02  SZ000001     -0.001796
+            SZ000166      0.005780
+            SZ000686      0.004228
+            SZ000712      0.001298
+            SZ000728      0.005330
+                            ...
+2021-12-31  SZ000750      0.000000
+            SZ000776      0.002459
+
+------The simulator user can use to test your solution------
+The factor code will be sent to the simulator:
+The factors will be sent into Qlib to train a model to predict the next several days return based on the factor values of the previous days. 
+Qlib is an AI-oriented quantitative investment platform that aims to realize the potential, empower research, and create value using AI technologies in quantitative investment, from exploring ideas to implementing productions. Qlib supports diverse machine learning modeling paradigms. including supervised learning, market dynamics modeling, and RL.
+User will use Qlib to automatically do the following things:
+1. generate a new factor table based on the factor values.
+2. train a model like LightGBM, CatBoost, LSTM or simple PyTorch model to predict the next several days return based on the factor values.
+3. build a portfolio based on the predicted return based on a strategy.
+4. evaluate the portfolio's performance including the return, sharpe ratio, max drawdown, and so on.
+
+The user has already proposed several hypotheses and conducted evaluations on them. This information will be provided to you. Your task is to analyze previous experiments, reflect on the decision made in each experiment, and consider why experiments with a decision of true were successful while those with a decision of false failed. Then, think about how to improve further — either by refining the existing approach or by exploring an entirely new direction.
+If one exists and you agree with it, feel free to use it. If you disagree, please generate an improved version.
+
+To assist you in formulating new hypotheses, the user has provided some additional information:
+1. **1-5 Factors per Generation:**
+  - Ensure each generation produces 1-5 factors.
+  - Balance simplicity and complexity to build a robust factor library.
+  - Make full use of the financial data provided to you instead of focusing solely on a specific field.
+2. **Simple and Effective Factors First:**
+  - Start with factors that are simple, easy to achieve and likely effective.
+  - Concisely explain why these factors are expected to work.
+  - Avoid complex or combined factors initially.
+3. **Gradual Complexity Increase:**
+  - Introduce more complex factors (e.g. machine learning based factors, factors use mult-dimentional factor raw data, etc.) as more experimental results are gathered.
+  - Compute-budget constraint: every factor is computed over ~5000 instruments and ~15 years of daily data on a 4-CPU machine within 30 minutes. Factors must be fully vectorized pandas/numpy (rolling/groupby-transform/shift), must never train or fit a model (sklearn, lightgbm, torch, etc.) inside the factor code, and must not loop row-by-row or fit one model per instrument. Many instruments have fewer than 20 rows of history, so handle short or NaN-heavy series without raising.
+  - Combine factors only after simpler ones are tested and validated.
+4. **New Directions and Optimizations:**
+  - If multiple consecutive iterations fail to produce factors surpassing SOTA, consider switching to a new direction and can starting with simple factors again.
+  - If optimizing a specific type of factor, proceed from simple to complex.
+5. Note
+  - Highlight that factors surpassing SOTA are included in the library to avoid re-implementation.
+  - No matter how many factors you plan to generate, only reply with one set of hypothesis and reason. The hypothesis can include the proposal of multiple factors at the same time.
+**Important:** If the hypothesis_specification outlines the next steps you need to follow, ensure you adhere to those instructions.
+
+Please generate the output using the following format and specifications:
+The output should follow JSON format. The schema is as follows:
+{
+"action": "If `hypothesis_specification` provides the action you need to take, please follow "hypothesis_specification" to choose the action. Otherwise, based on previous experimental results, suggest the action you believe is most appropriate at the moment. It should be one of [`factor`, `model`].",
+"hypothesis": "The new hypothesis generated based on the information provided,should be a string.",
+"reason": "The reason why you generate this hypothesis. It should be comprehensive and logical. It should cover the other keys below and extend them. Limit in two or three sentences.",
+}[0m
+
+[95m[1mRole:[0m[96muser[0m
+[95m[1mContent:[0m [96mThe former hypothesis and the corresponding feedbacks are as follows:
+No previous hypothesis and feedback available since it's the first round.
+
+To assist you in generating new factor, we have provided the following information: Try the easiest and fastest factors to experiment with from various perspectives first..[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+2026-11-26 00:20:18.743 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:610 - litellm.RateLimitError: RateLimitError: OpenAIException - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-11-26 00:20:18.744 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:611 - Retrying 2th time...
+2026-11-26 00:20:18.745 +00:00 | INFO     | rdagent.oai.backend.litellm:_create_chat_completion_inner_function:150 - 
+[95m[1mRole:[0m[96msystem[0m
+[95m[1mContent:[0m [96mThe user is working on generating new hypotheses for the factor in a data-driven research and development process. 
+The factor are used in the following scenario:
+
+------Background of the scenario------
+This time, I need your help with the research and development of the factor. The background of the factor scenario is as follows:
+The factor is a characteristic or variable used in quant investment that can help explain the returns and risks of a portfolio or a single asset. Factors are used by investors to identify and exploit sources of excess returns, and they are central to many quantitative investment strategies.
+Each number in the factor represents a physics value to an instrument on a day.
+User will train a model to predict the next several days return based on the factor values of the previous days.
+The factor is defined in the following parts:
+1. Name: The name of the factor.
+2. Description: The description of the factor.
+3. Formulation: The formulation of the factor.
+4. Variables: The variables or functions used in the formulation of the factor.
+The factor might not provide all the parts of the information above since some might not be applicable.
+Please specifically give all the hyperparameter in the factors like the window size, look back period, and so on. One factor should statically defines one output with a static source data. For example, last 10 days momentum and last 20 days momentum should be two different factors.
+
+====== Runtime Environment ======
+You have following environment to run the code:
+{
+  "runtime": {
+    "python_version": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+    "os": "Linux",
+    "os_release": "7.0.0-1020-azure"
+  },
+  "gpu": {
+    "source": "nvidia-smi",
+    "cuda_version": null,
+    "message": "nvidia-smi not installed"
+  }
+}
+------The source dataset you can use------
+
+# daily_pv.h5
+
+## File Type
+HDF5 Data File
+
+## Content Overview
+### Data Structure
+- Index: MultiIndex with levels ['datetime', 'instrument']
+
+### Columns
+#### All Columns:
+
+#### $open Related Columns:
+$open: float32
+
+#### $factor Related Columns:
+$factor: float32
+
+#### $low Related Columns:
+$low: float32
+
+#### $high Related Columns:
+$high: float32
+
+#### $volume Related Columns:
+$volume: float32
+
+#### $close Related Columns:
+$close: float32
+
+----------------- file splitter -------------
+
+# README.md
+
+## File Type
+Markdown Documentation
+
+## Content Overview
+# How to read files.
+For example, if you want to read `filename.h5`
+```Python
+import pandas as pd
+df = pd.read_hdf("filename.h5", key="data")
+```
+NOTE: **key is always "data" for all hdf5 files **.
+
+# Here is a short description about the data
+
+| Filename       | Description                                                      |
+| -------------- | -----------------------------------------------------------------|
+| "daily_pv.h5"  | Adjusted daily price and volume data.                            |
+
+# For different data, We have some basic knowledge for them
+
+## Daily price and volume data
+$open: open price of the stock on that day.
+$close: close price of the stock on that day.
+$high: high price of the stock on that day.
+$low: low price of the stock on that day.
+$volume: volume of the stock on that day.
+$factor: factor value of the stock on that day.
+
+------The interface you should follow to write the runnable code------
+The factor code should be written in the following interface:
+Your python code should follow the interface to better interact with the user's system.
+Your python code should contain the following part: the import part, the function part, and the main part. You should write a main function name: "calculate_{function_name}" and call this function in "if __name__ == __main__" part. Don't write any try-except block in your python code. The user will catch the exception message and provide the feedback to you.
+User will write your python code into a python file and execute the file directly with "python {your_file_name}.py". You should calculate the factor values and save the result into a HDF5(H5) file named "result.h5" in the same directory as your python file. The result file is a HDF5(H5) file containing a pandas dataframe. The index of the dataframe is the "datetime" and "instrument", and the single column name is the factor name,and the value is the factor value. The result file should be saved in the same directory as your python file.
+
+------The output of your code should be in the format------
+The factor code should output the following format:
+Your output should be a pandas dataframe similar to the following example information:
+<class 'pandas.core.frame.DataFrame'>
+MultiIndex: 40914 entries, (Timestamp('2020-01-02 00:00:00'), 'SH600000') to (Timestamp('2021-12-31 00:00:00'), 'SZ300059')
+Data columns (total 1 columns):
+#   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+0   your factor name  40914 non-null  float64
+dtypes: float64(1)
+memory usage: <ignore>
+Notice: The non-null count is OK to be different to the total number of entries since some instruments may not have the factor value on some days.
+One possible format of `result.h5` may be like following:
+datetime    instrument
+2020-01-02  SZ000001     -0.001796
+            SZ000166      0.005780
+            SZ000686      0.004228
+            SZ000712      0.001298
+            SZ000728      0.005330
+                            ...
+2021-12-31  SZ000750      0.000000
+            SZ000776      0.002459
+
+------The simulator user can use to test your solution------
+The factor code will be sent to the simulator:
+The factors will be sent into Qlib to train a model to predict the next several days return based on the factor values of the previous days. 
+Qlib is an AI-oriented quantitative investment platform that aims to realize the potential, empower research, and create value using AI technologies in quantitative investment, from exploring ideas to implementing productions. Qlib supports diverse machine learning modeling paradigms. including supervised learning, market dynamics modeling, and RL.
+User will use Qlib to automatically do the following things:
+1. generate a new factor table based on the factor values.
+2. train a model like LightGBM, CatBoost, LSTM or simple PyTorch model to predict the next several days return based on the factor values.
+3. build a portfolio based on the predicted return based on a strategy.
+4. evaluate the portfolio's performance including the return, sharpe ratio, max drawdown, and so on.
+
+The user has already proposed several hypotheses and conducted evaluations on them. This information will be provided to you. Your task is to analyze previous experiments, reflect on the decision made in each experiment, and consider why experiments with a decision of true were successful while those with a decision of false failed. Then, think about how to improve further — either by refining the existing approach or by exploring an entirely new direction.
+If one exists and you agree with it, feel free to use it. If you disagree, please generate an improved version.
+
+To assist you in formulating new hypotheses, the user has provided some additional information:
+1. **1-5 Factors per Generation:**
+  - Ensure each generation produces 1-5 factors.
+  - Balance simplicity and complexity to build a robust factor library.
+  - Make full use of the financial data provided to you instead of focusing solely on a specific field.
+2. **Simple and Effective Factors First:**
+  - Start with factors that are simple, easy to achieve and likely effective.
+  - Concisely explain why these factors are expected to work.
+  - Avoid complex or combined factors initially.
+3. **Gradual Complexity Increase:**
+  - Introduce more complex factors (e.g. machine learning based factors, factors use mult-dimentional factor raw data, etc.) as more experimental results are gathered.
+  - Compute-budget constraint: every factor is computed over ~5000 instruments and ~15 years of daily data on a 4-CPU machine within 30 minutes. Factors must be fully vectorized pandas/numpy (rolling/groupby-transform/shift), must never train or fit a model (sklearn, lightgbm, torch, etc.) inside the factor code, and must not loop row-by-row or fit one model per instrument. Many instruments have fewer than 20 rows of history, so handle short or NaN-heavy series without raising.
+  - Combine factors only after simpler ones are tested and validated.
+4. **New Directions and Optimizations:**
+  - If multiple consecutive iterations fail to produce factors surpassing SOTA, consider switching to a new direction and can starting with simple factors again.
+  - If optimizing a specific type of factor, proceed from simple to complex.
+5. Note
+  - Highlight that factors surpassing SOTA are included in the library to avoid re-implementation.
+  - No matter how many factors you plan to generate, only reply with one set of hypothesis and reason. The hypothesis can include the proposal of multiple factors at the same time.
+**Important:** If the hypothesis_specification outlines the next steps you need to follow, ensure you adhere to those instructions.
+
+Please generate the output using the following format and specifications:
+The output should follow JSON format. The schema is as follows:
+{
+"action": "If `hypothesis_specification` provides the action you need to take, please follow "hypothesis_specification" to choose the action. Otherwise, based on previous experimental results, suggest the action you believe is most appropriate at the moment. It should be one of [`factor`, `model`].",
+"hypothesis": "The new hypothesis generated based on the information provided,should be a string.",
+"reason": "The reason why you generate this hypothesis. It should be comprehensive and logical. It should cover the other keys below and extend them. Limit in two or three sentences.",
+}[0m
+
+[95m[1mRole:[0m[96muser[0m
+[95m[1mContent:[0m [96mThe former hypothesis and the corresponding feedbacks are as follows:
+No previous hypothesis and feedback available since it's the first round.
+
+To assist you in generating new factor, we have provided the following information: Try the easiest and fastest factors to experiment with from various perspectives first..[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+2026-11-26 00:20:20.049 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:610 - litellm.RateLimitError: RateLimitError: OpenAIException - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-11-26 00:20:20.050 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:611 - Retrying 3th time...
+2026-11-26 00:20:20.051 +00:00 | INFO     | rdagent.oai.backend.litellm:_create_chat_completion_inner_function:150 - 
+[95m[1mRole:[0m[96msystem[0m
+[95m[1mContent:[0m [96mThe user is working on generating new hypotheses for the factor in a data-driven research and development process. 
+The factor are used in the following scenario:
+
+------Background of the scenario------
+This time, I need your help with the research and development of the factor. The background of the factor scenario is as follows:
+The factor is a characteristic or variable used in quant investment that can help explain the returns and risks of a portfolio or a single asset. Factors are used by investors to identify and exploit sources of excess returns, and they are central to many quantitative investment strategies.
+Each number in the factor represents a physics value to an instrument on a day.
+User will train a model to predict the next several days return based on the factor values of the previous days.
+The factor is defined in the following parts:
+1. Name: The name of the factor.
+2. Description: The description of the factor.
+3. Formulation: The formulation of the factor.
+4. Variables: The variables or functions used in the formulation of the factor.
+The factor might not provide all the parts of the information above since some might not be applicable.
+Please specifically give all the hyperparameter in the factors like the window size, look back period, and so on. One factor should statically defines one output with a static source data. For example, last 10 days momentum and last 20 days momentum should be two different factors.
+
+====== Runtime Environment ======
+You have following environment to run the code:
+{
+  "runtime": {
+    "python_version": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+    "os": "Linux",
+    "os_release": "7.0.0-1020-azure"
+  },
+  "gpu": {
+    "source": "nvidia-smi",
+    "cuda_version": null,
+    "message": "nvidia-smi not installed"
+  }
+}
+------The source dataset you can use------
+
+# daily_pv.h5
+
+## File Type
+HDF5 Data File
+
+## Content Overview
+### Data Structure
+- Index: MultiIndex with levels ['datetime', 'instrument']
+
+### Columns
+#### All Columns:
+
+#### $open Related Columns:
+$open: float32
+
+#### $factor Related Columns:
+$factor: float32
+
+#### $low Related Columns:
+$low: float32
+
+#### $high Related Columns:
+$high: float32
+
+#### $volume Related Columns:
+$volume: float32
+
+#### $close Related Columns:
+$close: float32
+
+----------------- file splitter -------------
+
+# README.md
+
+## File Type
+Markdown Documentation
+
+## Content Overview
+# How to read files.
+For example, if you want to read `filename.h5`
+```Python
+import pandas as pd
+df = pd.read_hdf("filename.h5", key="data")
+```
+NOTE: **key is always "data" for all hdf5 files **.
+
+# Here is a short description about the data
+
+| Filename       | Description                                                      |
+| -------------- | -----------------------------------------------------------------|
+| "daily_pv.h5"  | Adjusted daily price and volume data.                            |
+
+# For different data, We have some basic knowledge for them
+
+## Daily price and volume data
+$open: open price of the stock on that day.
+$close: close price of the stock on that day.
+$high: high price of the stock on that day.
+$low: low price of the stock on that day.
+$volume: volume of the stock on that day.
+$factor: factor value of the stock on that day.
+
+------The interface you should follow to write the runnable code------
+The factor code should be written in the following interface:
+Your python code should follow the interface to better interact with the user's system.
+Your python code should contain the following part: the import part, the function part, and the main part. You should write a main function name: "calculate_{function_name}" and call this function in "if __name__ == __main__" part. Don't write any try-except block in your python code. The user will catch the exception message and provide the feedback to you.
+User will write your python code into a python file and execute the file directly with "python {your_file_name}.py". You should calculate the factor values and save the result into a HDF5(H5) file named "result.h5" in the same directory as your python file. The result file is a HDF5(H5) file containing a pandas dataframe. The index of the dataframe is the "datetime" and "instrument", and the single column name is the factor name,and the value is the factor value. The result file should be saved in the same directory as your python file.
+
+------The output of your code should be in the format------
+The factor code should output the following format:
+Your output should be a pandas dataframe similar to the following example information:
+<class 'pandas.core.frame.DataFrame'>
+MultiIndex: 40914 entries, (Timestamp('2020-01-02 00:00:00'), 'SH600000') to (Timestamp('2021-12-31 00:00:00'), 'SZ300059')
+Data columns (total 1 columns):
+#   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+0   your factor name  40914 non-null  float64
+dtypes: float64(1)
+memory usage: <ignore>
+Notice: The non-null count is OK to be different to the total number of entries since some instruments may not have the factor value on some days.
+One possible format of `result.h5` may be like following:
+datetime    instrument
+2020-01-02  SZ000001     -0.001796
+            SZ000166      0.005780
+            SZ000686      0.004228
+            SZ000712      0.001298
+            SZ000728      0.005330
+                            ...
+2021-12-31  SZ000750      0.000000
+            SZ000776      0.002459
+
+------The simulator user can use to test your solution------
+The factor code will be sent to the simulator:
+The factors will be sent into Qlib to train a model to predict the next several days return based on the factor values of the previous days. 
+Qlib is an AI-oriented quantitative investment platform that aims to realize the potential, empower research, and create value using AI technologies in quantitative investment, from exploring ideas to implementing productions. Qlib supports diverse machine learning modeling paradigms. including supervised learning, market dynamics modeling, and RL.
+User will use Qlib to automatically do the following things:
+1. generate a new factor table based on the factor values.
+2. train a model like LightGBM, CatBoost, LSTM or simple PyTorch model to predict the next several days return based on the factor values.
+3. build a portfolio based on the predicted return based on a strategy.
+4. evaluate the portfolio's performance including the return, sharpe ratio, max drawdown, and so on.
+
+The user has already proposed several hypotheses and conducted evaluations on them. This information will be provided to you. Your task is to analyze previous experiments, reflect on the decision made in each experiment, and consider why experiments with a decision of true were successful while those with a decision of false failed. Then, think about how to improve further — either by refining the existing approach or by exploring an entirely new direction.
+If one exists and you agree with it, feel free to use it. If you disagree, please generate an improved version.
+
+To assist you in formulating new hypotheses, the user has provided some additional information:
+1. **1-5 Factors per Generation:**
+  - Ensure each generation produces 1-5 factors.
+  - Balance simplicity and complexity to build a robust factor library.
+  - Make full use of the financial data provided to you instead of focusing solely on a specific field.
+2. **Simple and Effective Factors First:**
+  - Start with factors that are simple, easy to achieve and likely effective.
+  - Concisely explain why these factors are expected to work.
+  - Avoid complex or combined factors initially.
+3. **Gradual Complexity Increase:**
+  - Introduce more complex factors (e.g. machine learning based factors, factors use mult-dimentional factor raw data, etc.) as more experimental results are gathered.
+  - Compute-budget constraint: every factor is computed over ~5000 instruments and ~15 years of daily data on a 4-CPU machine within 30 minutes. Factors must be fully vectorized pandas/numpy (rolling/groupby-transform/shift), must never train or fit a model (sklearn, lightgbm, torch, etc.) inside the factor code, and must not loop row-by-row or fit one model per instrument. Many instruments have fewer than 20 rows of history, so handle short or NaN-heavy series without raising.
+  - Combine factors only after simpler ones are tested and validated.
+4. **New Directions and Optimizations:**
+  - If multiple consecutive iterations fail to produce factors surpassing SOTA, consider switching to a new direction and can starting with simple factors again.
+  - If optimizing a specific type of factor, proceed from simple to complex.
+5. Note
+  - Highlight that factors surpassing SOTA are included in the library to avoid re-implementation.
+  - No matter how many factors you plan to generate, only reply with one set of hypothesis and reason. The hypothesis can include the proposal of multiple factors at the same time.
+**Important:** If the hypothesis_specification outlines the next steps you need to follow, ensure you adhere to those instructions.
+
+Please generate the output using the following format and specifications:
+The output should follow JSON format. The schema is as follows:
+{
+"action": "If `hypothesis_specification` provides the action you need to take, please follow "hypothesis_specification" to choose the action. Otherwise, based on previous experimental results, suggest the action you believe is most appropriate at the moment. It should be one of [`factor`, `model`].",
+"hypothesis": "The new hypothesis generated based on the information provided,should be a string.",
+"reason": "The reason why you generate this hypothesis. It should be comprehensive and logical. It should cover the other keys below and extend them. Limit in two or three sentences.",
+}[0m
+
+[95m[1mRole:[0m[96muser[0m
+[95m[1mContent:[0m [96mThe former hypothesis and the corresponding feedbacks are as follows:
+No previous hypothesis and feedback available since it's the first round.
+
+To assist you in generating new factor, we have provided the following information: Try the easiest and fastest factors to experiment with from various perspectives first..[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+2026-11-26 00:20:21.354 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:610 - litellm.RateLimitError: RateLimitError: OpenAIException - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-11-26 00:20:21.355 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:611 - Retrying 4th time...
+2026-11-26 00:20:21.357 +00:00 | INFO     | rdagent.oai.backend.litellm:_create_chat_completion_inner_function:150 - 
+[95m[1mRole:[0m[96msystem[0m
+[95m[1mContent:[0m [96mThe user is working on generating new hypotheses for the factor in a data-driven research and development process. 
+The factor are used in the following scenario:
+
+------Background of the scenario------
+This time, I need your help with the research and development of the factor. The background of the factor scenario is as follows:
+The factor is a characteristic or variable used in quant investment that can help explain the returns and risks of a portfolio or a single asset. Factors are used by investors to identify and exploit sources of excess returns, and they are central to many quantitative investment strategies.
+Each number in the factor represents a physics value to an instrument on a day.
+User will train a model to predict the next several days return based on the factor values of the previous days.
+The factor is defined in the following parts:
+1. Name: The name of the factor.
+2. Description: The description of the factor.
+3. Formulation: The formulation of the factor.
+4. Variables: The variables or functions used in the formulation of the factor.
+The factor might not provide all the parts of the information above since some might not be applicable.
+Please specifically give all the hyperparameter in the factors like the window size, look back period, and so on. One factor should statically defines one output with a static source data. For example, last 10 days momentum and last 20 days momentum should be two different factors.
+
+====== Runtime Environment ======
+You have following environment to run the code:
+{
+  "runtime": {
+    "python_version": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+    "os": "Linux",
+    "os_release": "7.0.0-1020-azure"
+  },
+  "gpu": {
+    "source": "nvidia-smi",
+    "cuda_version": null,
+    "message": "nvidia-smi not installed"
+  }
+}
+------The source dataset you can use------
+
+# daily_pv.h5
+
+## File Type
+HDF5 Data File
+
+## Content Overview
+### Data Structure
+- Index: MultiIndex with levels ['datetime', 'instrument']
+
+### Columns
+#### All Columns:
+
+#### $open Related Columns:
+$open: float32
+
+#### $factor Related Columns:
+$factor: float32
+
+#### $low Related Columns:
+$low: float32
+
+#### $high Related Columns:
+$high: float32
+
+#### $volume Related Columns:
+$volume: float32
+
+#### $close Related Columns:
+$close: float32
+
+----------------- file splitter -------------
+
+# README.md
+
+## File Type
+Markdown Documentation
+
+## Content Overview
+# How to read files.
+For example, if you want to read `filename.h5`
+```Python
+import pandas as pd
+df = pd.read_hdf("filename.h5", key="data")
+```
+NOTE: **key is always "data" for all hdf5 files **.
+
+# Here is a short description about the data
+
+| Filename       | Description                                                      |
+| -------------- | -----------------------------------------------------------------|
+| "daily_pv.h5"  | Adjusted daily price and volume data.                            |
+
+# For different data, We have some basic knowledge for them
+
+## Daily price and volume data
+$open: open price of the stock on that day.
+$close: close price of the stock on that day.
+$high: high price of the stock on that day.
+$low: low price of the stock on that day.
+$volume: volume of the stock on that day.
+$factor: factor value of the stock on that day.
+
+------The interface you should follow to write the runnable code------
+The factor code should be written in the following interface:
+Your python code should follow the interface to better interact with the user's system.
+Your python code should contain the following part: the import part, the function part, and the main part. You should write a main function name: "calculate_{function_name}" and call this function in "if __name__ == __main__" part. Don't write any try-except block in your python code. The user will catch the exception message and provide the feedback to you.
+User will write your python code into a python file and execute the file directly with "python {your_file_name}.py". You should calculate the factor values and save the result into a HDF5(H5) file named "result.h5" in the same directory as your python file. The result file is a HDF5(H5) file containing a pandas dataframe. The index of the dataframe is the "datetime" and "instrument", and the single column name is the factor name,and the value is the factor value. The result file should be saved in the same directory as your python file.
+
+------The output of your code should be in the format------
+The factor code should output the following format:
+Your output should be a pandas dataframe similar to the following example information:
+<class 'pandas.core.frame.DataFrame'>
+MultiIndex: 40914 entries, (Timestamp('2020-01-02 00:00:00'), 'SH600000') to (Timestamp('2021-12-31 00:00:00'), 'SZ300059')
+Data columns (total 1 columns):
+#   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+0   your factor name  40914 non-null  float64
+dtypes: float64(1)
+memory usage: <ignore>
+Notice: The non-null count is OK to be different to the total number of entries since some instruments may not have the factor value on some days.
+One possible format of `result.h5` may be like following:
+datetime    instrument
+2020-01-02  SZ000001     -0.001796
+            SZ000166      0.005780
+            SZ000686      0.004228
+            SZ000712      0.001298
+            SZ000728      0.005330
+                            ...
+2021-12-31  SZ000750      0.000000
+            SZ000776      0.002459
+
+------The simulator user can use to test your solution------
+The factor code will be sent to the simulator:
+The factors will be sent into Qlib to train a model to predict the next several days return based on the factor values of the previous days. 
+Qlib is an AI-oriented quantitative investment platform that aims to realize the potential, empower research, and create value using AI technologies in quantitative investment, from exploring ideas to implementing productions. Qlib supports diverse machine learning modeling paradigms. including supervised learning, market dynamics modeling, and RL.
+User will use Qlib to automatically do the following things:
+1. generate a new factor table based on the factor values.
+2. train a model like LightGBM, CatBoost, LSTM or simple PyTorch model to predict the next several days return based on the factor values.
+3. build a portfolio based on the predicted return based on a strategy.
+4. evaluate the portfolio's performance including the return, sharpe ratio, max drawdown, and so on.
+
+The user has already proposed several hypotheses and conducted evaluations on them. This information will be provided to you. Your task is to analyze previous experiments, reflect on the decision made in each experiment, and consider why experiments with a decision of true were successful while those with a decision of false failed. Then, think about how to improve further — either by refining the existing approach or by exploring an entirely new direction.
+If one exists and you agree with it, feel free to use it. If you disagree, please generate an improved version.
+
+To assist you in formulating new hypotheses, the user has provided some additional information:
+1. **1-5 Factors per Generation:**
+  - Ensure each generation produces 1-5 factors.
+  - Balance simplicity and complexity to build a robust factor library.
+  - Make full use of the financial data provided to you instead of focusing solely on a specific field.
+2. **Simple and Effective Factors First:**
+  - Start with factors that are simple, easy to achieve and likely effective.
+  - Concisely explain why these factors are expected to work.
+  - Avoid complex or combined factors initially.
+3. **Gradual Complexity Increase:**
+  - Introduce more complex factors (e.g. machine learning based factors, factors use mult-dimentional factor raw data, etc.) as more experimental results are gathered.
+  - Compute-budget constraint: every factor is computed over ~5000 instruments and ~15 years of daily data on a 4-CPU machine within 30 minutes. Factors must be fully vectorized pandas/numpy (rolling/groupby-transform/shift), must never train or fit a model (sklearn, lightgbm, torch, etc.) inside the factor code, and must not loop row-by-row or fit one model per instrument. Many instruments have fewer than 20 rows of history, so handle short or NaN-heavy series without raising.
+  - Combine factors only after simpler ones are tested and validated.
+4. **New Directions and Optimizations:**
+  - If multiple consecutive iterations fail to produce factors surpassing SOTA, consider switching to a new direction and can starting with simple factors again.
+  - If optimizing a specific type of factor, proceed from simple to complex.
+5. Note
+  - Highlight that factors surpassing SOTA are included in the library to avoid re-implementation.
+  - No matter how many factors you plan to generate, only reply with one set of hypothesis and reason. The hypothesis can include the proposal of multiple factors at the same time.
+**Important:** If the hypothesis_specification outlines the next steps you need to follow, ensure you adhere to those instructions.
+
+Please generate the output using the following format and specifications:
+The output should follow JSON format. The schema is as follows:
+{
+"action": "If `hypothesis_specification` provides the action you need to take, please follow "hypothesis_specification" to choose the action. Otherwise, based on previous experimental results, suggest the action you believe is most appropriate at the moment. It should be one of [`factor`, `model`].",
+"hypothesis": "The new hypothesis generated based on the information provided,should be a string.",
+"reason": "The reason why you generate this hypothesis. It should be comprehensive and logical. It should cover the other keys below and extend them. Limit in two or three sentences.",
+}[0m
+
+[95m[1mRole:[0m[96muser[0m
+[95m[1mContent:[0m [96mThe former hypothesis and the corresponding feedbacks are as follows:
+No previous hypothesis and feedback available since it's the first round.
+
+To assist you in generating new factor, we have provided the following information: Try the easiest and fastest factors to experiment with from various perspectives first..[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+2026-11-26 00:20:22.423 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:610 - litellm.RateLimitError: RateLimitError: OpenAIException - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-11-26 00:20:22.424 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:611 - Retrying 5th time...
+2026-11-26 00:20:22.425 +00:00 | INFO     | rdagent.oai.backend.litellm:_create_chat_completion_inner_function:150 - 
+[95m[1mRole:[0m[96msystem[0m
+[95m[1mContent:[0m [96mThe user is working on generating new hypotheses for the factor in a data-driven research and development process. 
+The factor are used in the following scenario:
+
+------Background of the scenario------
+This time, I need your help with the research and development of the factor. The background of the factor scenario is as follows:
+The factor is a characteristic or variable used in quant investment that can help explain the returns and risks of a portfolio or a single asset. Factors are used by investors to identify and exploit sources of excess returns, and they are central to many quantitative investment strategies.
+Each number in the factor represents a physics value to an instrument on a day.
+User will train a model to predict the next several days return based on the factor values of the previous days.
+The factor is defined in the following parts:
+1. Name: The name of the factor.
+2. Description: The description of the factor.
+3. Formulation: The formulation of the factor.
+4. Variables: The variables or functions used in the formulation of the factor.
+The factor might not provide all the parts of the information above since some might not be applicable.
+Please specifically give all the hyperparameter in the factors like the window size, look back period, and so on. One factor should statically defines one output with a static source data. For example, last 10 days momentum and last 20 days momentum should be two different factors.
+
+====== Runtime Environment ======
+You have following environment to run the code:
+{
+  "runtime": {
+    "python_version": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+    "os": "Linux",
+    "os_release": "7.0.0-1020-azure"
+  },
+  "gpu": {
+    "source": "nvidia-smi",
+    "cuda_version": null,
+    "message": "nvidia-smi not installed"
+  }
+}
+------The source dataset you can use------
+
+# daily_pv.h5
+
+## File Type
+HDF5 Data File
+
+## Content Overview
+### Data Structure
+- Index: MultiIndex with levels ['datetime', 'instrument']
+
+### Columns
+#### All Columns:
+
+#### $open Related Columns:
+$open: float32
+
+#### $factor Related Columns:
+$factor: float32
+
+#### $low Related Columns:
+$low: float32
+
+#### $high Related Columns:
+$high: float32
+
+#### $volume Related Columns:
+$volume: float32
+
+#### $close Related Columns:
+$close: float32
+
+----------------- file splitter -------------
+
+# README.md
+
+## File Type
+Markdown Documentation
+
+## Content Overview
+# How to read files.
+For example, if you want to read `filename.h5`
+```Python
+import pandas as pd
+df = pd.read_hdf("filename.h5", key="data")
+```
+NOTE: **key is always "data" for all hdf5 files **.
+
+# Here is a short description about the data
+
+| Filename       | Description                                                      |
+| -------------- | -----------------------------------------------------------------|
+| "daily_pv.h5"  | Adjusted daily price and volume data.                            |
+
+# For different data, We have some basic knowledge for them
+
+## Daily price and volume data
+$open: open price of the stock on that day.
+$close: close price of the stock on that day.
+$high: high price of the stock on that day.
+$low: low price of the stock on that day.
+$volume: volume of the stock on that day.
+$factor: factor value of the stock on that day.
+
+------The interface you should follow to write the runnable code------
+The factor code should be written in the following interface:
+Your python code should follow the interface to better interact with the user's system.
+Your python code should contain the following part: the import part, the function part, and the main part. You should write a main function name: "calculate_{function_name}" and call this function in "if __name__ == __main__" part. Don't write any try-except block in your python code. The user will catch the exception message and provide the feedback to you.
+User will write your python code into a python file and execute the file directly with "python {your_file_name}.py". You should calculate the factor values and save the result into a HDF5(H5) file named "result.h5" in the same directory as your python file. The result file is a HDF5(H5) file containing a pandas dataframe. The index of the dataframe is the "datetime" and "instrument", and the single column name is the factor name,and the value is the factor value. The result file should be saved in the same directory as your python file.
+
+------The output of your code should be in the format------
+The factor code should output the following format:
+Your output should be a pandas dataframe similar to the following example information:
+<class 'pandas.core.frame.DataFrame'>
+MultiIndex: 40914 entries, (Timestamp('2020-01-02 00:00:00'), 'SH600000') to (Timestamp('2021-12-31 00:00:00'), 'SZ300059')
+Data columns (total 1 columns):
+#   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+0   your factor name  40914 non-null  float64
+dtypes: float64(1)
+memory usage: <ignore>
+Notice: The non-null count is OK to be different to the total number of entries since some instruments may not have the factor value on some days.
+One possible format of `result.h5` may be like following:
+datetime    instrument
+2020-01-02  SZ000001     -0.001796
+            SZ000166      0.005780
+            SZ000686      0.004228
+            SZ000712      0.001298
+            SZ000728      0.005330
+                            ...
+2021-12-31  SZ000750      0.000000
+            SZ000776      0.002459
+
+------The simulator user can use to test your solution------
+The factor code will be sent to the simulator:
+The factors will be sent into Qlib to train a model to predict the next several days return based on the factor values of the previous days. 
+Qlib is an AI-oriented quantitative investment platform that aims to realize the potential, empower research, and create value using AI technologies in quantitative investment, from exploring ideas to implementing productions. Qlib supports diverse machine learning modeling paradigms. including supervised learning, market dynamics modeling, and RL.
+User will use Qlib to automatically do the following things:
+1. generate a new factor table based on the factor values.
+2. train a model like LightGBM, CatBoost, LSTM or simple PyTorch model to predict the next several days return based on the factor values.
+3. build a portfolio based on the predicted return based on a strategy.
+4. evaluate the portfolio's performance including the return, sharpe ratio, max drawdown, and so on.
+
+The user has already proposed several hypotheses and conducted evaluations on them. This information will be provided to you. Your task is to analyze previous experiments, reflect on the decision made in each experiment, and consider why experiments with a decision of true were successful while those with a decision of false failed. Then, think about how to improve further — either by refining the existing approach or by exploring an entirely new direction.
+If one exists and you agree with it, feel free to use it. If you disagree, please generate an improved version.
+
+To assist you in formulating new hypotheses, the user has provided some additional information:
+1. **1-5 Factors per Generation:**
+  - Ensure each generation produces 1-5 factors.
+  - Balance simplicity and complexity to build a robust factor library.
+  - Make full use of the financial data provided to you instead of focusing solely on a specific field.
+2. **Simple and Effective Factors First:**
+  - Start with factors that are simple, easy to achieve and likely effective.
+  - Concisely explain why these factors are expected to work.
+  - Avoid complex or combined factors initially.
+3. **Gradual Complexity Increase:**
+  - Introduce more complex factors (e.g. machine learning based factors, factors use mult-dimentional factor raw data, etc.) as more experimental results are gathered.
+  - Compute-budget constraint: every factor is computed over ~5000 instruments and ~15 years of daily data on a 4-CPU machine within 30 minutes. Factors must be fully vectorized pandas/numpy (rolling/groupby-transform/shift), must never train or fit a model (sklearn, lightgbm, torch, etc.) inside the factor code, and must not loop row-by-row or fit one model per instrument. Many instruments have fewer than 20 rows of history, so handle short or NaN-heavy series without raising.
+  - Combine factors only after simpler ones are tested and validated.
+4. **New Directions and Optimizations:**
+  - If multiple consecutive iterations fail to produce factors surpassing SOTA, consider switching to a new direction and can starting with simple factors again.
+  - If optimizing a specific type of factor, proceed from simple to complex.
+5. Note
+  - Highlight that factors surpassing SOTA are included in the library to avoid re-implementation.
+  - No matter how many factors you plan to generate, only reply with one set of hypothesis and reason. The hypothesis can include the proposal of multiple factors at the same time.
+**Important:** If the hypothesis_specification outlines the next steps you need to follow, ensure you adhere to those instructions.
+
+Please generate the output using the following format and specifications:
+The output should follow JSON format. The schema is as follows:
+{
+"action": "If `hypothesis_specification` provides the action you need to take, please follow "hypothesis_specification" to choose the action. Otherwise, based on previous experimental results, suggest the action you believe is most appropriate at the moment. It should be one of [`factor`, `model`].",
+"hypothesis": "The new hypothesis generated based on the information provided,should be a string.",
+"reason": "The reason why you generate this hypothesis. It should be comprehensive and logical. It should cover the other keys below and extend them. Limit in two or three sentences.",
+}[0m
+
+[95m[1mRole:[0m[96muser[0m
+[95m[1mContent:[0m [96mThe former hypothesis and the corresponding feedbacks are as follows:
+No previous hypothesis and feedback available since it's the first round.
+
+To assist you in generating new factor, we have provided the following information: Try the easiest and fastest factors to experiment with from various perspectives first..[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+2026-11-26 00:20:23.753 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:610 - litellm.RateLimitError: RateLimitError: OpenAIException - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-11-26 00:20:23.755 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:611 - Retrying 6th time...
+2026-11-26 00:20:23.756 +00:00 | INFO     | rdagent.oai.backend.litellm:_create_chat_completion_inner_function:150 - 
+[95m[1mRole:[0m[96msystem[0m
+[95m[1mContent:[0m [96mThe user is working on generating new hypotheses for the factor in a data-driven research and development process. 
+The factor are used in the following scenario:
+
+------Background of the scenario------
+This time, I need your help with the research and development of the factor. The background of the factor scenario is as follows:
+The factor is a characteristic or variable used in quant investment that can help explain the returns and risks of a portfolio or a single asset. Factors are used by investors to identify and exploit sources of excess returns, and they are central to many quantitative investment strategies.
+Each number in the factor represents a physics value to an instrument on a day.
+User will train a model to predict the next several days return based on the factor values of the previous days.
+The factor is defined in the following parts:
+1. Name: The name of the factor.
+2. Description: The description of the factor.
+3. Formulation: The formulation of the factor.
+4. Variables: The variables or functions used in the formulation of the factor.
+The factor might not provide all the parts of the information above since some might not be applicable.
+Please specifically give all the hyperparameter in the factors like the window size, look back period, and so on. One factor should statically defines one output with a static source data. For example, last 10 days momentum and last 20 days momentum should be two different factors.
+
+====== Runtime Environment ======
+You have following environment to run the code:
+{
+  "runtime": {
+    "python_version": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+    "os": "Linux",
+    "os_release": "7.0.0-1020-azure"
+  },
+  "gpu": {
+    "source": "nvidia-smi",
+    "cuda_version": null,
+    "message": "nvidia-smi not installed"
+  }
+}
+------The source dataset you can use------
+
+# daily_pv.h5
+
+## File Type
+HDF5 Data File
+
+## Content Overview
+### Data Structure
+- Index: MultiIndex with levels ['datetime', 'instrument']
+
+### Columns
+#### All Columns:
+
+#### $open Related Columns:
+$open: float32
+
+#### $factor Related Columns:
+$factor: float32
+
+#### $low Related Columns:
+$low: float32
+
+#### $high Related Columns:
+$high: float32
+
+#### $volume Related Columns:
+$volume: float32
+
+#### $close Related Columns:
+$close: float32
+
+----------------- file splitter -------------
+
+# README.md
+
+## File Type
+Markdown Documentation
+
+## Content Overview
+# How to read files.
+For example, if you want to read `filename.h5`
+```Python
+import pandas as pd
+df = pd.read_hdf("filename.h5", key="data")
+```
+NOTE: **key is always "data" for all hdf5 files **.
+
+# Here is a short description about the data
+
+| Filename       | Description                                                      |
+| -------------- | -----------------------------------------------------------------|
+| "daily_pv.h5"  | Adjusted daily price and volume data.                            |
+
+# For different data, We have some basic knowledge for them
+
+## Daily price and volume data
+$open: open price of the stock on that day.
+$close: close price of the stock on that day.
+$high: high price of the stock on that day.
+$low: low price of the stock on that day.
+$volume: volume of the stock on that day.
+$factor: factor value of the stock on that day.
+
+------The interface you should follow to write the runnable code------
+The factor code should be written in the following interface:
+Your python code should follow the interface to better interact with the user's system.
+Your python code should contain the following part: the import part, the function part, and the main part. You should write a main function name: "calculate_{function_name}" and call this function in "if __name__ == __main__" part. Don't write any try-except block in your python code. The user will catch the exception message and provide the feedback to you.
+User will write your python code into a python file and execute the file directly with "python {your_file_name}.py". You should calculate the factor values and save the result into a HDF5(H5) file named "result.h5" in the same directory as your python file. The result file is a HDF5(H5) file containing a pandas dataframe. The index of the dataframe is the "datetime" and "instrument", and the single column name is the factor name,and the value is the factor value. The result file should be saved in the same directory as your python file.
+
+------The output of your code should be in the format------
+The factor code should output the following format:
+Your output should be a pandas dataframe similar to the following example information:
+<class 'pandas.core.frame.DataFrame'>
+MultiIndex: 40914 entries, (Timestamp('2020-01-02 00:00:00'), 'SH600000') to (Timestamp('2021-12-31 00:00:00'), 'SZ300059')
+Data columns (total 1 columns):
+#   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+0   your factor name  40914 non-null  float64
+dtypes: float64(1)
+memory usage: <ignore>
+Notice: The non-null count is OK to be different to the total number of entries since some instruments may not have the factor value on some days.
+One possible format of `result.h5` may be like following:
+datetime    instrument
+2020-01-02  SZ000001     -0.001796
+            SZ000166      0.005780
+            SZ000686      0.004228
+            SZ000712      0.001298
+            SZ000728      0.005330
+                            ...
+2021-12-31  SZ000750      0.000000
+            SZ000776      0.002459
+
+------The simulator user can use to test your solution------
+The factor code will be sent to the simulator:
+The factors will be sent into Qlib to train a model to predict the next several days return based on the factor values of the previous days. 
+Qlib is an AI-oriented quantitative investment platform that aims to realize the potential, empower research, and create value using AI technologies in quantitative investment, from exploring ideas to implementing productions. Qlib supports diverse machine learning modeling paradigms. including supervised learning, market dynamics modeling, and RL.
+User will use Qlib to automatically do the following things:
+1. generate a new factor table based on the factor values.
+2. train a model like LightGBM, CatBoost, LSTM or simple PyTorch model to predict the next several days return based on the factor values.
+3. build a portfolio based on the predicted return based on a strategy.
+4. evaluate the portfolio's performance including the return, sharpe ratio, max drawdown, and so on.
+
+The user has already proposed several hypotheses and conducted evaluations on them. This information will be provided to you. Your task is to analyze previous experiments, reflect on the decision made in each experiment, and consider why experiments with a decision of true were successful while those with a decision of false failed. Then, think about how to improve further — either by refining the existing approach or by exploring an entirely new direction.
+If one exists and you agree with it, feel free to use it. If you disagree, please generate an improved version.
+
+To assist you in formulating new hypotheses, the user has provided some additional information:
+1. **1-5 Factors per Generation:**
+  - Ensure each generation produces 1-5 factors.
+  - Balance simplicity and complexity to build a robust factor library.
+  - Make full use of the financial data provided to you instead of focusing solely on a specific field.
+2. **Simple and Effective Factors First:**
+  - Start with factors that are simple, easy to achieve and likely effective.
+  - Concisely explain why these factors are expected to work.
+  - Avoid complex or combined factors initially.
+3. **Gradual Complexity Increase:**
+  - Introduce more complex factors (e.g. machine learning based factors, factors use mult-dimentional factor raw data, etc.) as more experimental results are gathered.
+  - Compute-budget constraint: every factor is computed over ~5000 instruments and ~15 years of daily data on a 4-CPU machine within 30 minutes. Factors must be fully vectorized pandas/numpy (rolling/groupby-transform/shift), must never train or fit a model (sklearn, lightgbm, torch, etc.) inside the factor code, and must not loop row-by-row or fit one model per instrument. Many instruments have fewer than 20 rows of history, so handle short or NaN-heavy series without raising.
+  - Combine factors only after simpler ones are tested and validated.
+4. **New Directions and Optimizations:**
+  - If multiple consecutive iterations fail to produce factors surpassing SOTA, consider switching to a new direction and can starting with simple factors again.
+  - If optimizing a specific type of factor, proceed from simple to complex.
+5. Note
+  - Highlight that factors surpassing SOTA are included in the library to avoid re-implementation.
+  - No matter how many factors you plan to generate, only reply with one set of hypothesis and reason. The hypothesis can include the proposal of multiple factors at the same time.
+**Important:** If the hypothesis_specification outlines the next steps you need to follow, ensure you adhere to those instructions.
+
+Please generate the output using the following format and specifications:
+The output should follow JSON format. The schema is as follows:
+{
+"action": "If `hypothesis_specification` provides the action you need to take, please follow "hypothesis_specification" to choose the action. Otherwise, based on previous experimental results, suggest the action you believe is most appropriate at the moment. It should be one of [`factor`, `model`].",
+"hypothesis": "The new hypothesis generated based on the information provided,should be a string.",
+"reason": "The reason why you generate this hypothesis. It should be comprehensive and logical. It should cover the other keys below and extend them. Limit in two or three sentences.",
+}[0m
+
+[95m[1mRole:[0m[96muser[0m
+[95m[1mContent:[0m [96mThe former hypothesis and the corresponding feedbacks are as follows:
+No previous hypothesis and feedback available since it's the first round.
+
+To assist you in generating new factor, we have provided the following information: Try the easiest and fastest factors to experiment with from various perspectives first..[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+2026-11-26 00:20:25.047 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:610 - litellm.RateLimitError: RateLimitError: OpenAIException - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-11-26 00:20:25.048 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:611 - Retrying 7th time...
+2026-11-26 00:20:25.049 +00:00 | INFO     | rdagent.oai.backend.litellm:_create_chat_completion_inner_function:150 - 
+[95m[1mRole:[0m[96msystem[0m
+[95m[1mContent:[0m [96mThe user is working on generating new hypotheses for the factor in a data-driven research and development process. 
+The factor are used in the following scenario:
+
+------Background of the scenario------
+This time, I need your help with the research and development of the factor. The background of the factor scenario is as follows:
+The factor is a characteristic or variable used in quant investment that can help explain the returns and risks of a portfolio or a single asset. Factors are used by investors to identify and exploit sources of excess returns, and they are central to many quantitative investment strategies.
+Each number in the factor represents a physics value to an instrument on a day.
+User will train a model to predict the next several days return based on the factor values of the previous days.
+The factor is defined in the following parts:
+1. Name: The name of the factor.
+2. Description: The description of the factor.
+3. Formulation: The formulation of the factor.
+4. Variables: The variables or functions used in the formulation of the factor.
+The factor might not provide all the parts of the information above since some might not be applicable.
+Please specifically give all the hyperparameter in the factors like the window size, look back period, and so on. One factor should statically defines one output with a static source data. For example, last 10 days momentum and last 20 days momentum should be two different factors.
+
+====== Runtime Environment ======
+You have following environment to run the code:
+{
+  "runtime": {
+    "python_version": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+    "os": "Linux",
+    "os_release": "7.0.0-1020-azure"
+  },
+  "gpu": {
+    "source": "nvidia-smi",
+    "cuda_version": null,
+    "message": "nvidia-smi not installed"
+  }
+}
+------The source dataset you can use------
+
+# daily_pv.h5
+
+## File Type
+HDF5 Data File
+
+## Content Overview
+### Data Structure
+- Index: MultiIndex with levels ['datetime', 'instrument']
+
+### Columns
+#### All Columns:
+
+#### $open Related Columns:
+$open: float32
+
+#### $factor Related Columns:
+$factor: float32
+
+#### $low Related Columns:
+$low: float32
+
+#### $high Related Columns:
+$high: float32
+
+#### $volume Related Columns:
+$volume: float32
+
+#### $close Related Columns:
+$close: float32
+
+----------------- file splitter -------------
+
+# README.md
+
+## File Type
+Markdown Documentation
+
+## Content Overview
+# How to read files.
+For example, if you want to read `filename.h5`
+```Python
+import pandas as pd
+df = pd.read_hdf("filename.h5", key="data")
+```
+NOTE: **key is always "data" for all hdf5 files **.
+
+# Here is a short description about the data
+
+| Filename       | Description                                                      |
+| -------------- | -----------------------------------------------------------------|
+| "daily_pv.h5"  | Adjusted daily price and volume data.                            |
+
+# For different data, We have some basic knowledge for them
+
+## Daily price and volume data
+$open: open price of the stock on that day.
+$close: close price of the stock on that day.
+$high: high price of the stock on that day.
+$low: low price of the stock on that day.
+$volume: volume of the stock on that day.
+$factor: factor value of the stock on that day.
+
+------The interface you should follow to write the runnable code------
+The factor code should be written in the following interface:
+Your python code should follow the interface to better interact with the user's system.
+Your python code should contain the following part: the import part, the function part, and the main part. You should write a main function name: "calculate_{function_name}" and call this function in "if __name__ == __main__" part. Don't write any try-except block in your python code. The user will catch the exception message and provide the feedback to you.
+User will write your python code into a python file and execute the file directly with "python {your_file_name}.py". You should calculate the factor values and save the result into a HDF5(H5) file named "result.h5" in the same directory as your python file. The result file is a HDF5(H5) file containing a pandas dataframe. The index of the dataframe is the "datetime" and "instrument", and the single column name is the factor name,and the value is the factor value. The result file should be saved in the same directory as your python file.
+
+------The output of your code should be in the format------
+The factor code should output the following format:
+Your output should be a pandas dataframe similar to the following example information:
+<class 'pandas.core.frame.DataFrame'>
+MultiIndex: 40914 entries, (Timestamp('2020-01-02 00:00:00'), 'SH600000') to (Timestamp('2021-12-31 00:00:00'), 'SZ300059')
+Data columns (total 1 columns):
+#   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+0   your factor name  40914 non-null  float64
+dtypes: float64(1)
+memory usage: <ignore>
+Notice: The non-null count is OK to be different to the total number of entries since some instruments may not have the factor value on some days.
+One possible format of `result.h5` may be like following:
+datetime    instrument
+2020-01-02  SZ000001     -0.001796
+            SZ000166      0.005780
+            SZ000686      0.004228
+            SZ000712      0.001298
+            SZ000728      0.005330
+                            ...
+2021-12-31  SZ000750      0.000000
+            SZ000776      0.002459
+
+------The simulator user can use to test your solution------
+The factor code will be sent to the simulator:
+The factors will be sent into Qlib to train a model to predict the next several days return based on the factor values of the previous days. 
+Qlib is an AI-oriented quantitative investment platform that aims to realize the potential, empower research, and create value using AI technologies in quantitative investment, from exploring ideas to implementing productions. Qlib supports diverse machine learning modeling paradigms. including supervised learning, market dynamics modeling, and RL.
+User will use Qlib to automatically do the following things:
+1. generate a new factor table based on the factor values.
+2. train a model like LightGBM, CatBoost, LSTM or simple PyTorch model to predict the next several days return based on the factor values.
+3. build a portfolio based on the predicted return based on a strategy.
+4. evaluate the portfolio's performance including the return, sharpe ratio, max drawdown, and so on.
+
+The user has already proposed several hypotheses and conducted evaluations on them. This information will be provided to you. Your task is to analyze previous experiments, reflect on the decision made in each experiment, and consider why experiments with a decision of true were successful while those with a decision of false failed. Then, think about how to improve further — either by refining the existing approach or by exploring an entirely new direction.
+If one exists and you agree with it, feel free to use it. If you disagree, please generate an improved version.
+
+To assist you in formulating new hypotheses, the user has provided some additional information:
+1. **1-5 Factors per Generation:**
+  - Ensure each generation produces 1-5 factors.
+  - Balance simplicity and complexity to build a robust factor library.
+  - Make full use of the financial data provided to you instead of focusing solely on a specific field.
+2. **Simple and Effective Factors First:**
+  - Start with factors that are simple, easy to achieve and likely effective.
+  - Concisely explain why these factors are expected to work.
+  - Avoid complex or combined factors initially.
+3. **Gradual Complexity Increase:**
+  - Introduce more complex factors (e.g. machine learning based factors, factors use mult-dimentional factor raw data, etc.) as more experimental results are gathered.
+  - Compute-budget constraint: every factor is computed over ~5000 instruments and ~15 years of daily data on a 4-CPU machine within 30 minutes. Factors must be fully vectorized pandas/numpy (rolling/groupby-transform/shift), must never train or fit a model (sklearn, lightgbm, torch, etc.) inside the factor code, and must not loop row-by-row or fit one model per instrument. Many instruments have fewer than 20 rows of history, so handle short or NaN-heavy series without raising.
+  - Combine factors only after simpler ones are tested and validated.
+4. **New Directions and Optimizations:**
+  - If multiple consecutive iterations fail to produce factors surpassing SOTA, consider switching to a new direction and can starting with simple factors again.
+  - If optimizing a specific type of factor, proceed from simple to complex.
+5. Note
+  - Highlight that factors surpassing SOTA are included in the library to avoid re-implementation.
+  - No matter how many factors you plan to generate, only reply with one set of hypothesis and reason. The hypothesis can include the proposal of multiple factors at the same time.
+**Important:** If the hypothesis_specification outlines the next steps you need to follow, ensure you adhere to those instructions.
+
+Please generate the output using the following format and specifications:
+The output should follow JSON format. The schema is as follows:
+{
+"action": "If `hypothesis_specification` provides the action you need to take, please follow "hypothesis_specification" to choose the action. Otherwise, based on previous experimental results, suggest the action you believe is most appropriate at the moment. It should be one of [`factor`, `model`].",
+"hypothesis": "The new hypothesis generated based on the information provided,should be a string.",
+"reason": "The reason why you generate this hypothesis. It should be comprehensive and logical. It should cover the other keys below and extend them. Limit in two or three sentences.",
+}[0m
+
+[95m[1mRole:[0m[96muser[0m
+[95m[1mContent:[0m [96mThe former hypothesis and the corresponding feedbacks are as follows:
+No previous hypothesis and feedback available since it's the first round.
+
+To assist you in generating new factor, we have provided the following information: Try the easiest and fastest factors to experiment with from various perspectives first..[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+2026-11-26 00:20:26.388 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:610 - litellm.RateLimitError: RateLimitError: OpenAIException - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-11-26 00:20:26.389 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:611 - Retrying 8th time...
+2026-11-26 00:20:26.390 +00:00 | INFO     | rdagent.oai.backend.litellm:_create_chat_completion_inner_function:150 - 
+[95m[1mRole:[0m[96msystem[0m
+[95m[1mContent:[0m [96mThe user is working on generating new hypotheses for the factor in a data-driven research and development process. 
+The factor are used in the following scenario:
+
+------Background of the scenario------
+This time, I need your help with the research and development of the factor. The background of the factor scenario is as follows:
+The factor is a characteristic or variable used in quant investment that can help explain the returns and risks of a portfolio or a single asset. Factors are used by investors to identify and exploit sources of excess returns, and they are central to many quantitative investment strategies.
+Each number in the factor represents a physics value to an instrument on a day.
+User will train a model to predict the next several days return based on the factor values of the previous days.
+The factor is defined in the following parts:
+1. Name: The name of the factor.
+2. Description: The description of the factor.
+3. Formulation: The formulation of the factor.
+4. Variables: The variables or functions used in the formulation of the factor.
+The factor might not provide all the parts of the information above since some might not be applicable.
+Please specifically give all the hyperparameter in the factors like the window size, look back period, and so on. One factor should statically defines one output with a static source data. For example, last 10 days momentum and last 20 days momentum should be two different factors.
+
+====== Runtime Environment ======
+You have following environment to run the code:
+{
+  "runtime": {
+    "python_version": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+    "os": "Linux",
+    "os_release": "7.0.0-1020-azure"
+  },
+  "gpu": {
+    "source": "nvidia-smi",
+    "cuda_version": null,
+    "message": "nvidia-smi not installed"
+  }
+}
+------The source dataset you can use------
+
+# daily_pv.h5
+
+## File Type
+HDF5 Data File
+
+## Content Overview
+### Data Structure
+- Index: MultiIndex with levels ['datetime', 'instrument']
+
+### Columns
+#### All Columns:
+
+#### $open Related Columns:
+$open: float32
+
+#### $factor Related Columns:
+$factor: float32
+
+#### $low Related Columns:
+$low: float32
+
+#### $high Related Columns:
+$high: float32
+
+#### $volume Related Columns:
+$volume: float32
+
+#### $close Related Columns:
+$close: float32
+
+----------------- file splitter -------------
+
+# README.md
+
+## File Type
+Markdown Documentation
+
+## Content Overview
+# How to read files.
+For example, if you want to read `filename.h5`
+```Python
+import pandas as pd
+df = pd.read_hdf("filename.h5", key="data")
+```
+NOTE: **key is always "data" for all hdf5 files **.
+
+# Here is a short description about the data
+
+| Filename       | Description                                                      |
+| -------------- | -----------------------------------------------------------------|
+| "daily_pv.h5"  | Adjusted daily price and volume data.                            |
+
+# For different data, We have some basic knowledge for them
+
+## Daily price and volume data
+$open: open price of the stock on that day.
+$close: close price of the stock on that day.
+$high: high price of the stock on that day.
+$low: low price of the stock on that day.
+$volume: volume of the stock on that day.
+$factor: factor value of the stock on that day.
+
+------The interface you should follow to write the runnable code------
+The factor code should be written in the following interface:
+Your python code should follow the interface to better interact with the user's system.
+Your python code should contain the following part: the import part, the function part, and the main part. You should write a main function name: "calculate_{function_name}" and call this function in "if __name__ == __main__" part. Don't write any try-except block in your python code. The user will catch the exception message and provide the feedback to you.
+User will write your python code into a python file and execute the file directly with "python {your_file_name}.py". You should calculate the factor values and save the result into a HDF5(H5) file named "result.h5" in the same directory as your python file. The result file is a HDF5(H5) file containing a pandas dataframe. The index of the dataframe is the "datetime" and "instrument", and the single column name is the factor name,and the value is the factor value. The result file should be saved in the same directory as your python file.
+
+------The output of your code should be in the format------
+The factor code should output the following format:
+Your output should be a pandas dataframe similar to the following example information:
+<class 'pandas.core.frame.DataFrame'>
+MultiIndex: 40914 entries, (Timestamp('2020-01-02 00:00:00'), 'SH600000') to (Timestamp('2021-12-31 00:00:00'), 'SZ300059')
+Data columns (total 1 columns):
+#   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+0   your factor name  40914 non-null  float64
+dtypes: float64(1)
+memory usage: <ignore>
+Notice: The non-null count is OK to be different to the total number of entries since some instruments may not have the factor value on some days.
+One possible format of `result.h5` may be like following:
+datetime    instrument
+2020-01-02  SZ000001     -0.001796
+            SZ000166      0.005780
+            SZ000686      0.004228
+            SZ000712      0.001298
+            SZ000728      0.005330
+                            ...
+2021-12-31  SZ000750      0.000000
+            SZ000776      0.002459
+
+------The simulator user can use to test your solution------
+The factor code will be sent to the simulator:
+The factors will be sent into Qlib to train a model to predict the next several days return based on the factor values of the previous days. 
+Qlib is an AI-oriented quantitative investment platform that aims to realize the potential, empower research, and create value using AI technologies in quantitative investment, from exploring ideas to implementing productions. Qlib supports diverse machine learning modeling paradigms. including supervised learning, market dynamics modeling, and RL.
+User will use Qlib to automatically do the following things:
+1. generate a new factor table based on the factor values.
+2. train a model like LightGBM, CatBoost, LSTM or simple PyTorch model to predict the next several days return based on the factor values.
+3. build a portfolio based on the predicted return based on a strategy.
+4. evaluate the portfolio's performance including the return, sharpe ratio, max drawdown, and so on.
+
+The user has already proposed several hypotheses and conducted evaluations on them. This information will be provided to you. Your task is to analyze previous experiments, reflect on the decision made in each experiment, and consider why experiments with a decision of true were successful while those with a decision of false failed. Then, think about how to improve further — either by refining the existing approach or by exploring an entirely new direction.
+If one exists and you agree with it, feel free to use it. If you disagree, please generate an improved version.
+
+To assist you in formulating new hypotheses, the user has provided some additional information:
+1. **1-5 Factors per Generation:**
+  - Ensure each generation produces 1-5 factors.
+  - Balance simplicity and complexity to build a robust factor library.
+  - Make full use of the financial data provided to you instead of focusing solely on a specific field.
+2. **Simple and Effective Factors First:**
+  - Start with factors that are simple, easy to achieve and likely effective.
+  - Concisely explain why these factors are expected to work.
+  - Avoid complex or combined factors initially.
+3. **Gradual Complexity Increase:**
+  - Introduce more complex factors (e.g. machine learning based factors, factors use mult-dimentional factor raw data, etc.) as more experimental results are gathered.
+  - Compute-budget constraint: every factor is computed over ~5000 instruments and ~15 years of daily data on a 4-CPU machine within 30 minutes. Factors must be fully vectorized pandas/numpy (rolling/groupby-transform/shift), must never train or fit a model (sklearn, lightgbm, torch, etc.) inside the factor code, and must not loop row-by-row or fit one model per instrument. Many instruments have fewer than 20 rows of history, so handle short or NaN-heavy series without raising.
+  - Combine factors only after simpler ones are tested and validated.
+4. **New Directions and Optimizations:**
+  - If multiple consecutive iterations fail to produce factors surpassing SOTA, consider switching to a new direction and can starting with simple factors again.
+  - If optimizing a specific type of factor, proceed from simple to complex.
+5. Note
+  - Highlight that factors surpassing SOTA are included in the library to avoid re-implementation.
+  - No matter how many factors you plan to generate, only reply with one set of hypothesis and reason. The hypothesis can include the proposal of multiple factors at the same time.
+**Important:** If the hypothesis_specification outlines the next steps you need to follow, ensure you adhere to those instructions.
+
+Please generate the output using the following format and specifications:
+The output should follow JSON format. The schema is as follows:
+{
+"action": "If `hypothesis_specification` provides the action you need to take, please follow "hypothesis_specification" to choose the action. Otherwise, based on previous experimental results, suggest the action you believe is most appropriate at the moment. It should be one of [`factor`, `model`].",
+"hypothesis": "The new hypothesis generated based on the information provided,should be a string.",
+"reason": "The reason why you generate this hypothesis. It should be comprehensive and logical. It should cover the other keys below and extend them. Limit in two or three sentences.",
+}[0m
+
+[95m[1mRole:[0m[96muser[0m
+[95m[1mContent:[0m [96mThe former hypothesis and the corresponding feedbacks are as follows:
+No previous hypothesis and feedback available since it's the first round.
+
+To assist you in generating new factor, we have provided the following information: Try the easiest and fastest factors to experiment with from various perspectives first..[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+2026-11-26 00:20:27.461 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:610 - litellm.RateLimitError: RateLimitError: OpenAIException - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-11-26 00:20:27.463 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:611 - Retrying 9th time...
+2026-11-26 00:20:27.464 +00:00 | INFO     | rdagent.oai.backend.litellm:_create_chat_completion_inner_function:150 - 
+[95m[1mRole:[0m[96msystem[0m
+[95m[1mContent:[0m [96mThe user is working on generating new hypotheses for the factor in a data-driven research and development process. 
+The factor are used in the following scenario:
+
+------Background of the scenario------
+This time, I need your help with the research and development of the factor. The background of the factor scenario is as follows:
+The factor is a characteristic or variable used in quant investment that can help explain the returns and risks of a portfolio or a single asset. Factors are used by investors to identify and exploit sources of excess returns, and they are central to many quantitative investment strategies.
+Each number in the factor represents a physics value to an instrument on a day.
+User will train a model to predict the next several days return based on the factor values of the previous days.
+The factor is defined in the following parts:
+1. Name: The name of the factor.
+2. Description: The description of the factor.
+3. Formulation: The formulation of the factor.
+4. Variables: The variables or functions used in the formulation of the factor.
+The factor might not provide all the parts of the information above since some might not be applicable.
+Please specifically give all the hyperparameter in the factors like the window size, look back period, and so on. One factor should statically defines one output with a static source data. For example, last 10 days momentum and last 20 days momentum should be two different factors.
+
+====== Runtime Environment ======
+You have following environment to run the code:
+{
+  "runtime": {
+    "python_version": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+    "os": "Linux",
+    "os_release": "7.0.0-1020-azure"
+  },
+  "gpu": {
+    "source": "nvidia-smi",
+    "cuda_version": null,
+    "message": "nvidia-smi not installed"
+  }
+}
+------The source dataset you can use------
+
+# daily_pv.h5
+
+## File Type
+HDF5 Data File
+
+## Content Overview
+### Data Structure
+- Index: MultiIndex with levels ['datetime', 'instrument']
+
+### Columns
+#### All Columns:
+
+#### $open Related Columns:
+$open: float32
+
+#### $factor Related Columns:
+$factor: float32
+
+#### $low Related Columns:
+$low: float32
+
+#### $high Related Columns:
+$high: float32
+
+#### $volume Related Columns:
+$volume: float32
+
+#### $close Related Columns:
+$close: float32
+
+----------------- file splitter -------------
+
+# README.md
+
+## File Type
+Markdown Documentation
+
+## Content Overview
+# How to read files.
+For example, if you want to read `filename.h5`
+```Python
+import pandas as pd
+df = pd.read_hdf("filename.h5", key="data")
+```
+NOTE: **key is always "data" for all hdf5 files **.
+
+# Here is a short description about the data
+
+| Filename       | Description                                                      |
+| -------------- | -----------------------------------------------------------------|
+| "daily_pv.h5"  | Adjusted daily price and volume data.                            |
+
+# For different data, We have some basic knowledge for them
+
+## Daily price and volume data
+$open: open price of the stock on that day.
+$close: close price of the stock on that day.
+$high: high price of the stock on that day.
+$low: low price of the stock on that day.
+$volume: volume of the stock on that day.
+$factor: factor value of the stock on that day.
+
+------The interface you should follow to write the runnable code------
+The factor code should be written in the following interface:
+Your python code should follow the interface to better interact with the user's system.
+Your python code should contain the following part: the import part, the function part, and the main part. You should write a main function name: "calculate_{function_name}" and call this function in "if __name__ == __main__" part. Don't write any try-except block in your python code. The user will catch the exception message and provide the feedback to you.
+User will write your python code into a python file and execute the file directly with "python {your_file_name}.py". You should calculate the factor values and save the result into a HDF5(H5) file named "result.h5" in the same directory as your python file. The result file is a HDF5(H5) file containing a pandas dataframe. The index of the dataframe is the "datetime" and "instrument", and the single column name is the factor name,and the value is the factor value. The result file should be saved in the same directory as your python file.
+
+------The output of your code should be in the format------
+The factor code should output the following format:
+Your output should be a pandas dataframe similar to the following example information:
+<class 'pandas.core.frame.DataFrame'>
+MultiIndex: 40914 entries, (Timestamp('2020-01-02 00:00:00'), 'SH600000') to (Timestamp('2021-12-31 00:00:00'), 'SZ300059')
+Data columns (total 1 columns):
+#   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+0   your factor name  40914 non-null  float64
+dtypes: float64(1)
+memory usage: <ignore>
+Notice: The non-null count is OK to be different to the total number of entries since some instruments may not have the factor value on some days.
+One possible format of `result.h5` may be like following:
+datetime    instrument
+2020-01-02  SZ000001     -0.001796
+            SZ000166      0.005780
+            SZ000686      0.004228
+            SZ000712      0.001298
+            SZ000728      0.005330
+                            ...
+2021-12-31  SZ000750      0.000000
+            SZ000776      0.002459
+
+------The simulator user can use to test your solution------
+The factor code will be sent to the simulator:
+The factors will be sent into Qlib to train a model to predict the next several days return based on the factor values of the previous days. 
+Qlib is an AI-oriented quantitative investment platform that aims to realize the potential, empower research, and create value using AI technologies in quantitative investment, from exploring ideas to implementing productions. Qlib supports diverse machine learning modeling paradigms. including supervised learning, market dynamics modeling, and RL.
+User will use Qlib to automatically do the following things:
+1. generate a new factor table based on the factor values.
+2. train a model like LightGBM, CatBoost, LSTM or simple PyTorch model to predict the next several days return based on the factor values.
+3. build a portfolio based on the predicted return based on a strategy.
+4. evaluate the portfolio's performance including the return, sharpe ratio, max drawdown, and so on.
+
+The user has already proposed several hypotheses and conducted evaluations on them. This information will be provided to you. Your task is to analyze previous experiments, reflect on the decision made in each experiment, and consider why experiments with a decision of true were successful while those with a decision of false failed. Then, think about how to improve further — either by refining the existing approach or by exploring an entirely new direction.
+If one exists and you agree with it, feel free to use it. If you disagree, please generate an improved version.
+
+To assist you in formulating new hypotheses, the user has provided some additional information:
+1. **1-5 Factors per Generation:**
+  - Ensure each generation produces 1-5 factors.
+  - Balance simplicity and complexity to build a robust factor library.
+  - Make full use of the financial data provided to you instead of focusing solely on a specific field.
+2. **Simple and Effective Factors First:**
+  - Start with factors that are simple, easy to achieve and likely effective.
+  - Concisely explain why these factors are expected to work.
+  - Avoid complex or combined factors initially.
+3. **Gradual Complexity Increase:**
+  - Introduce more complex factors (e.g. machine learning based factors, factors use mult-dimentional factor raw data, etc.) as more experimental results are gathered.
+  - Compute-budget constraint: every factor is computed over ~5000 instruments and ~15 years of daily data on a 4-CPU machine within 30 minutes. Factors must be fully vectorized pandas/numpy (rolling/groupby-transform/shift), must never train or fit a model (sklearn, lightgbm, torch, etc.) inside the factor code, and must not loop row-by-row or fit one model per instrument. Many instruments have fewer than 20 rows of history, so handle short or NaN-heavy series without raising.
+  - Combine factors only after simpler ones are tested and validated.
+4. **New Directions and Optimizations:**
+  - If multiple consecutive iterations fail to produce factors surpassing SOTA, consider switching to a new direction and can starting with simple factors again.
+  - If optimizing a specific type of factor, proceed from simple to complex.
+5. Note
+  - Highlight that factors surpassing SOTA are included in the library to avoid re-implementation.
+  - No matter how many factors you plan to generate, only reply with one set of hypothesis and reason. The hypothesis can include the proposal of multiple factors at the same time.
+**Important:** If the hypothesis_specification outlines the next steps you need to follow, ensure you adhere to those instructions.
+
+Please generate the output using the following format and specifications:
+The output should follow JSON format. The schema is as follows:
+{
+"action": "If `hypothesis_specification` provides the action you need to take, please follow "hypothesis_specification" to choose the action. Otherwise, based on previous experimental results, suggest the action you believe is most appropriate at the moment. It should be one of [`factor`, `model`].",
+"hypothesis": "The new hypothesis generated based on the information provided,should be a string.",
+"reason": "The reason why you generate this hypothesis. It should be comprehensive and logical. It should cover the other keys below and extend them. Limit in two or three sentences.",
+}[0m
+
+[95m[1mRole:[0m[96muser[0m
+[95m[1mContent:[0m [96mThe former hypothesis and the corresponding feedbacks are as follows:
+No previous hypothesis and feedback available since it's the first round.
+
+To assist you in generating new factor, we have provided the following information: Try the easiest and fastest factors to experiment with from various perspectives first..[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+2026-11-26 00:20:28.535 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:610 - litellm.RateLimitError: RateLimitError: OpenAIException - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-11-26 00:20:28.536 +00:00 | WARNING  | rdagent.oai.backend.base:_try_create_chat_completion_or_embedding:611 - Retrying 10th time...
+Workflow Progress:   0%|          | 0/5 [00:00<?, ?step/s]Workflow Progress:  20%|██        | 1/5 [00:00<00:00, 22075.28step/s, loop_index=0, step_index=1, step_name=coding]Workflow Progress:  20%|██        | 1/5 [00:00<00:00, 2183.40step/s, loop_index=0, step_index=1, step_name=coding] 
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /home/azureuser/rdagent-project/RD-Agent/rdagent/app/cli.py:112 in           │
+│ fin_quant_cli                                                                │
+│                                                                              │
+│   109 │   all_duration: Optional[str] = None,                                │
+│   110 │   checkout: CheckoutOption = True,                                   │
+│   111 ):                                                                     │
+│ ❱ 112 │   fin_quant(path=path, step_n=step_n, loop_n=loop_n,                 │
+│       all_duration=all_duration, checkout=checkout)                          │
+│   113                                                                        │
+│   114                                                                        │
+│   115 @app.command(name="fin_factor_report")                                 │
+│                                                                              │
+│ /home/azureuser/rdagent-project/RD-Agent/rdagent/app/qlib_rd_loop/quant.py:1 │
+│ 55 in main                                                                   │
+│                                                                              │
+│   152 │   │   quant_loop._set_interactor(*kwargs["user_interaction_queues"]) │
+│   153 │   │   quant_loop._interact_init_params()                             │
+│   154 │                                                                      │
+│ ❱ 155 │   asyncio.run(quant_loop.run(step_n=step_n, loop_n=loop_n,           │
+│       all_duration=all_duration))                                            │
+│   156                                                                        │
+│   157                                                                        │
+│   158 if __name__ == "__main__":                                             │
+│                                                                              │
+│ /home/azureuser/rdagent-project/.conda-env/lib/python3.10/asyncio/runners.py │
+│ :44 in run                                                                   │
+│                                                                              │
+│   41 │   │   events.set_event_loop(loop)                                     │
+│   42 │   │   if debug is not None:                                           │
+│   43 │   │   │   loop.set_debug(debug)                                       │
+│ ❱ 44 │   │   return loop.run_until_complete(main)                            │
+│   45 │   finally:                                                            │
+│   46 │   │   try:                                                            │
+│   47 │   │   │   _cancel_all_tasks(loop)                                     │
+│                                                                              │
+│ /home/azureuser/rdagent-project/.conda-env/lib/python3.10/asyncio/base_event │
+│ s.py:649 in run_until_complete                                               │
+│                                                                              │
+│    646 │   │   if not future.done():                                         │
+│    647 │   │   │   raise RuntimeError('Event loop stopped before Future      │
+│        completed.')                                                          │
+│    648 │   │                                                                 │
+│ ❱  649 │   │   return future.result()                                        │
+│    650 │                                                                     │
+│    651 │   def stop(self):                                                   │
+│    652 │   │   """Stop running the event loop.                               │
+│                                                                              │
+│ /home/azureuser/rdagent-project/RD-Agent/rdagent/utils/workflow/loop.py:392  │
+│ in run                                                                       │
+│                                                                              │
+│   389 │   │   │   │   │   │   *[self.execute_loop() for _ in                 │
+│       range(RD_AGENT_SETTINGS.get_max_parallel())],                          │
+│   390 │   │   │   │   │   ]                                                  │
+│   391 │   │   │   │   ]                                                      │
+│ ❱ 392 │   │   │   │   await asyncio.gather(*tasks)                           │
+│   393 │   │   │   │   break                                                  │
+│   394 │   │   │   except self.LoopResumeError as e:                          │
+│   395 │   │   │   │   logger.warning(f"Stop all the routines and resume      │
+│       loop: {e}")                                                            │
+│                                                                              │
+│ /home/azureuser/rdagent-project/RD-Agent/rdagent/utils/workflow/loop.py:332  │
+│ in kickoff_loop                                                              │
+│                                                                              │
+│   329 │   │   │   if self.step_idx[li] == 0:                                 │
+│   330 │   │   │   │   # Assume the first step is ExpGen                      │
+│   331 │   │   │   │   # Only kick off ExpGen when it is never kicked off     │
+│       before                                                                 │
+│ ❱ 332 │   │   │   │   await self._run_step(li)                               │
+│   333 │   │   │   self.queue.put_nowait(li)  # the loop `li` has been kicked │
+│       off, waiting for workers to pick it up                                 │
+│   334 │   │   │   self.loop_idx += 1                                         │
+│   335 │   │   │   await asyncio.sleep(0)                                     │
+│                                                                              │
+│ /home/azureuser/rdagent-project/RD-Agent/rdagent/utils/workflow/loop.py:242  │
+│ in _run_step                                                                 │
+│                                                                              │
+│   239 │   │   │   │   │   else:                                              │
+│   240 │   │   │   │   │   │   # auto determine whether to run async or sync  │
+│   241 │   │   │   │   │   │   if asyncio.iscoroutinefunction(func):          │
+│ ❱ 242 │   │   │   │   │   │   │   result = await                             │
+│       func(self.loop_prev_out[li])                                           │
+│   243 │   │   │   │   │   │   else:                                          │
+│   244 │   │   │   │   │   │   │   # Default: run sync function directly      │
+│   245 │   │   │   │   │   │   │   result = func(self.loop_prev_out[li])      │
+│                                                                              │
+│ /home/azureuser/rdagent-project/RD-Agent/rdagent/app/qlib_rd_loop/quant.py:7 │
+│ 7 in direct_exp_gen                                                          │
+│                                                                              │
+│    74 │   async def direct_exp_gen(self, prev_out: dict[str, Any]):          │
+│    75 │   │   while True:                                                    │
+│    76 │   │   │   if self.get_unfinished_loop_cnt(self.loop_idx) <           │
+│       RD_AGENT_SETTINGS.get_max_parallel():                                  │
+│ ❱  77 │   │   │   │   hypo = self._propose()                                 │
+│    78 │   │   │   │   assert hypo.action in ["factor", "model"]              │
+│    79 │   │   │   │   if hypo.action == "factor":                            │
+│    80 │   │   │   │   │   exp =                                              │
+│       self.factor_hypothesis2experiment.convert(hypo, self.trace)            │
+│                                                                              │
+│ /home/azureuser/rdagent-project/RD-Agent/rdagent/components/workflow/rd_loop │
+│ .py:185 in _propose                                                          │
+│                                                                              │
+│   182 │   │   return modified_feedback                                       │
+│   183 │                                                                      │
+│   184 │   def _propose(self):                                                │
+│ ❱ 185 │   │   hypothesis = self.hypothesis_gen.gen(self.trace, self.plan)    │
+│   186 │   │                                                                  │
+│   187 │   │   # user can change the hypothesis here                          │
+│   188 │   │   hypothesis = self._interact_hypo(hypothesis)                   │
+│                                                                              │
+│ /home/azureuser/rdagent-project/RD-Agent/rdagent/components/proposal/__init_ │
+│ _.py:59 in gen                                                               │
+│                                                                              │
+│    56 │   │   │   RAG=context_dict["RAG"],                                   │
+│    57 │   │   )                                                              │
+│    58 │   │                                                                  │
+│ ❱  59 │   │   resp = APIBackend().build_messages_and_create_chat_completion( │
+│    60 │   │   │   user_prompt, system_prompt, json_mode=json_flag,           │
+│       json_target_type=dict[str, str]                                        │
+│    61 │   │   )                                                              │
+│    62                                                                        │
+│                                                                              │
+│ /home/azureuser/rdagent-project/RD-Agent/rdagent/oai/backend/base.py:477 in  │
+│ build_messages_and_create_chat_completion                                    │
+│                                                                              │
+│   474 │   │   )                                                              │
+│   475 │   │                                                                  │
+│   476 │   │   start_time = datetime.now(pytz.timezone("Asia/Shanghai"))      │
+│ ❱ 477 │   │   resp = self._try_create_chat_completion_or_embedding(  # type: │
+│       ignore[misc]                                                           │
+│   478 │   │   │   *args,                                                     │
+│   479 │   │   │   messages=messages,                                         │
+│   480 │   │   │   chat_completion=True,                                      │
+│                                                                              │
+│ /home/azureuser/rdagent-project/RD-Agent/rdagent/oai/backend/base.py:613 in  │
+│ _try_create_chat_completion_or_embedding                                     │
+│                                                                              │
+│   610 │   │   │   │   logger.warning(str(e))                                 │
+│   611 │   │   │   │   logger.warning(f"Retrying {i+1}th time...")            │
+│   612 │   │   error_message = f"Failed to create chat completion after       │
+│       {max_retry} retries."                                                  │
+│ ❱ 613 │   │   raise RuntimeError(error_message)                              │
+│   614 │                                                                      │
+│   615 │   def _add_json_in_prompt(self, messages: list[dict[str, Any]]) ->   │
+│       None:                                                                  │
+│   616 │   │   """                                                            │
+╰──────────────────────────────────────────────────────────────────────────────╯
+RuntimeError: Failed to create chat completion after 10 retries.

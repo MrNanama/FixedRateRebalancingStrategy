@@ -1,0 +1,38 @@
+2026-11-26 00:20:02 waiting for holdout run to finish
+2026-11-26 00:20:02 start: budget 36000s, LLM cap $10, min disk 3G
+2026-11-26 00:20:02 session 1 start (fresh, 2h30m)
+2026-11-26 00:21:23 session 1 end rc=1 after 81s, new backtests=0, LLM total=$0.000, disk=13G
+2026-11-26 00:21:23 ALL STOPPED: session died within 10 minutes; sessions=1, LLM total=$0.000
+2026-11-26 00:22:52 [train] waiting for holdout run to finish
+2026-11-26 00:22:52 [train] lgbm_wf2021 start
+2026-11-26 00:23:37 [train] lgbm_wf2021 done: IC/RankIC/IR/ann/mdd = 0.0195	0.0122	1.545	0.1502	-0.0459
+2026-11-26 00:23:37 [train] lgbm_wf2022 start
+2026-11-26 00:24:23 [train] lgbm_wf2022 done: IC/RankIC/IR/ann/mdd = 0.0101	0.0057	-0.245	-0.0244	-0.1451
+2026-11-26 00:24:23 [train] lgbm_wf2023 start
+2026-11-26 00:25:13 [train] lgbm_wf2023 done: IC/RankIC/IR/ann/mdd = -0.0049	-0.0084	-1.430	-0.1045	-0.1341
+2026-11-26 00:25:13 [train] lstm_wf2021_s1 start
+2026-11-26 00:26:53 start: budget 36000s, LLM cap $10, min disk 3G
+2026-11-26 00:26:53 session 1 start (fresh, 2h30m)
+2026-11-26 03:17:16 session 1 hit hard time limit
+2026-11-26 03:17:37 session 1 end rc=running after 10244s, new backtests=6, LLM total=$0.611, disk=11G
+2026-11-26 03:17:37 session 2 start (fresh, 2h30m)
+2026-11-26 03:43:15 data moved to /mnt/data and verified; restarting
+2026-11-26 03:43:17 restart: ends 10:26 UTC, already spent $1.082, LLM cap $10, min disk 3G
+2026-11-26 03:43:17 session 3 start (fresh, 2h30m)
+2026-11-26 03:49:30 switched to run_forever.sh at user request
+2026-11-26 03:49:31 restart: no time limit or spend cap; ends when API credits run out, STOP file, or a safety check
+2026-11-26 03:49:31 session 4 start (fresh, 2h30m)
+2026-11-26 03:49:46 restoring $10 spend cap at user request
+2026-11-26 03:49:46 restart: no time limit, LLM cap $10 total ($1.183 already spent)
+2026-11-26 03:49:46 session 5 start (fresh, 2h30m)
+2026-11-26 06:40:22 session 5 hit hard time limit
+2026-11-26 06:40:36 session 5 end rc=running after 10250s, new backtests=7, LLM total=$2.514, disk=19G
+2026-11-26 06:40:36 session 6 start (fresh, 2h30m)
+2026-11-26 09:31:13 session 6 hit hard time limit
+2026-11-26 09:31:23 session 6 end rc=running after 10247s, new backtests=5, LLM total=$3.508, disk=19G
+2026-11-26 09:31:23 session 7 start (fresh, 2h30m)
+2026-11-26 12:26:20 session 7 hit hard time limit
+2026-11-26 12:26:35 session 7 end rc=running after 10512s, new backtests=3, LLM total=$4.171, disk=19G
+2026-11-26 12:26:35 session 8 start (fresh, 2h30m)
+2026-11-26 12:37:58 session 8 end rc=running after 683s, new backtests=2, LLM total=$4.426, disk=19G
+2026-11-26 12:37:58 ALL STOPPED: STOP file present; sessions=8, LLM total=$4.426

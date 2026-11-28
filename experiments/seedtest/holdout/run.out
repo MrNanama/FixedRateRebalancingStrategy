@@ -1,0 +1,43 @@
+CHECK lgbm pred corr with saved 1.000000 max abs diff 0.000000 n 261290 of 261290
+ROW lgbm 2017-2020 exc 0.596 abs 0.761 ic 0.0307
+ROW lgbm 2021-2023 exc -0.171 abs -0.672 ic 0.0104
+CHECK seed1 pred corr with saved 1.000000 max abs diff 0.000000 n 261290 of 261290
+ROW seed1 2017-2020 exc 0.140 abs 0.579 ic 0.0312
+ROW seed1 2021-2023 exc -0.056 abs -0.642 ic 0.0126
+ROW seed2 2021-2023 exc 1.010 abs -0.199 ic 0.0225
+ROW seed3 2021-2023 exc 0.616 abs -0.315 ic 0.0137
+ROW seed4 2021-2023 exc 0.340 abs -0.461 ic 0.0159
+ROW seed5 2021-2023 exc 0.414 abs -0.387 ic 0.0140
+ROW seed6 2021-2023 exc 1.129 abs -0.109 ic 0.0165
+ROW seed7 2021-2023 exc 0.670 abs -0.297 ic 0.0164
+ROW seed8 2021-2023 exc 0.336 abs -0.485 ic 0.0126
+ROW seed9 2021-2023 exc 0.214 abs -0.512 ic 0.0066
+ROW seed10 2021-2023 exc 0.350 abs -0.417 ic 0.0087
+ROW seed11 2021-2023 exc 0.429 abs -0.449 ic 0.0191
+ROW seed12 2021-2023 exc 0.561 abs -0.343 ic 0.0160
+ROW seed13 2021-2023 exc 0.215 abs -0.514 ic 0.0147
+ROW seed14 2021-2023 exc 0.912 abs -0.175 ic 0.0182
+ROW seed15 2021-2023 exc 0.627 abs -0.339 ic 0.0173
+ROW ensemble 2021-2023 exc 0.468 abs -0.390 ic 0.0168
+ROW random0 2021-2023 exc -0.190 abs -0.846 ic -0.0039
+ROW random1 2021-2023 exc 0.177 abs -0.692 ic 0.0004
+ROW random2 2021-2023 exc 0.537 abs -0.537 ic 0.0007
+ROW random3 2021-2023 exc 0.282 abs -0.633 ic -0.0036
+ROW random4 2021-2023 exc 0.006 abs -0.742 ic 0.0008
+ROW random5 2021-2023 exc -0.186 abs -0.816 ic 0.0004
+ROW random6 2021-2023 exc -0.739 abs -1.059 ic -0.0023
+ROW random7 2021-2023 exc -0.174 abs -0.814 ic -0.0003
+ROW random8 2021-2023 exc -0.867 abs -1.099 ic 0.0002
+ROW random9 2021-2023 exc 0.943 abs -0.358 ic 0.0000
+ROW random10 2021-2023 exc -0.527 abs -0.952 ic 0.0028
+ROW random11 2021-2023 exc -0.187 abs -0.830 ic 0.0010
+ROW random12 2021-2023 exc 0.089 abs -0.740 ic 0.0005
+ROW random13 2021-2023 exc 0.211 abs -0.667 ic 0.0011
+ROW random14 2021-2023 exc 0.523 abs -0.554 ic 0.0025
+ROW random15 2021-2023 exc -0.124 abs -0.808 ic 0.0032
+ROW random16 2021-2023 exc -0.053 abs -0.764 ic -0.0008
+ROW random17 2021-2023 exc 0.796 abs -0.438 ic 0.0014
+ROW random18 2021-2023 exc -1.068 abs -1.171 ic 0.0023
+ROW random19 2021-2023 exc 0.019 abs -0.744 ic 0.0003
+HOLDOUT_DONE
+holdout exit

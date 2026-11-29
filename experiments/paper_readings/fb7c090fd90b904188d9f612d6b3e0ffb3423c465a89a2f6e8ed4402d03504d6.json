@@ -1,0 +1,10 @@
+{
+ "relevant": true,
+ "summary": "The document investigates the impact of the monthly payment cycle on financial markets, particularly focusing on how institutional liquidity needs create systematic price pressures around month-end. It demonstrates that the need for cash at month-end causes temporary increases in the costs of equity and debt capital, leading to predictable return patterns and reversals. The study highlights that institutional investors, including mutual funds, are major contributors to these patterns due to their liquidity-related trading, and it explores the limits to arbitrage that prevent these inefficiencies from being arbitraged away.",
+ "quotes": [
+  "We present broad-based evidence that the monthly payment cycle induces systematic patterns in liquid markets around the globe.",
+  "Payments require cash, so economy participants 'dash for cash' at the month end.",
+  "Our results indicate that many investors and their agents, including mutual funds, suffer from liquidity-related trading."
+ ],
+ "factors": {}
+}

@@ -1,0 +1,6 @@
+- [Quant holdout status](quant-holdout-status.md) — 2021–2023 used, 2024+ sealed; LSTM failed the pre-set rule
+- [Quant shared access](quant-shared-access.md) — austin edits via `quant` group, max read-only via ACL; docker not granted
+- [Quant GitHub snapshot](quant-github-snapshot.md) — experiment record pushed 2026-11-28; where it is and what it omits
+- [Quant restore point](quant-restore-point.md) — working version saved 2026-11-28; restore.sh previews, --apply restores
+- [Quant step 1 universe](quant-step1-universe.md) — step 1 in main copy; combined step 2 + look-ahead check on a branch awaiting apply; theme design awaiting user
+- [Quant Harvey agent](quant-harvey-agent.md) — loop improving the Harvey rule; 35 rounds, luck not ruled out; 2021-26 sealed, awaiting user

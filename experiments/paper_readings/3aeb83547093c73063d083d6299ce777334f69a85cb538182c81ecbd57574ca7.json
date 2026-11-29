@@ -1,0 +1,19 @@
+{
+ "relevant": true,
+ "summary": "The paper examines international equity allocations at the fund level and shows how excess foreign returns influence portfolio rebalancing, capital flows, and currencies. It presents an equilibrium model where exchange rate risk partially segments international equity markets, leading to fund-level capital flows that impact exchange rates. The model suggests that rebalancing is more intense under higher FX volatility and identifies a currency supply elasticity where an equity outflow shock depreciates the dollar. The study uses disaggregated fund-level data to test these predictions, finding strong evidence of portfolio rebalancing aimed at mitigating risk exposure changes due to asset price and exchange rate changes.",
+ "quotes": [
+  "We document that rebalancing is more intense under higher FX volatility and find heterogeneous rebalancing behavior across different fund characteristics.",
+  "A key prediction of our model is that excess returns on the foreign equity market portion of the investor portfolio should be partially repatriated to maintain an optimal trade-off between international asset diversification and exchange rate exposure.",
+  "We find strong evidence in favor of portfolio rebalancing strategies at the fund-level aimed at mitigating the risk exposure changes due to asset price and exchange rate changes."
+ ],
+ "factors": {
+  "FX_Volatility": {
+   "description": "Measures the realized daily volatility of the US dollar's broad exchange rate index in the current quarter. The effective exchange rate is replaced by FX_USDBROAD.",
+   "formulation": "std([log(FX\\_USDBROAD\\_close\\_t / FX\\_USDBROAD\\_close_{t-1}) for t in trading\\_days\\_of\\_quarter])",
+   "variables": {
+    "FX_USDBROAD_close_t": "The closing price of the broad dollar index at time t.",
+    "trading_days_of_quarter": "All trading days within the quarter for which the volatility is being calculated."
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+================================================================================
+Docker Execution Log
+Timestamp: 2026-11-28 17:45:28
+Image: local_qlib:latest
+Command: /bin/sh -c 'timeout --kill-after=10 2700 python -m qlib.run.get_data qlib_data --target_dir ~/.qlib/qlib_data/us_data --region us --interval 1d --delete_old False; entry_exit_code=$?; find /workspace/qlib_workspace/ -mindepth 1 -maxdepth 1 -exec chmod -R 777 {} +; exit $entry_exit_code'
+================================================================================
+
+/opt/conda/bin/python: Error while finding module specification for 'qlib.run.get_data' (ModuleNotFoundError: No module named 'qlib.run')

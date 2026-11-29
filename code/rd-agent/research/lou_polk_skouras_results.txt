@@ -1,0 +1,46 @@
+data: 223 symbols, 2007-11-01 to 2020-11-10; usable members per day 85 (median)
+cleaning: 279 member stock-days dropped as errors; by symbol: {'BMC': 245, 'VIP': 33, 'CA': 1, 'MXIM': 0}
+after cleaning: sd overnight 1.38%, daytime 1.92%, |overnight|>25% left: 31
+
+PAPER 1993-2013, tenths, per month: ranked on past overnight -> overnight +3.47% (t 16.6), daytime -3.24% (t -9.3)
+                                    ranked on past daytime   -> overnight -1.81% (t -8.4), daytime +2.19% (t 6.7)
+
+== MAIN (fifths), next-month top minus bottom
+  [main] ranked on past overnight
+    2008-2013 (paper overlap)  months  72 | overnight +0.69% (t +1.63) | daytime -1.03% (t -2.69) | close-to-close -0.41% (t -0.78)
+    2014-2020 (TEST)           months  83 | overnight +0.76% (t +4.68) | daytime -0.65% (t -2.74) | close-to-close +0.07% (t +0.34)
+    all 2008-2020              months 155 | overnight +0.72% (t +3.36) | daytime -0.83% (t -3.66) | close-to-close -0.15% (t -0.55)
+  [main] ranked on past daytime
+    2008-2013 (paper overlap)  months  72 | overnight -1.11% (t -2.08) | daytime +1.23% (t +2.60) | close-to-close +0.34% (t +0.77)
+    2014-2020 (TEST)           months  83 | overnight -0.28% (t -1.49) | daytime -0.11% (t -0.34) | close-to-close -0.32% (t -1.10)
+    all 2008-2020              months 155 | overnight -0.66% (t -2.28) | daytime +0.52% (t +1.50) | close-to-close -0.01% (t -0.05)
+
+== REPLICATION RULE (2014-2020): overnight +0.76% (t +4.68), daytime -0.65%  ->  VERDICT: PASS
+placebo, 500 random rankings, 2014-2020 overnight spread: mean -0.017%, 99th percentile +0.37%, share at least as large as the real one 0.0%
+
+== TRADING the overnight spread (ranked on past overnight), per day
+  2008-2013 (paper overlap)  gross +2.87bp/day | break-even 0.72bp per side
+      0bp: +7.2%/yr (Sharpe +0.83)  1bp: -2.9%/yr (Sharpe -0.33)  2bp: -12.9%/yr (Sharpe -1.49)  3bp: -23.0%/yr (Sharpe -2.65)  5bp: -43.2%/yr (Sharpe -4.97)
+  2014-2020 (TEST)           gross +3.51bp/day | break-even 0.88bp per side
+      0bp: +8.8%/yr (Sharpe +1.24)  1bp: -1.2%/yr (Sharpe -0.18)  2bp: -11.3%/yr (Sharpe -1.59)  3bp: -21.4%/yr (Sharpe -3.01)  5bp: -41.6%/yr (Sharpe -5.84)
+  all 2008-2020              gross +3.21bp/day | break-even 0.80bp per side
+      0bp: +8.1%/yr (Sharpe +1.02)  1bp: -2.0%/yr (Sharpe -0.25)  2bp: -12.1%/yr (Sharpe -1.53)  3bp: -22.2%/yr (Sharpe -2.81)  5bp: -42.3%/yr (Sharpe -5.36)
+  by year (before costs): 2008:-14%  2009:+23%  2010:+18%  2011:+5%  2012:+5%  2013:+7%  2014:+11%  2015:+13%  2016:+8%  2017:+14%  2018:+6%  2019:-4%  2020:+12%
+
+== ROBUSTNESS (reported only; not part of the verdict)
+  [thirds] ranked on past overnight
+    2008-2013 (paper overlap)  months  72 | overnight +0.72% (t +2.05) | daytime -1.04% (t -4.42) | close-to-close -0.34% (t -1.00)
+    2014-2020 (TEST)           months  83 | overnight +0.60% (t +4.53) | daytime -0.62% (t -3.20) | close-to-close -0.05% (t -0.28)
+    all 2008-2020              months 155 | overnight +0.65% (t +3.63) | daytime -0.82% (t -5.00) | close-to-close -0.18% (t -0.97)
+  [thirds] ranked on past daytime
+    2008-2013 (paper overlap)  months  72 | overnight -0.78% (t -2.18) | daytime +0.61% (t +1.60) | close-to-close -0.09% (t -0.28)
+    2014-2020 (TEST)           months  83 | overnight -0.19% (t -1.34) | daytime -0.09% (t -0.46) | close-to-close -0.25% (t -1.00)
+    all 2008-2020              months 155 | overnight -0.46% (t -2.32) | daytime +0.23% (t +0.99) | close-to-close -0.17% (t -0.86)
+  [also dropping any move above 25%] ranked on past overnight
+    2008-2013 (paper overlap)  months  72 | overnight +0.65% (t +1.55) | daytime -1.07% (t -2.99) | close-to-close -0.36% (t -0.86)
+    2014-2020 (TEST)           months  83 | overnight +0.68% (t +4.13) | daytime -0.63% (t -2.56) | close-to-close +0.02% (t +0.08)
+    all 2008-2020              months 155 | overnight +0.67% (t +3.07) | daytime -0.84% (t -3.77) | close-to-close -0.16% (t -0.68)
+  [also dropping any move above 25%] ranked on past daytime
+    2008-2013 (paper overlap)  months  72 | overnight -1.14% (t -2.42) | daytime +1.24% (t +2.51) | close-to-close +0.31% (t +0.72)
+    2014-2020 (TEST)           months  83 | overnight -0.34% (t -1.60) | daytime -0.10% (t -0.33) | close-to-close -0.37% (t -1.34)
+    all 2008-2020              months 155 | overnight -0.71% (t -2.62) | daytime +0.52% (t +1.50) | close-to-close -0.06% (t -0.21)

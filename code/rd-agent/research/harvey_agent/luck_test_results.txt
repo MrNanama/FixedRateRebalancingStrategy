@@ -1,0 +1,39 @@
+rounds 15, accepted [3, 8, 14]; data used to 2020-11-10
+starting rule Sharpe 0.673 / 0.560; final 0.808 / 0.804  (2003-2016 / 2017-2020)
+
+== A. timing: real gain against the same extra trades moved in time
+  final vs starting rule   2017-2020                  gain +0.244 | moved versions doing as well:   0.9% | moved median -0.033, 95th pct +0.130
+  final vs starting rule   2017-2020 without crash    gain +0.061 | moved versions doing as well:  20.1% | moved median -0.059, 95th pct +0.169
+  final vs starting rule   2003-2016 (chosen on it)   gain +0.134 | moved versions doing as well:   0.5% | moved median -0.050, 95th pct +0.066
+  round 3 step alone       2017-2020                  gain +0.000 | moved versions doing as well:  45.7% | moved median -0.006, 95th pct +0.096
+  round 3 step alone       2017-2020 without crash    gain -0.016 | moved versions doing as well:  53.6% | moved median -0.007, 95th pct +0.144
+  round 3 step alone       2003-2016 (chosen on it)   gain +0.044 | moved versions doing as well:   9.5% | moved median -0.019, 95th pct +0.061
+  round 8 step alone       2017-2020                  gain +0.228 | moved versions doing as well:   0.5% | moved median -0.011, 95th pct +0.087
+  round 8 step alone       2017-2020 without crash    gain +0.086 | moved versions doing as well:  12.4% | moved median -0.018, 95th pct +0.134
+  round 8 step alone       2003-2016 (chosen on it)   gain +0.048 | moved versions doing as well:   5.3% | moved median -0.023, 95th pct +0.049
+  round 14 step alone      2017-2020                  gain +0.016 | moved versions doing as well:  26.9% | moved median -0.012, 95th pct +0.062
+  round 14 step alone      2017-2020 without crash    gain -0.009 | moved versions doing as well:  32.4% | moved median -0.041, 95th pct +0.080
+  round 14 step alone      2003-2016 (chosen on it)   gain +0.043 | moved versions doing as well:   3.0% | moved median -0.011, 95th pct +0.035
+  PASS MARK A (under 5%): 0.9% -> PASS
+
+== B. search luck: 15 rounds of changes with no real timing, same acceptance rule
+  sanity check, unmoved changes: accepted 3, final Sharpe 0.808 (real: 3, 0.808)
+  2000 worthless searches: changes accepted on average 1.4 (at least one in 78%; 3 or more in 15.2%)
+  their final 2003-2016 Sharpe: median 0.737, 95th pct 0.980, max 1.385; real 0.808
+  their 2017-2020 gain: median +0.000, 95th pct +0.177; real +0.244
+  reaching the real 2003-2016 Sharpe: 23.15% | reaching both real numbers: 2.75%
+  PASS MARK B (under 5%): 23.15% -> FAIL
+
+== C. constants of the final rule changed at random
+  rebuilt rule vs the agent's code, largest difference: 0.00e+00
+  2003-2016: variants median 0.803, range 0.766 to 0.839; beat the starting rule (0.673) in 100%
+  2017-2020: variants median 0.793, range 0.689 to 0.908; beat the starting rule (0.560) in 100%
+  PASS MARK C (at least 80% beat it in both): 100% -> PASS
+
+== month-end tilt tried on other days (gain over the same rule without a tilt; 40 choices of day and direction)
+  2003-2016 (chosen on it)   chosen tilt gain +0.043, rank 2 of 40
+  2017-2020                  chosen tilt gain +0.016, rank 15 of 40
+
+== bootstrap 95% intervals, 2017-2020
+  final rule Sharpe        -0.27 to +1.54; above zero in 93%
+  gain over starting rule  -0.02 to +0.43; above zero in 97%

@@ -1,0 +1,10 @@
+{
+ "relevant": true,
+ "summary": "The document investigates the price and volume effects associated with changes in the S&P 500 list, providing evidence for the price-pressure hypothesis (PPH). It examines whether large transactions, such as those involved in changes to the S&P 500, cause price pressures. The study finds that prices increase significantly immediately after an addition is announced, but this increase is nearly fully reversed after two weeks. The document argues that these changes do not convey new information about future prospects, allowing for the study of price pressures without the confounding effects of information. The results suggest that price pressures exist as passive investors demand compensation for liquidity provision.",
+ "quotes": [
+  "The results are consistent with the price-pressure hypothesis: immediately after an addition is announced, prices increase by more than 3 percent. This increase is nearly fully reversed after 2 weeks.",
+  "The price-pressure hypothesis (PPH) assumes that investors who accommodate demand shifts must be compensated for the transaction costs and portfolio risks that they bear when they agree to immediately buy or sell securities which they otherwise would not trade.",
+  "Since changes are based only on publicly available information and on well-known criteria, they should not reveal new information about future return distributions."
+ ],
+ "factors": {}
+}

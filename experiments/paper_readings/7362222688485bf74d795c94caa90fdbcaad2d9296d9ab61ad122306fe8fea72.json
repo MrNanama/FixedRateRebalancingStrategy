@@ -1,0 +1,10 @@
+{
+ "relevant": true,
+ "summary": "The document investigates the investment strategies of pension fund managers, focusing on the practice of 'window dressing,' where managers sell poorly performing stocks at the end of the year to present better-looking portfolios to sponsors. The study finds evidence that managers oversell losers, especially in the fourth quarter, suggesting that they are evaluated on individual stock selections. This behavior is more pronounced in smaller funds. The mechanism described suggests that selling losers and, to some extent, buying winners or losers in the fourth quarter are strategies used to impress fund sponsors.",
+ "quotes": [
+  "Selling losers is the most frequently mentioned form of window dressing.",
+  "The comparison across quarters shows that the sale of losers relative to other quarters does accelerate in the fourth quarter, as it should if fund evaluations are most critical at the end of quarter four.",
+  "Interestingly, purchases of losers also rise in the fourth quarter. This suggests that sponsors do not just look at the funds\u2019 holdings of winners and losers, but recognize that buying losers after their prices fell might be smart."
+ ],
+ "factors": {}
+}

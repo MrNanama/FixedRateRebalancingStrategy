@@ -1,0 +1,22 @@
+{
+ "relevant": true,
+ "summary": "The document investigates the phenomenon of large average excess returns on U.S. equities in anticipation of monetary policy decisions made at scheduled Federal Open Market Committee (FOMC) meetings, a pattern referred to as the pre-FOMC announcement drift. The returns are significant, account for a major portion of annual stock returns, and are not observed in U.S. Treasury securities or ahead of other macroeconomic announcements. The document explores potential explanations, including risk-based theories, informational frictions, and market behavior, but finds challenges in fully explaining the drift using standard asset pricing models.",
+ "quotes": [
+  "We document that since 1994, the S&P500 index has on average increased 49 basis points in the 24 hours before scheduled FOMC announcements.",
+  "Pre-FOMC returns are higher in periods when the slope of the Treasury yield curve is low, implied equity market volatility is high, and when past pre-FOMC returns have been high.",
+  "We discuss challenges explaining these returns with standard asset pricing theory."
+ ],
+ "factors": {
+  "Yield_Curve_Slope": {
+   "description": "The factor measures the slope of the Treasury yield curve, approximated by the difference between the 5-year and 1-year Treasury yields, lagged by two days with respect to the FOMC announcement day. The 5-year yield is replaced by the price change of IEI, and the 1-year yield is replaced by the price change of SHY.",
+   "formulation": "slope_{t} = \\left(\\frac{close_{IEI, t-2}}{close_{IEI, t-3}} - 1\\right) - \\left(\\frac{close_{SHY, t-2}}{close_{SHY, t-3}} - 1\\right)",
+   "variables": {
+    "slope_{t}": "The slope of the Treasury yield curve, approximated by the price changes of IEI and SHY.",
+    "close_{IEI, t-2}": "The closing price of IEI two trading days before the FOMC meeting.",
+    "close_{IEI, t-3}": "The closing price of IEI three trading days before the FOMC meeting.",
+    "close_{SHY, t-2}": "The closing price of SHY two trading days before the FOMC meeting.",
+    "close_{SHY, t-3}": "The closing price of SHY three trading days before the FOMC meeting."
+   }
+  }
+ }
+}

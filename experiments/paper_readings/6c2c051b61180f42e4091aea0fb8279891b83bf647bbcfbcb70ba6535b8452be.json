@@ -1,0 +1,10 @@
+{
+ "relevant": true,
+ "summary": "The document examines the impact of anticipated and repeated supply shocks, specifically Treasury security auctions, on liquid financial markets. It shows that Treasury prices decrease before auctions and recover afterward, suggesting significant issuance costs for the Treasury Department due to primary dealers' limited risk-bearing capacity and the slow-moving capital of end investors. These frictions lead to temporary price pressures in secondary markets, repo markets, and spillover effects in equity markets.",
+ "quotes": [
+  "We show that Treasury security prices in the secondary market decrease significantly before subsequent auctions and recover shortly after.",
+  "Our results appear to be consistent with the hypothesis of primary dealers\u2019 limited risk-bearing capacity and the imperfect capital mobility of end investors in the Treasury market.",
+  "A simple long-short strategy that exploits these large and reoccurring swings in Treasury returns around auction days yields a Sharpe ratio that is higher than many well-known asset pricing anomalies."
+ ],
+ "factors": {}
+}

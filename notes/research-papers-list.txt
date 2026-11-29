@@ -1,0 +1,15 @@
+PDFs are not included.
+01-harvey-mazzoleni-melone-2025-rebalancing/harvey-mazzoleni-melone-2025-rebalancing.pdf
+04-hau-rey-2002-exchange-rates-equity-flows/hau-rey-2002-exchange-rates-equity-flows.pdf
+05-camanho-hau-rey-global-portfolio-rebalancing/camanho-hau-rey-global-portfolio-rebalancing.pdf
+06-etula-et-al-2020-dash-for-cash/etula-et-al-2020-dash-for-cash.pdf
+08-lakonishok-et-al-1991-window-dressing/lakonishok-et-al-1991-window-dressing.pdf
+09-lucca-moench-2015-pre-fomc-drift/lucca-moench-2015-pre-fomc-drift.pdf
+10-lou-yan-zhang-2013-anticipated-shocks/lou-yan-zhang-2013-anticipated-shocks.pdf
+11-krishnamurthy-2002-bond-old-bond-spread/krishnamurthy-2002-bond-old-bond-spread.pdf
+12-amihud-2002-illiquidity-stock-returns/amihud-2002-illiquidity-stock-returns.pdf
+13-lou-polk-skouras-2019-tug-of-war/lou-polk-skouras-2019-tug-of-war.pdf
+15-jegadeesh-titman-1993-winners-losers/jegadeesh-titman-1993-winners-losers.pdf
+17-ang-et-al-2006-volatility-cross-section/ang-et-al-2006-volatility-cross-section.pdf
+19-harris-gurel-1986-sp500-changes/harris-gurel-1986-sp500-changes.pdf
+20-brunnermeier-nagel-pedersen-2008-carry-trades/brunnermeier-nagel-pedersen-2008-carry-trades.pdf

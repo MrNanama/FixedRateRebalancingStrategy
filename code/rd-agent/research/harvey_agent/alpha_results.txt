@@ -1,0 +1,83 @@
+
+================ 2003-2016 (seen by the agent)
+benchmarks, Sharpe in excess of cash: SPY 0.46, IEF 0.59, 60/40 0.64 | average bill rate 1.21%
+
+starting rule: Sharpe 0.673, return +6.99%/yr, volatility 10.39%
+   alpha against SPY                    +5.60%/yr (t +2.01) | beta +0.16         | alpha / remaining volatility 0.56
+   alpha against IEF                    +7.26%/yr (t +2.39) | beta -0.07         | alpha / remaining volatility 0.70
+   alpha against 60/40                  +4.97%/yr (t +1.85) | beta +0.30         | alpha / remaining volatility 0.50
+   alpha against SPY and IEF together   +4.95%/yr (t +1.83) | beta +0.18, +0.12  | alpha / remaining volatility 0.50
+   excess Sharpe over SPY -0.09 | IEF +0.24 | 60/40 +0.02
+
+round 14: Sharpe 0.808, return +8.82%/yr, volatility 10.92%
+   alpha against SPY                    +7.43%/yr (t +2.64) | beta +0.16         | alpha / remaining volatility 0.71
+   alpha against IEF                    +8.99%/yr (t +2.92) | beta -0.04         | alpha / remaining volatility 0.82
+   alpha against 60/40                  +6.78%/yr (t +2.51) | beta +0.30         | alpha / remaining volatility 0.65
+   alpha against SPY and IEF together   +6.65%/yr (t +2.43) | beta +0.18, +0.15  | alpha / remaining volatility 0.64
+   alpha against the starting rule      +1.79%/yr (t +2.50) | beta +1.00         | alpha / remaining volatility 0.56
+   excess Sharpe over SPY +0.01 | IEF +0.37 | 60/40 +0.16 | the starting rule +0.57
+
+round 31: Sharpe 0.845, return +9.37%/yr, volatility 11.09%
+   alpha against SPY                    +7.91%/yr (t +2.72) | beta +0.17         | alpha / remaining volatility 0.74
+   alpha against IEF                    +9.63%/yr (t +3.05) | beta -0.07         | alpha / remaining volatility 0.87
+   alpha against 60/40                  +7.26%/yr (t +2.59) | beta +0.31         | alpha / remaining volatility 0.69
+   alpha against SPY and IEF together   +7.21%/yr (t +2.54) | beta +0.19, +0.13  | alpha / remaining volatility 0.68
+   alpha against the starting rule      +2.29%/yr (t +2.69) | beta +1.01         | alpha / remaining volatility 0.65
+   excess Sharpe over SPY +0.04 | IEF +0.41 | 60/40 +0.20 | the starting rule +0.68
+
+================ 2017-2020 (unseen)
+benchmarks, Sharpe in excess of cash: SPY 0.71, IEF 0.74, 60/40 0.90 | average bill rate 1.36%
+
+starting rule: Sharpe 0.560, return +6.66%/yr, volatility 11.90%
+   alpha against SPY                    +3.36%/yr (t +0.53) | beta +0.23         | alpha / remaining volatility 0.31
+   alpha against IEF                    +8.53%/yr (t +1.06) | beta -0.47         | alpha / remaining volatility 0.73
+   alpha against 60/40                  +2.62%/yr (t +0.43) | beta +0.39         | alpha / remaining volatility 0.24
+   alpha against SPY and IEF together   +3.97%/yr (t +0.55) | beta +0.22, -0.11  | alpha / remaining volatility 0.36
+   excess Sharpe over SPY -0.41 | IEF +0.19 | 60/40 -0.28
+
+round 14: Sharpe 0.804, return +10.36%/yr, volatility 12.88%
+   alpha against SPY                    +7.15%/yr (t +0.85) | beta +0.22         | alpha / remaining volatility 0.59
+   alpha against IEF                    +12.08%/yr (t +1.21) | beta -0.43         | alpha / remaining volatility 0.95
+   alpha against 60/40                  +6.41%/yr (t +0.79) | beta +0.38         | alpha / remaining volatility 0.53
+   alpha against SPY and IEF together   +7.59%/yr (t +0.82) | beta +0.21, -0.08  | alpha / remaining volatility 0.63
+   alpha against the starting rule      +3.38%/yr (t +1.55) | beta +1.05         | alpha / remaining volatility 1.05
+   excess Sharpe over SPY -0.21 | IEF +0.43 | 60/40 +0.01 | the starting rule +1.13
+
+round 31: Sharpe 0.716, return +10.16%/yr, volatility 14.20%
+   alpha against SPY                    +5.46%/yr (t +0.66) | beta +0.32         | alpha / remaining volatility 0.43
+   alpha against IEF                    +12.81%/yr (t +1.29) | beta -0.66         | alpha / remaining volatility 0.93
+   alpha against 60/40                  +4.41%/yr (t +0.56) | beta +0.56         | alpha / remaining volatility 0.35
+   alpha against SPY and IEF together   +6.31%/yr (t +0.68) | beta +0.31, -0.15  | alpha / remaining volatility 0.50
+   alpha against the starting rule      +2.48%/yr (t +1.64) | beta +1.15         | alpha / remaining volatility 0.68
+   excess Sharpe over SPY -0.23 | IEF +0.38 | 60/40 -0.01 | the starting rule +0.86
+
+================ 2003-2020
+benchmarks, Sharpe in excess of cash: SPY 0.52, IEF 0.61, 60/40 0.71 | average bill rate 1.24%
+
+starting rule: Sharpe 0.644, return +6.92%/yr, volatility 10.75%
+   alpha against SPY                    +5.14%/yr (t +2.00) | beta +0.18         | alpha / remaining volatility 0.51
+   alpha against IEF                    +7.43%/yr (t +2.55) | beta -0.13         | alpha / remaining volatility 0.69
+   alpha against 60/40                  +4.48%/yr (t +1.81) | beta +0.32         | alpha / remaining volatility 0.44
+   alpha against SPY and IEF together   +4.65%/yr (t +1.79) | beta +0.19, +0.09  | alpha / remaining volatility 0.46
+   excess Sharpe over SPY -0.16 | IEF +0.22 | 60/40 -0.05
+
+round 14: Sharpe 0.805, return +9.16%/yr, volatility 11.38%
+   alpha against SPY                    +7.41%/yr (t +2.60) | beta +0.18         | alpha / remaining volatility 0.68
+   alpha against IEF                    +9.57%/yr (t +2.98) | beta -0.10         | alpha / remaining volatility 0.84
+   alpha against 60/40                  +6.73%/yr (t +2.44) | beta +0.32         | alpha / remaining volatility 0.62
+   alpha against SPY and IEF together   +6.77%/yr (t +2.34) | beta +0.19, +0.12  | alpha / remaining volatility 0.62
+   alpha against the starting rule      +2.13%/yr (t +2.87) | beta +1.02         | alpha / remaining volatility 0.66
+   excess Sharpe over SPY -0.04 | IEF +0.38 | 60/40 +0.12 | the starting rule +0.70
+
+round 31: Sharpe 0.806, return +9.55%/yr, volatility 11.85%
+   alpha against SPY                    +7.48%/yr (t +2.63) | beta +0.21         | alpha / remaining volatility 0.67
+   alpha against IEF                    +10.17%/yr (t +3.14) | beta -0.16         | alpha / remaining volatility 0.86
+   alpha against 60/40                  +6.72%/yr (t +2.45) | beta +0.37         | alpha / remaining volatility 0.60
+   alpha against SPY and IEF together   +6.95%/yr (t +2.39) | beta +0.22, +0.10  | alpha / remaining volatility 0.62
+   alpha against the starting rule      +2.27%/yr (t +3.07) | beta +1.05         | alpha / remaining volatility 0.63
+   excess Sharpe over SPY -0.02 | IEF +0.40 | 60/40 +0.15 | the starting rule +0.72
+
+================ entering at the next open instead, alpha against SPY and IEF together
+  2003-2016 (seen by the agent)  starting rule +2.01% (t +0.82) | round 14 +3.96% (t +1.59) | round 31 +4.07% (t +1.67)
+  2017-2020 (unseen)             starting rule +4.32% (t +0.89) | round 14 +5.78% (t +1.14) | round 31 +5.07% (t +0.89)
+  2003-2020                      starting rule +2.45% (t +1.13) | round 14 +4.29% (t +1.94) | round 31 +4.23% (t +1.89)

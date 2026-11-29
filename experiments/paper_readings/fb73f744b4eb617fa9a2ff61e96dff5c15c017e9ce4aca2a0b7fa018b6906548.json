@@ -1,0 +1,10 @@
+{
+ "relevant": true,
+ "summary": "The document presents an equilibrium model where exchange rates, stock prices, and capital flows are jointly determined under incomplete forex risk trading. It suggests that exchange rates can be as volatile as equity prices, higher home equity returns lead to home currency depreciation, and net equity flows into foreign markets correlate with foreign currency appreciation. The model is supported by empirical data from OECD countries, showing strong correlations post-1990, indicating the role of equity market development in exchange rate dynamics.",
+ "quotes": [
+  "Incomplete hedging of forex risk, documented for U.S. global mutual funds, has three important implications: 1) exchange rates are almost as volatile as equity prices when the forex liquidity supply is not infinitely price elastic; 2) higher returns in the home equity market relative to the foreign equity market are associated with a home currency depreciation; 3) net equity flows into the foreign market are positively correlated with a foreign currency appreciation.",
+  "The model predictions are strongly supported at daily, monthly and quarterly frequencies for 17 OECD countries vis-\u00e0-vis the U.S.",
+  "The negative correlation becomes more pronounced after 1990, perhaps because of more developed and integrated international equity markets."
+ ],
+ "factors": {}
+}

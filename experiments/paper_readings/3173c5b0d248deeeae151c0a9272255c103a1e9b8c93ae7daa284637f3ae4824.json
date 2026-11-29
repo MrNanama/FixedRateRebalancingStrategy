@@ -1,0 +1,30 @@
+{
+ "relevant": true,
+ "summary": "The document explores the crash risk associated with currency carry trades, where traders exploit interest rate differentials between currencies. It argues that this risk arises from sudden unwinding of positions due to funding liquidity constraints, leading to negatively skewed returns. The paper identifies that high interest rate differentials predict negative skewness in exchange rate movements, and carry trade losses increase the price of crash risk. It also discusses the co-movement of currencies with similar interest rates and links these phenomena to models of liquidity constraints.",
+ "quotes": [
+  "We argue that this negative skewness is due to sudden unwinding of carry trades, which tend to occur in periods in which risk appetite and funding liquidity decrease.",
+  "Our findings are consistent with a model in which carry traders are subject to funding liquidity constraints.",
+  "The positive return is a premium for providing liquidity and the negative skewness arises from an asymmetric response to fundamental shocks."
+ ],
+ "factors": {
+  "Interest_Rate_Differential": {
+   "description": "The difference between the interest rate of an investment currency and a funding currency, computed from the $close of FX rates. This signal predicts negative skewness in exchange rate movements, indicating crash risk.",
+   "formulation": "i\\_star\\_t - i\\_t = \\log(\\text{FX}_\\text{investment\textunderscore currency\textunderscore USD})_t - \\log(\\text{FX}_\\text{funding\textunderscore currency\textunderscore USD})_t",
+   "variables": {
+    "i_star_t": "The logarithm of the FX rate for the investment currency against USD at time t.",
+    "i_t": "The logarithm of the FX rate for the funding currency against USD at time t.",
+    "FX_investment_currency_USD": "The $close price of the FX rate for the investment currency against USD.",
+    "FX_funding_currency_USD": "The $close price of the FX rate for the funding currency against USD."
+   }
+  },
+  "VIX_Proxy": {
+   "description": "A proxy for global risk or risk aversion, which can be approximated by the volatility of $close prices in NASDAQ100 stocks over a rolling window. An increase in this proxy coincides with reductions in carry trade positions and predicts higher returns for investment currencies.",
+   "formulation": "\\text{VIX\textunderscore Proxy}_t = \\sqrt{\\frac{1}{n}\\sum_{i=0}^{n-1} (\\log(\\text{close}_{t-i}) - \\log(\\text{close}_{t-i-1}))^2}",
+   "variables": {
+    "VIX_Proxy_t": "A proxy for global risk or risk aversion, approximated by the volatility of $close prices in NASDAQ100 stocks over a rolling window.",
+    "close_t": "The $close price of NASDAQ100 stocks at time t.",
+    "n": "The number of days in the rolling window used to compute the volatility."
+   }
+  }
+ }
+}

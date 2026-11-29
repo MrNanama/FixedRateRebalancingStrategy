@@ -1,0 +1,20 @@
+{
+ "relevant": true,
+ "summary": "The document explores the persistence and reversal patterns of overnight and intraday returns, linking them to investor heterogeneity. It finds that different investor clienteles trade at different times, leading to a 'tug of war' between overnight and intraday returns. This tug of war affects the returns of various trading strategies, with some earning profits entirely overnight and others intraday. The document suggests that this phenomenon can predict time variation in strategy performance.",
+ "quotes": [
+  "We document strong overnight and intraday firm-level return continuation along with an offsetting cross-period reversal effect, all of which lasts for years.",
+  "We argue that this tug of war should reduce the effectiveness of clienteles pursuing the strategy.",
+  "Stocks that experience relatively strong overnight or intraday returns do so in part because of temporary demand (and thus price pressure) from the clientele in question."
+ ],
+ "factors": {
+  "TugOfWar": {
+   "description": "Defined as the smoothed past realized overnight minus intraday return spread for strategies whose average returns accrue primarily overnight, and intraday minus overnight for those whose average returns accrue primarily intraday. Computed using exponentially weighted moving averages of $close and $open prices. This factor forecasts subsequent close-to-close returns based on the described mechanism.",
+   "formulation": "TugOfWar\\_t = r\\_{overnight,EWMA,t} - r\\_{intraday,EWMA,t} \\text{ for overnight strategies, and } r\\_{intraday,EWMA,t} - r\\_{overnight,EWMA,t} \\text{ for intraday strategies}",
+   "variables": {
+    "TugOfWar_t": "The smoothed past realized return spread for strategy s on day t.",
+    "r_{overnight,EWMA,t}": "Exponentially weighted moving average of overnight returns up to day t.",
+    "r_{intraday,EWMA,t}": "Exponentially weighted moving average of intraday returns up to day t."
+   }
+  }
+ }
+}

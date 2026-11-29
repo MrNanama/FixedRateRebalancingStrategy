@@ -1,0 +1,10 @@
+{
+ "relevant": true,
+ "summary": "The document examines the profitability of trading strategies that buy past winners and sell past losers over 3- to 12-month holding periods, finding significant positive returns. It argues that these returns are not due to systematic risk or delayed reactions to common factors, but rather to delayed price reactions to firm-specific information. The study suggests that prices initially overreact, leading to abnormal returns that dissipate over time.",
+ "quotes": [
+  "This paper documents that strategies which buy stocks that have performed well in the past and sell stocks that have performed poorly in the past generate significant positive returns over 3- to 12-month holding periods.",
+  "The evidence indicates that the profits cannot be attributed to a lead-lag effect resulting from delayed stock price reactions to information about a common factor similar to that proposed by Lo and MacKinlay (1990).",
+  "The stocks included in the relative strength portfolios experience negative abnormal returns starting around 12 months after the formation date and continuing up to the thirty-first month."
+ ],
+ "factors": {}
+}

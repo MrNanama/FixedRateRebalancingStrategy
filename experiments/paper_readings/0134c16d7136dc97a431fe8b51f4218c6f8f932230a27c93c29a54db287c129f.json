@@ -1,0 +1,10 @@
+{
+ "relevant": true,
+ "summary": "The document investigates the relationship between volatility and expected returns in the cross-section of stock returns. It identifies that stocks with high sensitivities to aggregate volatility innovations have low average returns, and stocks with high idiosyncratic volatility also have low average returns. The market mechanism described suggests that volatility is a systematic risk factor, and the price of volatility risk is negative because high volatility represents a deterioration in investment opportunities. The document also explores the inability of traditional factors like size, value, and momentum to explain these phenomena.",
+ "quotes": [
+  "If the price of aggregate volatility risk is negative, stocks with large, positive sensitivities to volatility risk should have low average returns.",
+  "We find that innovations in aggregate volatility carry a statistically significant negative price of risk of approximately -1% per annum.",
+  "Stocks with high idiosyncratic volatility have abysmally low average returns."
+ ],
+ "factors": {}
+}

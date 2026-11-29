@@ -1,0 +1,10 @@
+{
+ "relevant": true,
+ "summary": "The document explores the bond/old-bond spread in the 30-year Treasury bond market, focusing on a trading strategy of shorting the new bond and buying the old bond. Despite the expected convergence of the spread, profits are close to zero due to repo market financing costs. The bond/old-bond spread is influenced by Treasury supply and investors' liquidity preferences.",
+ "quotes": [
+  "I document the profits on a trade that is long the old 30-year Treasury bond and short the new 30-year Treasury bond, and is rolled over every auction cycle from June 1995 to November 1999.",
+  "Variation in the bond/old-bond spread is driven by the Treasury supply of 30-year bonds as well as aggregate factors affecting investors' preference for liquid assets.",
+  "The difference in repo-market financing rates between the two bonds is a significant cost of carry in this trade."
+ ],
+ "factors": {}
+}

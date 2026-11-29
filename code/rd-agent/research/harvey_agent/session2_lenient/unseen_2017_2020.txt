@@ -1,0 +1,5 @@
+starting rule  2017-2020: Sharpe +0.56, return +6.66%/yr
+round 3        2017-2020: Sharpe +0.56, return +6.59%/yr, better than the starting rule in 47% of resamples
+round 8        2017-2020: Sharpe +0.79, return +10.16%/yr, better than the starting rule in 97% of resamples
+round 14       2017-2020: Sharpe +0.80, return +10.36%/yr, better than the starting rule in 97% of resamples
+round 31       2017-2020: Sharpe +0.72, return +10.16%/yr, better than the starting rule in 94% of resamples

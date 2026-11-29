@@ -1,0 +1,15 @@
+CHAT_MODEL=gpt-4o
+OPENAI_API_KEY=<put your own here>
+QLIB_DOCKER_CPU_COUNT=4
+QLIB_DOCKER_MEM_LIMIT=12g
+QLIB_DOCKER_SHM_SIZE=4g
+ARTIFACT_SIGNING_KEY_PATH=/home/azureuser/rdagent-project/.rdagent/artifact_signing.key
+QLIB_DOCKER_EXTRA_VOLUMES={"/home/azureuser/rdagent-project/.qlib_data": {"bind": "/root/.qlib/", "mode": "rw"}}
+
+EMBEDDING_MODEL=text-embedding-3-small
+MODEL_CoSTEER_ENV_TYPE=docker
+QLIB_DOCKER_RUNNING_TIMEOUT_PERIOD=2700
+FACTOR_COSTEER_FILE_BASED_EXECUTION_TIMEOUT=1800
+
+# folder of research papers read by `rdagent fin_factor_report`
+QLIB_FACTOR_REPORT_FOLDER=/home/azureuser/research-papers/01-harvey-mazzoleni-melone-2025-rebalancing

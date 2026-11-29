@@ -1,0 +1,54 @@
+data: SPY and IEF daily, 2002-07-31 to 2020-11-10
+signal standard deviation: Threshold 0.00544 | Calendar 0.01077
+
+PAPER (1997-2023, futures), h=1: Thr -0.414 (t -3.61) | Cal*week4 -0.303 (t -3.75) | Cal +0.055 (t +0.78) | Mom +0.0023 (t +3.8)
+
+Stocks minus bonds on day t+h
+all 2003-2020          h=1 n= 4344 | Threshold alone -0.279 (t -3.23),  -14.8bp per sd | Calendar*week4 -0.155 (t -1.44), month-end  -20.6bp per sd | paper-style: Thr -0.416 (t -2.50) Cal*w4 -0.277 (t -2.62) Cal +0.099 (t +1.26) Mom +0.0020 (t +2.31)
+2003-2007              h=1 n= 1112 | Threshold alone -0.221 (t -2.56),   -8.9bp per sd | Calendar*week4 -0.168 (t -1.43), month-end  -16.5bp per sd | paper-style: Thr -0.378 (t -2.33) Cal*w4 -0.203 (t -1.76) Cal -0.019 (t -0.20) Mom +0.0018 (t +1.97)
+2008-2014              h=1 n= 1763 | Threshold alone -0.287 (t -2.33),  -17.8bp per sd | Calendar*week4 -0.200 (t -1.27), month-end  -29.3bp per sd | paper-style: Thr -0.571 (t -2.24) Cal*w4 -0.348 (t -2.19) Cal +0.114 (t +1.07) Mom +0.0030 (t +2.11)
+2015-2016              h=1 n=  504 | Threshold alone -0.222 (t -1.32),   -9.6bp per sd | Calendar*week4 -0.213 (t -1.30), month-end  -19.6bp per sd | paper-style: Thr -0.509 (t -1.93) Cal*w4 -0.281 (t -1.74) Cal +0.135 (t +1.23) Mom +0.0011 (t +0.83)
+2017-2020              h=1 n=  965 | Threshold alone -0.328 (t -1.49),  -17.6bp per sd | Calendar*week4 -0.045 (t -0.22), month-end   -9.8bp per sd | paper-style: Thr -0.076 (t -0.21) Cal*w4 -0.157 (t -0.85) Cal +0.082 (t +0.52) Mom +0.0010 (t +0.55)
+all, without crises    h=1 n= 4148 | Threshold alone -0.159 (t -2.89),   -7.5bp per sd | Calendar*week4 -0.111 (t -1.63), month-end  -12.2bp per sd | paper-style: Thr -0.199 (t -1.88) Cal*w4 -0.155 (t -2.27) Cal +0.072 (t +1.41) Mom +0.0004 (t +0.73)
+
+all 2003-2020          h=2 n= 4344 | Threshold alone -0.067 (t -0.73),   -3.6bp per sd | Calendar*week4 +0.031 (t +0.34), month-end   +1.2bp per sd | paper-style: Thr -0.148 (t -1.08) Cal*w4 +0.008 (t +0.09) Cal +0.001 (t +0.01) Mom +0.0006 (t +0.81)
+2003-2007              h=2 n= 1112 | Threshold alone -0.159 (t -1.76),   -6.4bp per sd | Calendar*week4 -0.040 (t -0.33), month-end   -9.0bp per sd | paper-style: Thr -0.285 (t -1.68) Cal*w4 -0.051 (t -0.40) Cal -0.069 (t -0.72) Mom +0.0013 (t +1.40)
+2008-2014              h=2 n= 1763 | Threshold alone -0.123 (t -0.93),   -7.6bp per sd | Calendar*week4 +0.050 (t +0.40), month-end   +2.5bp per sd | paper-style: Thr -0.109 (t -0.55) Cal*w4 -0.006 (t -0.05) Cal +0.001 (t +0.01) Mom +0.0010 (t +0.82)
+2015-2016              h=2 n=  504 | Threshold alone -0.262 (t -1.55),  -11.4bp per sd | Calendar*week4 -0.064 (t -0.42), month-end   -9.6bp per sd | paper-style: Thr -0.582 (t -2.15) Cal*w4 -0.148 (t -1.05) Cal +0.073 (t +0.66) Mom +0.0018 (t +1.24)
+2017-2020              h=2 n=  965 | Threshold alone +0.186 (t +0.84),  +10.0bp per sd | Calendar*week4 +0.045 (t +0.24), month-end   +9.1bp per sd | paper-style: Thr -0.046 (t -0.16) Cal*w4 +0.097 (t +0.54) Cal -0.036 (t -0.23) Mom -0.0001 (t -0.05)
+all, without crises    h=2 n= 4148 | Threshold alone -0.121 (t -2.07),   -5.7bp per sd | Calendar*week4 -0.006 (t -0.10), month-end   -3.6bp per sd | paper-style: Thr -0.323 (t -3.33) Cal*w4 -0.035 (t -0.52) Cal +0.024 (t +0.49) Mom +0.0010 (t +1.90)
+
+Day t+1 split at the open: overnight (close t to open t+1) and daytime (open t+1 to close t+1)
+  all 2003-2020  overnight: Thr alone -0.104 (t -2.01) | paper-style Thr -0.168 (t -1.75) Cal*w4 -0.064 (t -1.05)  ||  daytime: Thr alone -0.172 (t -2.88) | paper-style Thr -0.248 (t -2.10) Cal*w4 -0.212 (t -3.09)
+  2003-2007      overnight: Thr alone -0.141 (t -3.19) | paper-style Thr -0.109 (t -1.06) Cal*w4 -0.004 (t -0.06)  ||  daytime: Thr alone -0.080 (t -1.16) | paper-style Thr -0.269 (t -2.07) Cal*w4 -0.199 (t -2.12)
+  2008-2014      overnight: Thr alone -0.076 (t -1.08) | paper-style Thr -0.179 (t -1.40) Cal*w4 -0.119 (t -1.40)  ||  daytime: Thr alone -0.209 (t -2.29) | paper-style Thr -0.390 (t -2.08) Cal*w4 -0.226 (t -2.12)
+  2015-2016      overnight: Thr alone -0.183 (t -1.10) | paper-style Thr -0.394 (t -1.59) Cal*w4 -0.044 (t -0.40)  ||  daytime: Thr alone -0.043 (t -0.31) | paper-style Thr -0.119 (t -0.59) Cal*w4 -0.234 (t -2.42)
+  2017-2020      overnight: Thr alone -0.128 (t -0.91) | paper-style Thr -0.098 (t -0.37) Cal*w4 +0.033 (t +0.28)  ||  daytime: Thr alone -0.195 (t -1.57) | paper-style Thr +0.019 (t +0.09) Cal*w4 -0.192 (t -1.68)
+
+Each leg separately, Threshold alone, all years (paper: stocks about -16bp, bonds about +4bp per sd)
+  h=1 stocks (SPY)   -12.1bp per sd (t -2.97)
+  h=1 bonds (IEF)     +2.7bp per sd (t +2.96)
+  h=2 stocks (SPY)    -2.4bp per sd (t -0.56)
+  h=2 bonds (IEF)     +1.1bp per sd (t +1.21)
+
+Threshold: t-statistic by reset band, h=1 | h=2, all years (paper figure 2: about -4 to -3 for 0-2.5%)
+  band  0.0%: -3.89 | -0.21
+  band  0.5%: -3.16 | +0.02
+  band  1.0%: -2.68 | -0.36
+  band  1.5%: -2.89 | -1.17
+  band  2.0%: -2.02 | -0.67
+  band  2.5%: -2.28 | -0.63
+  band  3.0%: -1.64 | -0.48
+  band  4.0%: -1.11 | -0.03
+
+Calendar x last-N-days: t-statistic of the interaction, h=1 | h=2 (paper figure 3: strongest at N=4-5, about -3)
+  last  1 days: +2.36 | +0.30
+  last  2 days: +1.66 | +1.71
+  last  3 days: +0.88 | +1.32
+  last  4 days: +0.56 | +0.69
+  last  5 days: -1.44 | +0.34
+  last  6 days: -1.36 | -1.65
+  last  7 days: -1.16 | -1.61
+  last  8 days: -0.55 | -1.72
+  last  9 days: -0.29 | -1.13
+  last 10 days: -0.21 | -0.92

@@ -1,0 +1,63 @@
+data: SPY and IEF, trading days 2003-08-01 to 2020-11-10
+open-price check: days with open equal to previous close SPY 0.3%, IEF 0.3%; largest intraday move SPY 9.0%, IEF 3.2%
+position size |w|: average 0.28, 99th percentile 0.82, maximum 1.42
+paper (1997-2023, futures, paper timing, before costs): return +10.20%/yr  vol 9.17%  Sharpe +1.11
+
+== PASS RULE: combined, open to close, 1 bp per side
+all years: Sharpe +0.48, 95% interval [-0.03, +0.92] | 2017-2020: Sharpe +0.69
+(a) NOT met   (b) met   VERDICT: FAIL
+
+== combined strategy by timing and cost per side (all years)
+open to close  Sharpe 0bp: +0.85  0.5bp: +0.66  1bp: +0.48  2bp: +0.10  5bp: -1.02  | break-even  2.28bp | before costs +6.36%/yr, interval [+0.41, +1.24]
+paper timing   Sharpe 0bp: +0.72  0.5bp: +0.68  1bp: +0.64  2bp: +0.56  5bp: +0.32  | break-even  9.04bp | before costs +7.78%/yr, interval [+0.35, +1.05]
+one day late   Sharpe 0bp: +0.01  0.5bp: -0.04  1bp: -0.08  2bp: -0.16  5bp: -0.41  | break-even  0.08bp | before costs +0.07%/yr, interval [-0.45, +0.45]
+
+== combined, open to close, 0 bp per side, by period
+  all 2003-2020        return +6.36%/yr  vol 7.51%  Sharpe +0.85  max drawdown  -9.4%
+  2003-2007            return +2.97%/yr  vol 4.12%  Sharpe +0.72  max drawdown  -5.1%
+  2008-2014            return +7.85%/yr  vol 9.55%  Sharpe +0.82  max drawdown  -9.4%
+  2015-2016            return +5.29%/yr  vol 4.62%  Sharpe +1.14  max drawdown  -2.6%
+  2017-2020            return +8.08%/yr  vol 7.51%  Sharpe +1.08  max drawdown  -7.5%
+  all, without crises  return +3.08%/yr  vol 5.09%  Sharpe +0.61  max drawdown  -9.4%
+
+== combined, open to close, 1 bp per side, by period
+  all 2003-2020        return +3.56%/yr  vol 7.49%  Sharpe +0.48  max drawdown -22.8%
+  2003-2007            return +0.39%/yr  vol 4.12%  Sharpe +0.09  max drawdown -10.4%
+  2008-2014            return +4.93%/yr  vol 9.53%  Sharpe +0.52  max drawdown -21.8%
+  2015-2016            return +2.63%/yr  vol 4.61%  Sharpe +0.57  max drawdown  -3.1%
+  2017-2020            return +5.19%/yr  vol 7.49%  Sharpe +0.69  max drawdown -10.7%
+  all, without crises  return +0.34%/yr  vol 5.09%  Sharpe +0.07  max drawdown -20.9%
+
+== combined, paper timing, 0 bp per side, by period
+  all 2003-2020        return +7.78%/yr  vol 10.75%  Sharpe +0.72  max drawdown -14.8%
+  2003-2007            return +3.40%/yr  vol 5.12%  Sharpe +0.67  max drawdown  -5.9%
+  2008-2014            return +10.86%/yr  vol 13.38%  Sharpe +0.81  max drawdown -11.4%
+  2015-2016            return +7.19%/yr  vol 6.39%  Sharpe +1.13  max drawdown  -3.8%
+  2017-2020            return +7.51%/yr  vol 11.92%  Sharpe +0.63  max drawdown -14.8%
+  all, without crises  return +3.99%/yr  vol 6.72%  Sharpe +0.59  max drawdown -11.8%
+
+== combined, paper timing, 1 bp per side, by period
+  all 2003-2020        return +6.92%/yr  vol 10.75%  Sharpe +0.64  max drawdown -15.4%
+  2003-2007            return +2.66%/yr  vol 5.12%  Sharpe +0.52  max drawdown  -6.3%
+  2008-2014            return +9.91%/yr  vol 13.37%  Sharpe +0.74  max drawdown -12.9%
+  2015-2016            return +6.35%/yr  vol 6.39%  Sharpe +0.99  max drawdown  -3.9%
+  2017-2020            return +6.66%/yr  vol 11.90%  Sharpe +0.56  max drawdown -15.4%
+  all, without crises  return +3.17%/yr  vol 6.72%  Sharpe +0.47  max drawdown -13.6%
+
+== parts of the strategy, open to close (all years | 2017-2020)
+  threshold 0bp: Sharpe +0.72 | +0.81   +8.16%/yr
+  threshold 1bp: Sharpe +0.44 | +0.51   +4.98%/yr
+  calendar  0bp: Sharpe +0.51 | +0.80   +4.55%/yr
+  calendar  1bp: Sharpe +0.19 | +0.47   +1.67%/yr
+  combined  0bp: Sharpe +0.85 | +1.08   +6.36%/yr
+  combined  1bp: Sharpe +0.48 | +0.69   +3.56%/yr
+
+== concentration (combined, open to close, 1 bp)
+total +61.5% | best 10 days +53.5% | best 20 days +80.7% | without best 10 days +8.0% | skew +4.3
+by year: 2003:-1.2%  2004:+6.8%  2005:-3.2%  2006:-0.2%  2007:-0.5%  2008:+52.1%  2009:-0.8%  2010:-4.5%  2011:-0.4%  2012:-4.7%  2013:-6.4%  2014:-0.9%  2015:+3.4%  2016:+1.9%  2017:+0.0%  2018:+0.4%  2019:-1.1%  2020:+20.7%
+
+== for comparison, buy and hold (same days)
+  SPY    return +11.17%/yr  vol 19.12%  Sharpe +0.58  max drawdown -70.0% | 2017-2020 Sharpe +0.78
+  IEF    return +5.24%/yr  vol 6.53%  Sharpe +0.80  max drawdown -10.7% | 2017-2020 Sharpe +0.99
+  60/40  return +8.80%/yr  vol 10.71%  Sharpe +0.82  max drawdown -34.6% | 2017-2020 Sharpe +1.02
+correlation of the strategy with SPY: +0.24

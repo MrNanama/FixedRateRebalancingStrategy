@@ -1,0 +1,32 @@
+{
+ "relevant": true,
+ "summary": "The document investigates the market-wide impact of institutional portfolio rebalancing, which often occurs according to calendar schedules or when allocations deviate from targets. The authors find that rebalancing activities lead to predictable price patterns, with equity returns decreasing by 17 basis points the next day when stocks are overweight. This predictability allows some market participants to profit by front-running these trades, suggesting that current rebalancing practices cost investors about $16 billion annually. The document emphasizes the need for innovative strategies to mitigate these costs.",
+ "quotes": [
+  "When stocks are overweight, funds sell stocks and buy bonds, leading to a decrease in equity returns of 17 basis points over the next day.",
+  "Mechanical rebalancing enables certain traders to front-run the predictable orders of large institutional funds, generating significant risk-adjusted profits.",
+  "Threshold and Calendar signals are easy to compute, available in real-time, and applicable for any frequency with available return data."
+ ],
+ "factors": {
+  "Threshold_signal": {
+   "description": "Computed as the deviation of the equity allocation from its target in a 60/40 equity-bond portfolio using daily returns. When the deviation exceeds a set threshold (e.g., 2%), the portfolio is rebalanced. This signal predicts a decrease in equity returns and an increase in bond returns when positive, indicating overweight equities. Computed from $close prices of NASDAQ100 stocks and bond ETFs.",
+   "formulation": "w\\_t = \\frac{w\\_{t-1} \\times (1 + R\\_{SP,t})}{w\\_{t-1} \\times (1 + R\\_{SP,t}) + (1 - w\\_{t-1}) \\times (1 + R\\_{10Y,t})} \\newline \\text{Threshold\\_signal}_t = w\\_t - 0.6 \\newline \\text{Rebalance if } |\\text{Threshold\\_signal}_t| \\geq \\delta",
+   "variables": {
+    "w_t": "The updated weight of equities in the portfolio at time t.",
+    "w_{t-1}": "The weight of equities in the portfolio at time t-1, initially set to 0.6 for a 60/40 equity-bond portfolio.",
+    "R_{SP,t}": "The return of the S&P 500, approximated by the mean return of NASDAQ100 stocks: \\frac{1}{N} \\sum_{i=1}^{N} \\left( \\frac{close_{t,i}}{close_{t-1,i}} - 1 \\right).",
+    "R_{10Y,t}": "The return of the 10-year Treasury note, approximated by the return of the IEF ETF: \\frac{close_{t,IEF}}{close_{t-1,IEF}} - 1.",
+    "\\delta": "The threshold deviation set for rebalancing, typically 0.02 (2%)."
+   }
+  },
+  "Calendar_signal": {
+   "description": "Measures the deviation of the equity allocation from its target in a 60/40 equity-bond portfolio at the end of each month. It uses NASDAQ100 stocks to approximate equity returns and the IEF ETF for bond returns.",
+   "formulation": "w\\_t = \\frac{w\\_{t-1} \\times (1 + R\\_{SP,t})}{w\\_{t-1} \\times (1 + R\\_{SP,t}) + (1 - w\\_{t-1}) \\times (1 + R\\_{10Y,t})} \\newline \\text{Calendar\\_signal}_t = w\\_t - 0.6 \\newline \\text{Rebalance on the last business day of the month}",
+   "variables": {
+    "w_t": "The updated weight of equities in the portfolio at time t.",
+    "w_{t-1}": "The weight of equities in the portfolio at time t-1, initially set to 0.6 for a 60/40 equity-bond portfolio.",
+    "R_{SP,t}": "The return of the S&P 500, approximated by the mean return of NASDAQ100 stocks: \\frac{1}{N} \\sum_{i=1}^{N} \\left( \\frac{close_{t,i}}{close_{t-1,i}} - 1 \\right).",
+    "R_{10Y,t}": "The return of the 10-year Treasury note, approximated by the return of the IEF ETF: \\frac{close_{t,IEF}}{close_{t-1,IEF}} - 1."
+   }
+  }
+ }
+}

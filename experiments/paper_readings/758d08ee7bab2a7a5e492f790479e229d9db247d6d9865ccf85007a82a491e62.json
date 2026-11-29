@@ -1,0 +1,21 @@
+{
+ "relevant": true,
+ "summary": "The document explores the relationship between stock returns and market illiquidity, proposing that expected market illiquidity positively affects ex ante stock excess return, suggesting an illiquidity premium. It introduces an illiquidity measure, ILLIQ, which is the average daily ratio of absolute stock return to dollar volume. This measure shows that expected returns increase with expected illiquidity, and unexpected illiquidity negatively impacts contemporaneous returns. The effects are stronger for small firm stocks, explaining variations in their premiums over time.",
+ "quotes": [
+  "This paper shows that over time, expected market illiquidity positively affects ex ante stock excess return, suggesting that expected stock excess return partly represents an illiquidity premium.",
+  "The illiquidity measure here is the average across stocks of the daily ratio of absolute stock return to dollar volume, which is easily obtained from daily stock data for long time series in most stock markets.",
+  "Stock returns are negatively related over time to contemporaneous unexpected illiquidity."
+ ],
+ "factors": {
+  "ILLIQ": {
+   "description": "The average daily ratio of absolute stock return to dollar volume for each stock, computed from $close and $volume. It represents the daily price impact of trading volume. This factor is central to the mechanism, indicating that higher expected illiquidity leads to higher expected returns.",
+   "formulation": "ILLIQ\\_t = \\frac{1}{N} \\sum_{i=1}^{N} \\frac{|R\\_{i,t}|}{VOLD\\_{i,t}}",
+   "variables": {
+    "ILLIQ_t": "The illiquidity measure for day t, representing the average price impact per unit of trading volume across all instruments.",
+    "N": "The number of instruments (stocks) considered.",
+    "R_{i,t}": "The absolute return of instrument i on day t, calculated as |close_{i,t} / close_{i,t-1} - 1|.",
+    "VOLD_{i,t}": "The dollar trading volume of instrument i on day t, equivalent to $volume for that instrument."
+   }
+  }
+ }
+}

@@ -1,0 +1,22 @@
+61863aad 2026-11-29 16:00:26 +0000 research: alpha and excess Sharpe of the starting rule and rounds 14 and 31
+ba87b8a6 2026-11-29 05:05:28 +0000 research: rounds 16-35 on a further 3 dollar cap; round 31 accepted
+e7b9f282 2026-11-29 04:25:37 +0000 research: luck tests of the round 14 rule
+a8a26382 2026-11-29 03:59:05 +0000 research: ten more rounds asking for new return sources; rounds 8 and 14 accepted
+913a5134 2026-11-29 03:48:18 +0000 feat(qlib): ask for new sources of return; require a gain in both halves of the sample
+a24c5f88 2026-11-29 03:28:39 +0000 research: five rounds with the lenient reviewer; one accepted change, no gain in 2017-2020
+55c7c670 2026-11-29 03:22:12 +0000 feat(qlib): lenient grounding review, no predictions, gpt-6.2-sol throughout
+21532b57 2026-11-29 03:04:37 +0000 feat(qlib): review changes with gpt-6.2-sol
+8fb3f187 2026-11-29 03:00:08 +0000 fix(qlib): save sessions under the module path; record the first round and controls
+3806674a 2026-11-29 02:57:49 +0000 fix(qlib): judge only the change in the review; correct the honest control
+38323e25 2026-11-29 02:55:32 +0000 fix(qlib): send the output limit as max_completion_tokens
+9d36fd04 2026-11-29 02:54:41 +0000 feat(qlib): research loop that improves a stock-bond timing rule with economic checks
+8ba7727d 2026-11-29 02:15:16 +0000 research: overnight/daytime persistence test (Lou, Polk, Skouras) on NASDAQ100
+36e34bb5 2026-11-29 01:56:14 +0000 research: trading test of the Harvey rebalancing strategy on SPY and IEF
+73de75d3 2026-11-29 01:49:16 +0000 feat(qlib): supplied factor code for reports; hand-written Harvey rebalancing signals
+f76e6583 2026-11-29 01:17:11 +0000 feat(qlib): reject factors that use future data
+3bddcca4 2026-11-29 01:09:25 +0000 feat(qlib): one report loop informed by all papers
+16c87a5a 2026-11-29 00:41:45 +0000 feat(qlib): use research papers as hypothesis sources in fin_factor_report
+bc6e5e6b 2026-11-28 18:52:47 +0000 feat(qlib): reduce NASDAQ100 survivorship bias
+f677abc4 2026-11-28 18:21:01 +0000 feat(qlib)!: remove CSI300; the US multiasset universe is now the only one
+32e0cd5f 2026-11-28 17:57:16 +0000 feat(qlib): optional multiasset universe (NASDAQ100, bond ETFs, FX) and calendar features
+b25fab8e 2026-11-27 22:45:09 +0000 snapshot: local changes as of 2026-11-27, before further big changes
